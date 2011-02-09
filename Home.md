@@ -15,7 +15,7 @@ The easiest way to divide the docs up is by objects:
 
 * [[Aggregations]]
 * [[DAWebpageHeader]]
-* [[Devation]]
+* [[Deviation]]
 * [[DeviationView]]
 * [[Film]]
 * [[Friends]]
