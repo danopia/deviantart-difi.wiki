@@ -21,6 +21,7 @@ The easiest way to divide the docs up is by objects:
 * [[Friends]]
 * [[Gallections]]
 * [[Grusers]]
+* [[GrusersModules]]
 * [[Menu]]
 * [[Resources]]
 * [[User]]
