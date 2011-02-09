@@ -1,1 +1,26 @@
-Welcome to the difi-docs wiki!
+# DiFi Documentation Home
+My goal with this wiki is to document DeviantART's DiFi protocol as much as I can. The name "difi" apparently stands for "deviantART interactive fragmented interface" according to dA lore. Using the DIFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. I personally am using my research to build an Android DeviantART application.
+
+Virtually all of the included calls were obtained by entering the following filter into Wireshark and surfing dA:
+
+    http.request.uri contains "/difi/" or (data-text-lines contains "DiFi" and data-text-lines contains "status")
+
+## Protocol Basics
+DiFi calls are sent to @/global/difi/@. HTTP request verbs are either @GET@ or @POST@, based on the type of action requested (auth-dependent actions always use POST). A list of DiFi call requests are sent in the c[] param; more than one call may be performed per HTTP request. Each call names an object to perform the call on, a method to call on the object, and a list of params.
+
+For more info on the basic protocol, see [[Basics]].
+
+## Browsing the Docs
+The easiest way to divide the docs up is by objects:
+
+* [[Aggregations]]
+* [[DAWebpageHeader]]
+* [[Devation]]
+* [[DeviationView]]
+* [[Film]]
+* [[Friends]]
+* [[Gallections]]
+* [[Grusers]]
+* [[Menu]]
+* [[Resources]]
+* [[User]]
