@@ -28,6 +28,7 @@ The easiest way to divide the docs up is by objects:
 * [[GrusersUserpageinfoModule]]
 * [[Menu]]
 * [[MessageCenter]]
+* [[Poll]]
 * [[Resources]]
 * [[Settings]]
 * [[User]]
