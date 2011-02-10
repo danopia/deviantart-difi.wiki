@@ -1,0 +1,28 @@
+## get
+Returns basic info on the current page and the pages below it.
+
+### Usage
+TODO
+
+### Params
+* `path`: string, path to the current page (i.e. "gallections/danopia/20")
+* `???`: number (2) (TODO: object type?)
+
+### Response
+Returns an object that can be used to build a dynamic navigation menu. Example object:
+
+   {"href":"http:\/\/danopia.deviantart.com\/gallery\/",
+    "path":["gallections","danopia","20"],
+    "children":[
+     {"title":"Featured",
+      "href":"http:\/\/danopia.deviantart.com\/gallery\/27813554",
+      "path":["gallections","danopia","20",27813554],
+      "id":27813554},
+     {"title":"Photography",
+      "href":"http:\/\/danopia.deviantart.com\/gallery\/27914649",
+      "path":["gallections","danopia","20",27914649],
+      "id":27914649},
+     {"title":"Art",
+      "href":"http:\/\/danopia.deviantart.com\/gallery\/27914651",
+      "path":["gallections","danopia","20",27914651],"id":27914651}],
+      "title":"Gallery Folders"}}}
