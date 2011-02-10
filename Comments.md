@@ -1,0 +1,53 @@
+## post
+Posts a comment to anything that can be commented on.
+
+When replying to a comment, the `typeid`/`itemid` params still refer to the root object.
+
+### Usage
+* When commenting on anything.
+* When replying to a comment
+
+### Params
+* `comment`: string (i.e. "Hey, what's up? :P")
+* `itemid`: string, id of the object you're commenting on (i.e. "38345086")
+* `parentid`: number, 0 if no parent comment
+* `typeid`: string, type of the object you're commenting on (i.e. "1" for deviations, "2" for profiles, "4" was also seen for profiles (!!!) (after deep nesting though?), "5" for journal entries) (TODO: add more values, on a different page perhaps?)
+* `moodid`: number, 0 if no mood
+
+### Response
+The response includes an HTML version of the comment (with and without all the dA trash) and some info about it. Basically has enough info to display the stock HTML representation or stick it in your own view.
+
+    {"success":true,
+     "body":"Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>",
+     "id":1865963218,
+     "typeid":5,
+     "itemid":38345086,
+     "parentid":0,
+     "velocity":false,
+     "owner_userid":16076817,
+     "ts":1297300063,
+     "username":"danopia",
+     "symbol":"~",
+     "usericon":"10",
+     "commentid":1865963218,
+     "attributes":0,
+     "mood":0,
+     "html":"\n    <div class=\"ccomment ch\"  name=\"gmi-CComment\" id=\"gmi-CComment\" data-gmiclass=\"CComment\" 
+             gmi-commentid=\"1865963218\" gmi-itemid=\"38345086\" gmi-typeid=\"5\" gmi-private=\"0\" gmi-hidemoods=\"1\" 
+             gmi-allowdrawings=\"1\" gmi-splitid=\"16076817\"> . . . <\/div>"}
+
+
+## preview
+Previews a comment, parsing all formatting into HTML.
+
+### Usage
+* When previewing a comment.
+
+### Params
+* `comment`: string (i.e. "Hey, what's up? :P")
+* `???`: number (0) (TODO: mood?)
+
+### Response
+Returns a simple string with the HTML version of the comment. Example:
+
+    "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
