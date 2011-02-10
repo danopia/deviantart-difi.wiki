@@ -8,12 +8,10 @@ Adds a deviation to a gallery.
 ### Params
 * `userid`: string
 * `???`: number/string (observed `0` and `"326330479"`) (TODO: might be the deviation to place this one before)
-* `gallerytype`: number (21 for Favorites)
+* `foldertype`: number (20 for Gallery, 21 for Favorites)
 * `deviationid`: number (i.e. 42787550)
-* `???`: number (1) *NOTE* This was observed only when the second param had a non-zero value. Otherwise this param is omitted.
-* `timestamp` (?): number (i.e. 196838222)
-  * This timestamp appears to be of the gallery creation.
-  * It seems like the second digit has been removed, i.e. 19*2*6838222 => 196838222. I'm not sure why, and it seems like this would rollover, like, in five weeks. I'm guessing this because it points back 6 days, which is probable for gallery creation, with the 2 added.
+* `???`: number (1) *NOTE* This was observed only when the second param had a non-zero value. Otherwise this param is omitted. Completely.
+* `???`: number (i.e. 196838222) (TODO: retarded timestamp?)
 * `???`: number (0)
 
 ### Response
@@ -24,13 +22,13 @@ Return true on success.
 Returns an array of galleries that belong to a user. Assumed to work for any user, but only tested on the current user. Also tells you what you can do to each gallery and a list of a few deviations in the gallery, for the purpose of showing the gallery to the user.
 
 ### Usage
-  * "Collect" menu
-  * Drag-n-drop to add to Favorites
+* "Collect" menu
+* Drag-n-drop to add to Favorites
 
 ### Params
-  * `userid`: string
-  * `gallerytype`: number (21 for Favorites)
-  * `???`: number (1)
+* `userid`: string
+* `foldertype`: number (20 for Gallery, 21 for Favorites)
+* `???`: number (1)
 
 ### Response
 Returns an array of galleries. Example gallery structure:
@@ -69,23 +67,3 @@ Returns an array of galleries. Example gallery structure:
         i\/cinderrainfall.jpg?9> . . . <\/div>"],
        [1,196469601, . . . ],
        [1,102922651, . . . ]]}
-
-
-## remove_resource
-Removes a deviation from a gallery.
-
-### Usage
-* Drag-and-drop actions between folders.
-* Moving deviations using the context menu.
-
-### Params
-* `userid`: string
-* `gallerytype`: string (21 for Favorites)
-* `deviationid`: string (i.e. 42231485)
-* `???`: number (1)
-* `timestamp` (?): number (i.e. 196838222)
-  * This timestamp appears to be of the gallery creation.
-  * It seems like the second digit has been removed, i.e. 19*2*6838222 => 196838222. I'm not sure why, and it seems like this would rollover, like, in five weeks. I'm guessing this because it points back 6 days, which is probable for gallery creation, with the 2 added.
-
-### Response
-Return true on success.
