@@ -2,10 +2,11 @@
 Returns basic info on the current page and the pages below it.
 
 ### Usage
-TODO
+* When navigating via DiFi
+* When using the mood explorer for comments
 
 ### Params
-* `path`: string, path to the current page (i.e. "gallections/danopia/20")
+* `path`: string, path to the current page (i.e. "gallections/danopia/20" or "mood")
 * `???`: number (2) (TODO: object type?)
 
 ### Response
@@ -26,3 +27,26 @@ Returns an object that can be used to build a dynamic navigation menu. Example o
        "href":"http:\/\/danopia.deviantart.com\/gallery\/27914651",
        "path":["gallections","danopia","20",27914651],"id":27914651}],
        "title":"Gallery Folders"}}}
+
+When used with moods:
+
+    {"path":["mood"],
+     "title":"Moods",
+     "children":[
+      {"path":["mood","1"],
+       "title":"Love",
+       "children":[
+        {"path":["mood","1","2"],
+         "title":"Affection",
+         "children":[]},
+        {"path":["mood","1","3"],
+         "title":"Longing",
+         "children":[]},
+        . . .
+      {"path":["mood","24"],
+       "title":"Joy",
+       "children":[
+        {"path":["mood","24","25"],
+         "title":"Cheerful",
+         "children":[]},
+    . . .
