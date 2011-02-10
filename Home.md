@@ -29,4 +29,5 @@ The easiest way to divide the docs up is by objects:
 * [[Menu]]
 * [[MessageCenter]]
 * [[Resources]]
+* [[Settings]]
 * [[User]]
