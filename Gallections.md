@@ -19,3 +19,21 @@ Names the gallery and appears to return a complete list of deviation IDs that ar
        ["1","196390464",null],
        ["1","196469601",null],
        . . .]}
+
+
+## remove_resource
+Removes a deviation from a gallery.
+
+### Usage
+* Drag-and-drop actions between folders.
+* Moving deviations using the context menu.
+
+### Params
+* `userid`: string
+* `foldertype`: number (20 for Gallery, 21 for Favorites)
+* `deviationid`: string (i.e. 42231485)
+* `???`: number (1)
+* `???`: number (i.e. 196838222) (TODO: retarded timestamp?)
+
+### Response
+Return true on success.
