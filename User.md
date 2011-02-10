@@ -20,3 +20,15 @@ Returns a [[Dialog]] object, which resembles:
        ["drawplz_brushes_jc.js","http:\/\/st.deviantart.net\/css\/drawplz_brushes_jc.js",61771183451,null]],
      "title":null,
      "html":"    <div class=\"pager2\" style=\"display:none\"> . . . <\/div>\n    "}
+
+## setStatus
+Sets your user status.
+
+### Usage
+* Called when you change your status in the UI, i.e. to online or offline.
+
+### Params
+* `status`: string/number (i.e. `"0"` or `"1"` or `2`) (TODO: which is what?)
+
+### Response
+Returns `null` on success.
