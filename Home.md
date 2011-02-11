@@ -13,22 +13,22 @@ For more info on the basic protocol, see [[Basics]].
 ## Browsing the Docs
 The easiest way to divide the docs up is by objects:
 
-* [[Aggregations]]
-* [[Badges]]
-* [[Comments]]
-* [[DAWebpageHeader]]
-* [[Deviation]]
-* [[DeviationView]]
-* [[DrawPlz]]
-* [[Film]]
-* [[Friends]]
-* [[Gallections]]
-* [[Grusers]]
-* [[GrusersModules]]
-* [[GrusersUserpageinfoModule]]
-* [[Menu]]
-* [[MessageCenter]]
-* [[Poll]]
-* [[Resources]]
-* [[Settings]]
+* [[Aggregations]]: Managing folders.
+* [[Badges]]: Sending badges to others.
+* [[Comments]]: Previewing and posting comments.
+* [[DAWebpageHeader]]: Fetching the main menu bar HTML.
+* [[Deviation]]: Managing and favoriting deviations.
+* [[DeviationView]]: Navigating deviations.
+* [[DrawPlz]]: Muro-related methods
+* [[Film]]: Get film metadata. Undocumented.
+* [[Friends]]: Manage friends.
+* [[Gallections]]: Manage collections, folders, galleries.
+* [[Grusers]]: Manage users.
+* [[GrusersModules]]: Manage modules on your profile page.
+* [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
+* [[Menu]]: Load a hierarchy menu for certain page.
+* [[MessageCenter]]: Manage messages.
+* [[Poll]]: Vote in polls.
+* [[Resources]]: Load HTML for pages.
+* [[Settings]]: Change site-wide settings.
 * [[User]]
