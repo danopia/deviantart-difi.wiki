@@ -28,6 +28,7 @@ The easiest way to divide the docs up is by objects:
 * [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
+* [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Poll]]: Vote in polls.
 * [[Resources]]: Load HTML for pages.
 * [[Settings]]: Change site-wide settings.
