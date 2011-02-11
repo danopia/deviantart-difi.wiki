@@ -9,7 +9,9 @@ Used to load subpages in the Messaging system.
 * `messagepath`: string
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
-  * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain item.
+  * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page.
+  * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
+  * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
 
 ### Response
 Return a list of message objects with some HTML. Example item:
@@ -49,6 +51,22 @@ Return a list of message objects with some HTML. Example item:
         ]}}
 
 
+## set_settings
+Saves settings for the Message Center.
+
+### Usage
+* Called when message lists are reordered.
+
+### Params
+* `settingpath`: string
+  * "fb_activity:b:list" to reorder the Activity messages to oldest-first, ":f:" for newest-first.
+  * "fb_activity:f:list:stack" to enable stacking (default), "fb_activity:f:list:time" to disable stacking.
+  * "fb_replies:f:list:stack" for list view of replies, "fb_replies:f:full:stack" for full view.
+
+### Response
+Returns `null` on success.
+
+
 ## trash_messages
 Removes messages from the notification system.
 
@@ -69,11 +87,14 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
   * "id:devwatch:**3**:[id]" points to an individual new deviation [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
   * "id:bulletins:**1**:[id]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
   * "id:fb_replies:[msgid]" points to an individual reply [msgid].
-  * "id:fb_activity:**1**:**0**:[id]:**0**" points to an individual activity message [id]. (TODO: WTF are everything else???)
-    * "id:fb_activity:**17**:**3712779**:[id]:**4**" TODO: WTF are everything else???
+  * "id:fb_activity:1:0:[id]:**0**" points to an activity notification [id] of a new watcher. TODO: WTF is the last number?
+    * "id:fb_activity:[msgid]", where [msgid] starts with 2, points to a favoriting.
+    * "id:fb_activity:[msgid]", where [msgid] starts with 3, points to art being added to a collection.
+    * "id:fb_activity:17:3712779:[id]:**5**" points to when you got a llama (17 means resource, 3712779 means llama badge) TODO: WTF is the last number?
   * "id:fb_comments:[msgid]" points to an individual comment [msgid].
 * "uq:[msgclass]:[subset]"
   * "uq:devwatch:tg=[msgtype],sender=[whoid]" points to every [msgtype] which belongs to (is sent by) [whoid]. Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
+  * "uq:fb_comments:typeid=4,itemid=16020530" points to every comment on a certain profile (or any object, the 4 is object type, see [[Comments]] for more)
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
