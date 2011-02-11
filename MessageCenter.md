@@ -7,7 +7,7 @@ Used to load subpages in the Messaging system.
 ### Params
 * `???`: number (i.e. 17054129)
 * `messagepath`: string
-  * "<type>:<msgclass>:<offset>:<length>:<order>:<subset>"
+  * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
   * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain item.
 
@@ -63,17 +63,17 @@ Removes messages from the notification system.
 ### Paths
 The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe offset?
 
-* "id:<msgclass>:..."
-  * "id:correspondence:**3**:<id>" points to an individual correspondence <id> in [[DeviantWATCH]]. (TODO: WTF is 3?)
-    * "id:correspondence:**5**:<id>" TODO: WTF is 5?
-  * "id:devwatch:**3**:<id>" points to an individual new deviation <id> in [[DeviantWATCH]]. (TODO: WTF is 3?)
-  * "id:bulletins:**1**:<id>" points to an individual Bulletins message <id>. (TODO: WTF is 1?)
-  * "id:fb_replies:<msgid>" points to an individual reply <msgid>.
-  * "id:fb_activity:**1**:**0**:<id>:**0**" points to an individual activity message <id>. (TODO: WTF are everything else???)
-    * "id:fb_activity:**17**:**3712779**:<id>:**4**" TODO: WTF are everything else???
-  * "id:fb_comments:<msgid>" points to an individual comment <msgid>.
-* "uq:<msgclass>:<subset>"
-  * "uq:devwatch:tg=<msgtype>,sender=<whoid>" points to every <msgtype> which belongs to (is sent by) <whoid>. Used by the Delete All feature. <msgtype> can be "deviations", "polls", etc.
+* "id:[msgclass]:..."
+  * "id:correspondence:**3**:[id]" points to an individual correspondence [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
+    * "id:correspondence:**5**:[id]" TODO: WTF is 5?
+  * "id:devwatch:**3**:[id]" points to an individual new deviation [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
+  * "id:bulletins:**1**:[id]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
+  * "id:fb_replies:[msgid]" points to an individual reply [msgid].
+  * "id:fb_activity:**1**:**0**:[id]:**0**" points to an individual activity message [id]. (TODO: WTF are everything else???)
+    * "id:fb_activity:**17**:**3712779**:[id]:**4**" TODO: WTF are everything else???
+  * "id:fb_comments:[msgid]" points to an individual comment [msgid].
+* "uq:[msgclass]:[subset]"
+  * "uq:devwatch:tg=[msgtype],sender=[whoid]" points to every [msgtype] which belongs to (is sent by) [whoid]. Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
