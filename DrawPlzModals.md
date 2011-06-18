@@ -1,10 +1,7 @@
-This object deals with Muro-related modals.
+This object deals with Muro-related modals. Most of this isn't useful; it's basically raw HTML without data.
 
 ## load_draft
 Lists the saved Muro drafts.
-
-### Usage
-* When loading drafts in Muro.
 
 ### Params
 None.
@@ -29,11 +26,18 @@ Returns a relatively large HTML string in `htmlContent`.
 ## save_draft
 Dialog to save a draft.
 
-### Usage
-* When trying to saving a draft.
-
 ### Params
 None.
 
 ### Response
 Return an HTML string in `htmlContent`. The string contains a form, but the list of slots is inserted later by the JS AFAIK.
+
+
+## share_draft
+Loads a modal to share a draft with others.
+
+### Params
+None.
+
+### Response
+The usual suspect... JSON object with an HTML string in `htmlContent`. No unique data in the HTML.
