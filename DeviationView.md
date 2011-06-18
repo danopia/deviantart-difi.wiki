@@ -6,10 +6,10 @@ Used to load a deviation's page, including comments and descriptions. Probably a
 * Clicking a deviation on a browse page.
 
 ### Params
-* `deviationid`: number (i.e. 196717409)
-* `???`: string ("")
+* `deviationid`: number
+* `???`: string (""), doesn't appear to do anything
 * `???`: object ({})
-* `extras`: object
+* `extras`: object (below entries are OPTIONAL, but this hash needs to exist)
   * `is_referred`: boolean (i.e. 0)
   * `origin`: string (i.e. "dynamic_first_click")
   * `is_new_tab`: boolean (i.e. 1)
@@ -20,6 +20,7 @@ Returns a heck of a lot of HTML in the [[Dialog]] style, except instead of `html
     {"html_col1":"<div id=\"artist-comments\" class=\"\"> . . .    <\/div>\n    ",
      "html_col2":"        <div class=\"iconset-art icons vicons devlinkzone\"> . . .<\/iframe>\n        <\/div>",
      "css":"",
+     "downloads":{ . . . },
      "dwaitcalls":[],
      "pageData":{
        "deviationid":196717409,
@@ -42,7 +43,20 @@ Seen in the wild when a full packet capture wasn't running. Was called along wit
 * Not sure (TODO)
 
 ### Params
-* `deviationid`: string (i.e. 196709776)
+* `deviationid`: number
 
 ### Response
-Unknown (TODO)
+Returns a [[Dialog]] and some deviation info. An image URL can be scraped from the HTML if you want it.
+
+    {"html":" . . . ",
+     "downloads":[],
+     "title":"A Cabin on the Lake by ~Coz-man on deviantART",
+     "css":"",
+     "deps":[],
+     "dwaitcalls":[],
+     "pageData":
+      {"deviation_height":"683",
+       "catpath":"photography/nature/landscapes",
+       "deviation_width":"1024",
+       "pimp_deviation_artist":"Coz-man",
+       "deviationid":190209552}}
