@@ -18,10 +18,11 @@ Lists the folders on some profile that you can submit deviations to.
 * Called when submitting artwork to a group etc.
 
 ### Params
-* `pageid`: string, id of the page you are trying to submit to
-* `???`: string ("gallery") (TODO: other values...?)
+* `pageid`: number, id of the page you are trying to submit to
+* `???`: string ("gallery", "favourite")
 
 ### Response
-Returns an array of folders. Example element:
+Returns an array of folders. Example elements (not from the same request):
 
     ["28527375","February Submissions 2011"]
+    ["399764680","Featured"]
