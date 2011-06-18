@@ -8,7 +8,7 @@ Loads a Notes folder.
 * When loading the initial Notes screen.
 
 ### Params
-* `folderid`: number, i.e. 1 for inbox
+* `folderid`: number/string, i.e. 1 for inbox, 2 for sent, as well as 'starred', 'drafts', 'unread', and custom folders.
 * `offset`: number, i.e. 0
 * `deselectnote`: boolean, i.e. true
 
@@ -27,8 +27,22 @@ Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead 
      "offset":0,
      "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    "}
 
+
+## display_note
+Returns the HTML view of a note.
+
+### Params
+* `folderid`: number/string.
+* `noteid`: number.
+
+### Response
+Returns a two-field object: your provided `noteid` along with an HTML `body`.
+
+To scrape the title, parse for `span.mcb-title`; for the body, scrape `div.mcb-body wrap-text`; for the unformatted body, try `textarea.mcb-body`. `span.mcb-ts` has the time in it and `spam.mcb-whoicon` contains a link, icon, and name of the sender.
+
+
 ## placebo_call
-Does nothing?
+No-operation call. Used to make sure the user can send a note before he goes through the trouble of typing it all out.
 
 ### Usage
 * Loaded with the "Send a Note" menu.
@@ -37,7 +51,7 @@ Does nothing?
 None.
 
 ### Response
-Returns null.
+Returns null on success.
 
 
 ## preview
