@@ -11,6 +11,7 @@ Loads the dynamic Give menu on Deviant's pages.
 Returns a [[Dialog]] object, which resembles:
 
     {"css":"",
+     "downloads":[],
      "dwaitcalls":[],
      "pageData":[],
      "deps":[
@@ -28,7 +29,10 @@ Sets your user status.
 * Called when you change your status in the UI, i.e. to online or offline.
 
 ### Params
-* `status`: string/number (i.e. `"0"` or `"1"` or `2`) (TODO: which is what?)
+* `status`: number.
+  * 0: online
+  * 1: invisible
+  * 2: invisible, "even in private messages"
 
 ### Response
-Returns `null` on success.
+Returns `null` on success, object with user-friendly 'error' key on error
