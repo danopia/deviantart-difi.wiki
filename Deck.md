@@ -1,0 +1,19 @@
+## categoryPathHelp
+Returns basic information on a deviation category, basically what it means and what you'd find in it.
+
+### Usage
+* Used by the category browser when you click "Help"
+
+### Params
+* `category`: number, see [[DASubmitDeviation].dbcategories (i.e. 1153)
+
+### Response
+Returns a list of title/description pairs, for display. The descriptions contain HTML tags that can be safely stripped AFAIK.
+
+    [{"title":"Games",
+      "description":"<p class="read">Anthromorphic artwork based copyrighted Games created using pencils,
+                    ink, paint, markers, etc.</p>"},
+     {"title":"Traditional", "description":"<p class="read">Anthromorphic artwork based other copyrighted
+                                            sources created using pencils, ink, paint, markers, etc.</p>"},
+     . . .
+    ]
