@@ -12,7 +12,13 @@ A DiFi Dialog is a standard structure for passing HTML displays (Modal dialogs, 
           "http://st.deviantart.net/css/tvthumbs_jc.js?3760182162",
           "http://st.deviantart.net/css/v6core.css?89586811997",
           "http://st.deviantart.net/css/menusys_jc.js?11718530221"]},
-     "dwaitcalls":[],
+     "dwaitcalls":[
+       [ ["jms\/pages\/drawplz\/gBrushList.js",
+         "jms\/pages\/drawplz\/brushes\/webink.js",
+         "jms\/pages\/drawplz\/brushes\/basic.js",
+         . . .
+         "jms\/pages\/drawplz\/brushes\/yarn.js"],
+       "   window.gBrushList.addBrush(WebinkBrush); . . . brushes:['Splatter','Heat','Concrete','Rough']}    ];\n"]],
      "pageData":{
        "deviationid":196717409,
        "catpath":"photography\/nature\/sky",
