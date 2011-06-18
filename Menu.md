@@ -7,7 +7,7 @@ Returns basic info on the current page and the pages below it.
 
 ### Params
 * `path`: string, path to the current page (i.e. "gallections/danopia/20" or "mood")
-* `???`: number (2) (TODO: object type?)
+* `depth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
 
 ### Response
 Returns an object that can be used to build a dynamic navigation menu. Example object:
