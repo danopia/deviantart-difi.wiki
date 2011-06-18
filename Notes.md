@@ -8,21 +8,21 @@ Loads a Notes folder.
 * When loading the initial Notes screen.
 
 ### Params
-* `???`: number (1)
-* `???`: number (0)
-* `???`: boolean (true)
+* `folderid`: number, i.e. 1 for inbox
+* `offset`: number, i.e. 0
+* `deselectnote`: boolean, i.e. true
 
 ### Response
-Returns basic info.
+Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead of `html`.
 
-    {"folderid":"1",
+    {"html":null,
+     "folderid":"1",
+     "downloads":[],
+     "title":null,
+     "css":"",
+     "deps":[],
+     "dwaitcalls":[],
      "deselectnote":true,
+     "pageData":[],
      "offset":0,
-     "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    ",
-     "counts":
-      {"1":0,
-       "2":0,
-       "unread":0,
-       "starred":0,
-       "drafts":0,
-       "spam":0}}
+     "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    "}
