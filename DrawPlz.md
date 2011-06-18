@@ -45,6 +45,34 @@ Returns the brushset as DWaitCalls in a [[Dialog]]. For example:
      "title":null}
 
 
+## get_drafts_list
+Returns a JSON object listing saved Muro drafts.
+
+### Usage
+* When loading a draft in Muro.
+
+### Params
+* `offset`: number (starts at 0)
+* `limit`: number (defaults to 4)
+
+### Response
+Return basic information on saved drafts. Example:
+
+    {"offset":0,
+     "limit":4,
+     "total":"1",
+     "isPremiumMember":null,
+     "drafts":[
+      {"fileid":"68064",
+       "title":"Test",
+       "modifiedts":"12:42pm, 25 December 2010",
+       "layercount":"2",
+       "width":"1326",
+       "height":"417",
+       "thumb":"http:\/\/fc03.deviantart.net\/fs71\/z\/2010\/359\/draft_thumb-c86b8bef27466c6a7456f265f4ca626c.png",
+       "is_collab":0,
+       "disabled":false}]}
+
 ## inline_html
 Returns the HTML for an inline Muro instance.
 
@@ -56,6 +84,31 @@ None.
 
 ### Response
 Returns a simple [[Dialog]] with only htmlContent (and a long one).
+
+
+## load_draft
+Returns more detailed information a saved draft, and includes a link to the draft's JSON save-file.
+
+### Usage
+* When loading a saved draft.
+
+### Params
+* `fileid`: number
+
+### Response
+Returns a single object. Example:
+
+    {"draftid":"68064",
+     "ownerid":"16020530",
+     "title":"Test",
+     "url":"http:\/\/fc05.deviantart.net\/fs70\/z\/json\/2010\/359\/b\/b\/68064-bb54714de5f7fed910865a974aa18ea8.json",
+     "formatversion":"2",
+     "version":"1",
+     "width":"1326",
+     "height":"417",
+     "is_collab":0,
+     "is_public":0,
+     "is_guest":false}
 
 
 ## load_user_settings
