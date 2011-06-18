@@ -55,7 +55,7 @@ Returns the HTML for an inline Muro instance.
 None.
 
 ### Response
-TODO: Capture this!
+Returns a simple [[Dialog]] with only htmlContent (and a long one).
 
 
 ## load_user_settings
