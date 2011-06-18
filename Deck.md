@@ -13,7 +13,8 @@ Returns a list of title/description pairs, for display. The descriptions contain
     [{"title":"Games",
       "description":"<p class="read">Anthromorphic artwork based copyrighted Games created using pencils,
                     ink, paint, markers, etc.</p>"},
-     {"title":"Traditional", "description":"<p class="read">Anthromorphic artwork based other copyrighted
-                                            sources created using pencils, ink, paint, markers, etc.</p>"},
+     {"title":"Traditional",
+      "description":"<p class="read">Anthromorphic artwork based other copyrighted sources created using
+                     pencils, ink, paint, markers, etc.</p>"},
      . . .
     ]
