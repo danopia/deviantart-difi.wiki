@@ -126,3 +126,32 @@ For me it returns:
     {"settings":false}
 
 Might change if I change some settings (TODO)
+
+
+## save_draft
+Uploads a draft to Muro's online storage.
+
+### Usage
+* When uploading a draft.
+
+### Params
+* `???`: number (0)
+* `title`: string
+* `width`: number
+* `height`: number
+* `layers`: number (2) (or version)
+* `version`: number (2) (or version)
+* `data`: string, raw JSON which describes the document, including Base64-encoded PNGs of the layers.
+* `fileid`: number, ID of the drawing you're replacing. (TODO: 0 for a new one?)
+
+Example data (with trimmed PNGs):
+
+    "{\"version\": 0,\"title\": \"Tablet test\",\"dimension\": {\"width\": 1326,\"height\": 417},\"layers\": 
+     [{\"name\": \"Background\",\"opacity\": \"1\",\"order\": \"0\",\"visible\": true,\"data\": 
+     \"data:image\/png;base64,iVBORw0KGgoAAAANSUhETkJggg==\"},{\"name\": \"Layer 1\",\"opacity\": 
+     \"1\",\"order\": \"1\",\"visible\": true,\"data\": \"data:image\/png;base64,iVBORw0KGgoAAAANSUhE5CYII="
+
+### Response
+Returns a single object with some basic infoz on the new file. For some reason, the new JSON download is linked to, even though you just uploaded it.
+
+The object has `draftid`, `url`, `title`, `version`, and `layer_data` (which was nil?).
