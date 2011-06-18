@@ -10,4 +10,5 @@ Adds the indicated deviation to the user's favorites, or removes it if already f
 ### Response
 Returns a string that can be shown to the user.
 
-    {"Favourite added"}
+    "Favourite added"
+    "Favourite removed"
