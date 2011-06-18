@@ -14,6 +14,7 @@ For more info on the basic protocol, see [[Protocol]].
 The easiest way to divide the docs up is by objects:
 
 * [[Aggregations]]: Managing folders.
+* [[Apps]]: Browse the channels at the bottom of certain pages.
 * [[Badges]]: Sending badges to others.
 * [[Comments]]: Previewing and posting comments.
 * [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
@@ -36,7 +37,8 @@ The easiest way to divide the docs up is by objects:
 * [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Poll]]: Vote in polls.
 * [[PrintShop]]: Add prints to the cart.
+* [[Ratings]]: Submit/revoke ratings on stuff.
 * [[Resources]]: Load HTML for pages.
 * [[Settings]]: Change site-wide settings.
-* [[User]]: Check yourself. ;D
+* [[User]]: Check yourself out. ;D
 * [[Wishlist]]: Add/remove items from your wishlist.
