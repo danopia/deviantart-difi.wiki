@@ -8,7 +8,7 @@ Used to load a deviation's page, including comments and descriptions. Probably a
 ### Params
 * `deviationid`: number
 * `???`: string (""), doesn't appear to do anything
-* `???`: object ({})
+* `???`: array ([])
 * `extras`: object (below entries are OPTIONAL, but this hash needs to exist)
   * `is_referred`: boolean (i.e. 0)
   * `origin`: string (i.e. "dynamic_first_click")
