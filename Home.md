@@ -20,15 +20,16 @@ The easiest way to divide the docs up is by objects:
 * [[DASubmitDeviation]]: Categorize and submit deviations.
 * [[Deck]]: So far, just views category info.
 * [[Deviation]]: Managing and favoriting deviations.
-* [[DeviationView]]: Navigating deviations.
+  * [[DeviationView]]: Navigating deviations.
 * [[DrawPlz]]: Muro-related methods
-* [[DrawPlzModals]]: Muro-related modals
+  * [[DrawPlzModals]]: Muro-related modals
 * [[Film]]: Get film metadata. Undocumented.
 * [[Friends]]: Manage friends.
 * [[Gallections]]: Manage collections, folders, galleries.
 * [[Grusers]]: Manage users.
-* [[GrusersModules]]: Manage modules on your profile page.
-* [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
+  * [[GrusersModules]]: Manage modules on your profile page.
+  * [[GrusersSubmitToGroupsModule]]: Submit art to groups.
+  * [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
 * [[Notes]]: Browse and create notes. Mostly undocumented.
