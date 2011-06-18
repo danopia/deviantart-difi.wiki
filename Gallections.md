@@ -8,17 +8,10 @@ See also [[Aggregations]].`get_galleries_initial` (both methods are typically ca
 
 ### Params
 * `deviantid` (?): number
-* `gallerytype` (?): number (21)
+* `gallerytype` (?): number (20 or 21)
 
 ### Response
-Names the gallery and appears to return a complete list of deviation IDs that are in it. (TODO: up to how many?)
-
-    {"galleryid":42231485,
-     "approx_total":42,
-     "ids":[
-       ["1","196390464",null],
-       ["1","196469601",null],
-       . . .]}
+Returns the new/existing gallery ID in `galleryid`. Used to also return a list of deviations, but that is apparently no more.
 
 
 ## remove_resource
