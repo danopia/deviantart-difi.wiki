@@ -3,13 +3,14 @@ Generates HTML to represent something (a deviation?)
 
 ### Usage
 * Was called along with [[Aggregations]].`add_resource` and [[Gallections]].`remove_resource`, so it looks like it is used when moving deviations between folders.
+* When listing deviations in a group in a Modal.
 
 ### Params
-* `query`: string (i.e. "favby:danopia/42231485")
-* `offset`: number (i.e. 57)
-* `perPage`: number (24)
-* `???`: string ("thumb150")
-* `???`: string ("artist:1,title:1")
+* `query`: string (i.e. "favby:danopia/42231485", "favby:danopia/42231485 sort:time", "favby:danopia sort:time", "gallery:danopia sort:time")
+* `offset`: number (starts at 0)
+* `perPage`: number (24, 8 in modals)
+* `imagesize`: string ("thumb150")
+* `flags`: string ("artist:1,title:1", "")
 
 ### Response
 Returns some HTML and misc. info:
