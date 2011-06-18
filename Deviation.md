@@ -12,3 +12,55 @@ Returns a string that can be shown to the user.
 
     "Favourite added"
     "Favourite removed"
+
+
+## IsFavourite
+Determines whether or not a deviation is favorited.
+
+### Params
+* `deviationid`: number
+
+### Response
+Returns "1" if favorited, "0" otherwise.
+
+
+## Store
+Stores a deviation, temporarily hiding it from the public.
+
+### Params
+* `deviationid`: number
+
+### Response
+Returns null on success.
+
+
+## ToggleComments
+Enables or disables comments for a deviation.
+
+### Params
+* `deviationid`: number
+* `enablecomments`: boolean
+
+### Response
+Returns null on success.
+
+
+## Unstore
+Unstores a deviation, restoring public view.
+
+### Params
+* `deviationid`: number
+
+### Response
+Returns null on success.
+
+
+## UpdateShareMode
+Updates a deviation's share settings.
+
+### Params
+* `deviationid`: number
+* `sharemode`: number (TODO: 0, 1, 2)
+
+### Response
+Returns null on success.
