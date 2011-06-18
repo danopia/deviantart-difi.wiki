@@ -26,3 +26,15 @@ Returns an array of folders. Example elements (not from the same request):
 
     ["28527375","February Submissions 2011"]
     ["399764680","Featured"]
+
+
+## setGroupAttribute
+TODO
+
+### Params
+* `groupid` (?): number (i.e. 15753461)
+* `???`: number (1, 2)
+* `???`: number (1)
+
+### Response
+Returns null on success.
