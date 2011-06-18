@@ -16,7 +16,8 @@ The easiest way to divide the docs up is by objects:
 * [[Aggregations]]: Managing folders.
 * [[Badges]]: Sending badges to others.
 * [[Comments]]: Previewing and posting comments.
-* [[DAWebpageHeader]]: Fetching the main menu bar HTML.
+* [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
+* [[DASubmitDeviation]]: Categorize and submit deviations.
 * [[Deviation]]: Managing and favoriting deviations.
 * [[DeviationView]]: Navigating deviations.
 * [[DrawPlz]]: Muro-related methods
