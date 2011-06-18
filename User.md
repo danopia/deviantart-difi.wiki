@@ -22,6 +22,12 @@ Returns a [[Dialog]] object, which resembles:
      "title":null,
      "html":"    <div class=\"pager2\" style=\"display:none\"> . . . <\/div>\n    "}
 
+
+## grantNoAdsOffer
+Removes ads from the site for 24 hours. Limited-time thing, added here on June 18th 2011 and probably won't work anymore within a few days.
+
+No params; returns null.
+
 ## setStatus
 Sets your user status.
 
