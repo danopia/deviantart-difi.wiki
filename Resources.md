@@ -6,7 +6,16 @@ Generates HTML to represent something (a deviation?)
 * When listing deviations in a group in a Modal.
 
 ### Params
-* `query`: string (i.e. "favby:danopia/42231485", "favby:danopia/42231485 sort:time", "favby:danopia sort:time", "gallery:danopia sort:time")
+* `query`: string
+  * "favby:danopia/42231485"
+  * "favby:danopia/42231485 sort:time"
+  * "favby:danopia sort:time"
+  * "gallery:danopia sort:time"
+  * "by:cutesweet83"
+  * "by:PhotographyWorld boost:popular"
+  * "by:Rusted-Dreams max_age:8h"
+  * "by:Rusted-Dreams max_age:8h boost:popular"
+  * "by:Rusted-Dreams max_age:8h boost:popular search terms"
 * `offset`: number (starts at 0)
 * `perPage`: number (24, 8 in modals)
 * `imagesize`: string ("thumb150")
