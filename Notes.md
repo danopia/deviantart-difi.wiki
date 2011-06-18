@@ -1,5 +1,36 @@
 TODO: I need to work with dA notes before I can fill this in more.
 
+## create_folder
+Creates a new folder for organizing notes.
+
+### Params
+* `foldername`: string, defaults to "Devious Folder"
+* `parentid`: number, 0 for a root folder
+
+### Response
+Returns the `foldername` as well as a `folderid`.
+
+
+## delete
+Delete some notes.
+
+### Params
+* `noteids`: array of numbers.
+
+### Response
+Returns null on success.
+
+
+## delete_folder
+Deletes a custom folder, moving all messages inside to folder `1` (inbox).
+
+### Params
+* `folderid`: number.
+
+### Response
+Returns an object repeating your `folderid`, and `counts.1` containing the new amount of messages in the inbox, if applicable.
+
+
 ## display_folder
 Loads a Notes folder.
 
@@ -41,6 +72,37 @@ Returns a two-field object: your provided `noteid` along with an HTML `body`.
 To scrape the title, parse for `span.mcb-title`; for the body, scrape `div.mcb-body wrap-text`; for the unformatted body, try `textarea.mcb-body`. `span.mcb-ts` has the time in it and `spam.mcb-whoicon` contains a link, icon, and name of the sender.
 
 
+## mark_as_read
+Mark notes as "read".
+
+### Params
+* `noteids`: array of numbers.
+
+### Response
+Returns the array of note IDs in `noteids` and the new unread count in `count`.
+
+
+## mark_as_unread
+Mark notes as "unread".
+
+### Params
+* `noteids`: array of numbers.
+
+### Response
+Returns the array of note IDs in `noteids` and the new unread count in `count`.
+
+
+## move
+Moves some notes to a new folder. Errors if they're already there, apparently.
+
+### Params
+* `noteids`: array of numbers.
+* `folderid`: number.
+
+### Response
+Returns an object with as a key for every folder involved, with the new message counts as the values.
+
+
 ## placebo_call
 No-operation call. Used to make sure the user can send a note before he goes through the trouble of typing it all out.
 
@@ -76,3 +138,46 @@ Returns an HTML string. Example: `"Hey! :iconrickrollplz: :devart:",true` return
      Hackers keep the Internet safe from those who don't."
 
 (like my sig?)
+
+
+## rename_folder
+Renames a folder. Duh.
+
+### Params
+* `folderid`: number, the folder to rename
+* `foldername`: string, the new name
+
+### Response
+Returns the `foldername` as well as a `folderid`. (TODO: Returned a `folderid` of **0**! WTH?)
+
+
+## save_draft
+Saves a note in your drafts for later editing and sending.
+
+### Params
+* `target`: string, user to address to
+* `note`: string
+* `???`: number (0)
+
+### Response
+Returns the `noteid` and the new `count` of unread notes.
+
+
+## star
+Mark notes as "starred".
+
+### Params
+* `noteids`: array of numbers.
+
+### Response
+Returns the array of note IDs in `noteids` and the new starred count in `count`.
+
+
+## unstar
+Mark notes as "unstarred".
+
+### Params
+* `noteids`: array of numbers.
+
+### Response
+Returns the array of note IDs in `noteids` and the new starred count in `count`.
