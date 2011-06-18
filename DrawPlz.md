@@ -1,17 +1,17 @@
 This object deals with anything Muro-related.
 
 ## get_buy_modal
-Possibly returns the modal to buy brushes?
+Returns the [[Dialog]] to buy brushsets for you/others.
 
 ### Usage
-* TODO: Used when buying brushes for others/self?
+* Used when buying brushsets for others/self.
 
 ### Params
-* `brushpack` (?): number (i.e. 2 for dragonpack ???)
-* `deviantid` (?): number, Deviant you are buying brushes for?
+* `brushpack`: number (i.e. 2 for dragon pack, 3 for bottlebrush pack)
+* `deviantid`: number, Deviant you want to buy brushesets for
 
 ### Response
-TODO: capture this
+Returns a typical modal dialog, with HTML and CSS.
 
 
 ## get_brushes
