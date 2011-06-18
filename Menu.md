@@ -4,9 +4,10 @@ Returns basic info on the current page and the pages below it.
 ### Usage
 * When navigating via DiFi
 * When using the mood explorer for comments
+* When loading a list of friends in a Modal
 
 ### Params
-* `path`: string, path to the current page (i.e. "gallections/danopia/20" or "mood")
+* `path`: string, path to the current page (i.e. "gallections/danopia/20", "friends/danopia", "mood")
 * `depth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
 
 ### Response
