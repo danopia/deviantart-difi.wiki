@@ -16,8 +16,10 @@ Generates HTML to represent something (a deviation?)
   * "by:Rusted-Dreams max_age:8h"
   * "by:Rusted-Dreams max_age:8h boost:popular"
   * "by:Rusted-Dreams max_age:8h boost:popular search terms"
+  * "boost:popular max_age:24h meta:all"
+  * "boost:popular boobs"
 * `offset`: number (starts at 0)
-* `perPage`: number (24, 8 in modals)
+* `perPage`: number (24, 8 in modals, 16)
 * `imagesize`: string ("thumb150")
 * `flags`: string ("artist:1,title:1", "")
 
