@@ -22,6 +22,7 @@ The easiest way to divide the docs up is by objects:
 * [[Deviation]]: Managing and favoriting deviations.
 * [[DeviationView]]: Navigating deviations.
 * [[DrawPlz]]: Muro-related methods
+* [[DrawPlzModals]]: Muro-related modals
 * [[Film]]: Get film metadata. Undocumented.
 * [[Friends]]: Manage friends.
 * [[Gallections]]: Manage collections, folders, galleries.
