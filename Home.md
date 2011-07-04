@@ -17,8 +17,9 @@ The easiest way to divide the docs up is by objects:
 * [[Apps]]: Browse the channels at the bottom of certain pages.
 * [[Badges]]: Sending badges to others.
 * [[Comments]]: Previewing and posting comments.
-* [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
+* [[DAChat]]: Provides chat information.
 * [[DASubmitDeviation]]: Categorize and submit deviations.
+* [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
 * [[Deck]]: So far, just views category info.
 * [[Deviation]]: Managing and favoriting deviations.
   * [[DeviationView]]: Navigating deviations.
