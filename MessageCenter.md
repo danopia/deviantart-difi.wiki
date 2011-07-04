@@ -5,7 +5,7 @@ Used to load subpages in the Messaging system.
 * Called when entering "stacks" in the UI.
 
 ### Params
-* `???`: number (i.e. 17054129)
+* `folderid`: number (i.e. 17054129)
 * `messagepath`: string
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
@@ -75,7 +75,7 @@ Removes messages from the notification system.
 * Or when using Delete All.
 
 ### Params
-* `???`: number (i.e. 17054129)
+* `folderid`: number (i.e. 17054129)
 * `messagepath`: string (i.e. "id:devwatch:3:195947827"; see the Paths subsection)
 
 ### Paths
