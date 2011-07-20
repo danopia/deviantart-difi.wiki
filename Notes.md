@@ -10,6 +10,11 @@ Creates a new folder for organizing notes.
 ### Response
 Returns the `foldername` as well as a `folderid`.
 
+##createWarningTemplate
+
+### Params
+* `note_title`: string
+* `note_content`: string
 
 ## delete
 Delete some notes.
@@ -29,6 +34,10 @@ Deletes a custom folder, moving all messages inside to folder `1` (inbox).
 
 ### Response
 Returns an object repeating your `folderid`, and `counts.1` containing the new amount of messages in the inbox, if applicable.
+
+## deleteWarningTemplate
+### Params
+* `templateid`: number.
 
 
 ## display_folder
@@ -70,7 +79,6 @@ Returns the HTML view of a note.
 Returns a two-field object: your provided `noteid` along with an HTML `body`.
 
 To scrape the title, parse for `span.mcb-title`; for the body, scrape `div.mcb-body wrap-text`; for the unformatted body, try `textarea.mcb-body`. `span.mcb-ts` has the time in it and `spam.mcb-whoicon` contains a link, icon, and name of the sender.
-
 
 ## mark_as_read
 Mark notes as "read".
@@ -181,3 +189,9 @@ Mark notes as "unstarred".
 
 ### Response
 Returns the array of note IDs in `noteids` and the new starred count in `count`.
+
+## updateWarningTemplate
+## Params
+* `template_to_update` : string
+* `title` : string
+* `content` : string
