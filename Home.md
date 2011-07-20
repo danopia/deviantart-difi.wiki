@@ -13,6 +13,7 @@ For more info on the basic protocol, see [[Protocol]].
 ## Browsing the Docs
 The easiest way to divide the docs up is by objects:
 
+* [[AdminToolbar]]: The Admin only DiFi calls. They have a toolbar for controlling DA.
 * [[Aggregations]]: Managing folders.
 * [[Apps]]: Browse the channels at the bottom of certain pages.
 * [[Badges]]: Sending badges to others.
