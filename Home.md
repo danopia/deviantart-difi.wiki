@@ -23,6 +23,7 @@ The easiest way to divide the docs up is by objects:
 * [[Deck]]: So far, just views category info.
 * [[Deviation]]: Managing and favoriting deviations.
   * [[DeviationView]]: Navigating deviations.
+* [[DomainMap]]: ???
 * [[DrawPlz]]: Muro-related methods
   * [[DrawPlzModals]]: Muro-related modals
 * [[Film]]: Get film metadata. Undocumented.
