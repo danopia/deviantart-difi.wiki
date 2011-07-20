@@ -1,3 +1,9 @@
+## ban
+### Params
+* `user_id`: number(?)
+* `how_long`: number(?)
+* `reason`: number(?)
+
 ## getForms
 Load different types of moderation reports.
 
@@ -22,3 +28,7 @@ Returns an array of report types. Sample item:
      "editedts":"1301332017",
      "html":"<form> . . . <\/form>",
      "closed_cases":null}
+
+## unban
+### Params
+* `user_id`: number(?)
