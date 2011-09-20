@@ -53,6 +53,7 @@ The easiest way to divide the docs up is by objects:
 * [[ShopModules]]: Shop Modules, Undocumented
 * [[Stash]]: Stash Uploader
 * [[User]]: Check yourself out. ;D
+* [[vms]]: Related to VMS Features
 * [[Wishlist]]: Add/remove items from your wishlist.
 
 ## Other Snippets
