@@ -68,7 +68,7 @@ Remove address either shipping or billing
 ### Params
 * `address_id`: number
 
-## addAdress
+## addAddress
 ### Usage
 Add address either shipping or billing
 
@@ -84,3 +84,28 @@ Add address either shipping or billing
 * `Country`: string
 * `Phone`: number?
 * `type_id`: number (2 = ship |3 = bill)
+
+## removeAddress
+### Usage
+Remove address either shipping or billing
+
+### Params
+* `address_id`: number
+
+## shippingMethods
+### Usage
+Shows shipping methods?
+
+### Params
+* `hash`: sha1 hash of addressId + values in shipment array
+* `node_id`: number (unknown location)
+* `address_id`: number
+* `cart_id`: number from shipment array
+
+## removeStoredCard
+### Usage
+Removes credit/debit card
+
+### Params
+* `card_id`: number
+
