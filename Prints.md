@@ -13,3 +13,8 @@
 ## stats
 ### Params
 * `product_id`: number
+
+## addToMainStore
+### Params
+* `product_ids`: joint by _
+* `item_ids`: joint by -
