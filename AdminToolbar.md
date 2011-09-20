@@ -254,6 +254,11 @@
 * `description`: string
 * `deviation_id`: number (unsure if this is included?)
 
+## fetchDeviationDescription 
+### Params
+* `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
+
 ## moveToScraps
 ### Params
 * `admin_id`: number
