@@ -37,9 +37,10 @@ The easiest way to divide the docs up is by objects:
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
 * [[Moderation]]: Report deviations.
+* [[News]]: Managing News
 * [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Poll]]: Vote in polls.
-* [[Prints]]: Prints
+* [[Prints]]: Managing Prints
 * [[PrintShop]]: Add prints to the cart.
 * [[Ratings]]: Submit/revoke ratings on stuff.
 * [[Resources]]: Load HTML for pages.
