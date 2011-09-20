@@ -309,3 +309,12 @@ Both unknowns must be the same
 ### Params
 * `admin_id`: number
 * `deviation_id`: number (unsure if this is included?)
+
+## getUserId
+### Params
+* `username`: string
+
+## undeleteDeviation
+### Params
+* `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
