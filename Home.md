@@ -43,5 +43,6 @@ The easiest way to divide the docs up is by objects:
 * [[Ratings]]: Submit/revoke ratings on stuff.
 * [[Resources]]: Load HTML for pages.
 * [[Settings]]: Change site-wide settings.
+* [[ShopModules]]: Shop Modules, Undocumented
 * [[User]]: Check yourself out. ;D
 * [[Wishlist]]: Add/remove items from your wishlist.
