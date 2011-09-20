@@ -35,6 +35,7 @@ The easiest way to divide the docs up is by objects:
   * [[GrusersModules]]: Manage modules on your profile page.
   * [[GrusersSubmitToGroupsModule]]: Submit art to groups.
   * [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
+* [[Logs]]: Unknown use
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
 * [[Moderation]]: Report deviations.
