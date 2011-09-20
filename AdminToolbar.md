@@ -133,3 +133,7 @@
 ### Params
 * `username`: string
 * `reason`: string
+
+## deleteUserPoll
+### Params
+* `user_id`: number
