@@ -15,4 +15,4 @@
 ## move
 ### Params
 * `admin_id`: number?
-* `section`: string
+* `category`: string
