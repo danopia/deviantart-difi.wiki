@@ -39,6 +39,7 @@ The easiest way to divide the docs up is by objects:
 * [[Moderation]]: Report deviations.
 * [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Poll]]: Vote in polls.
+* [[Prints]]: Prints
 * [[PrintShop]]: Add prints to the cart.
 * [[Ratings]]: Submit/revoke ratings on stuff.
 * [[Resources]]: Load HTML for pages.
