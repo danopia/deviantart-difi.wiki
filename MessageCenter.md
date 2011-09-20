@@ -113,3 +113,10 @@ Moves messages to a folder?
 * `path`: string (folder?)
 * `devid`: number
 * `message_id`: messages id
+
+## trash_message
+Trash messages
+
+### Params
+* `path`: string (folder?) ???
+* `message_id`: messages id
