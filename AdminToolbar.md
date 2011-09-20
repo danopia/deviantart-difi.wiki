@@ -184,3 +184,77 @@ None
 * `username`: string
 * `gallery_type`: number (20, 21 etc)
 
+## getReleaseForms
+### Params
+* `deviation_id`: number
+
+## addPolicyViolation
+### Params
+* `admin_id`: number
+* `reason`: string
+* `unknown`: number (always 1)
+
+## addCopyrightViolation
+### Params
+* `admin_id`: number
+* `reason`: string
+* `unknown`: number (always 1)
+
+## purgeFullview
+### Params
+* `admin_id`: number
+
+## purgeDeviation
+### Params
+* `admin_id`: number
+
+## undeleteDeviation
+### Params
+* `admin_id`: number
+
+## editDeviationDescription
+### Params
+* `admin_id`: number
+* `description`: string
+
+## moveToScraps
+### Params
+* `admin_id`: number
+
+## relocateDeviation
+### Params
+* `admin_id`: number
+* `reason`: string
+* `category`: string?
+
+## requestNarf
+### Params
+* `admin_id`: number
+
+## requestSprf
+### Params
+* `admin_id`: number
+
+## requestModelRelease
+### Params
+* `admin_id`: number
+
+## fixPreview
+### Params
+* `admin_id`: number
+
+## resetGroupExclusive
+### Params
+* `admin_id`: number
+
+## setMatureContent
+### Params
+* `admin_id`: number
+* `unknown`: number (0 to unset, 1 to set)
+* `unknown`: number (0 to unset, 1 to set)
+
+Both unknowns must be the same
+
+## fixDeviationCommentCount
+### Params
+* `admin_id`: number
