@@ -1,8 +1,8 @@
 ## checkUser
-TODO: WTF does this do?
+Seems to check user privs?
 
 ### Usage
-TODO
+Check user privs to pop sign up if needed
 
 ### Params
 None
