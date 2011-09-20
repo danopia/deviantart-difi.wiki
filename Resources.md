@@ -42,3 +42,18 @@ Returns some HTML and misc. info:
      "order":null,
      "pimpingBanner":"",
      "displayStream":null}
+
+## htmlFromRID
+Generates HTML from resource ID?
+
+### Usage
+Unknown
+
+### Params
+* `unknown`: (rid[0])
+* `unknown`: (rid[1])
+* `imagesize`: string ("thumb150")
+* `flags`: string ("artist:1,title:1", "")
+
+### Response
+Unknown, most likely html
