@@ -46,3 +46,17 @@ HTML string, for example:
     "Hey! <a href=\"http:\/\/rickrollplz.deviantart.com\/\"><img class=\"avatar\"
      src=\"http:\/\/a.deviantart.net\/avatars\/r\/i\/rickrollplz.gif?4\" alt=\":iconrickrollplz:\"
      title=\"rickrollplz\"\/><\/a>"
+
+## privileged_categories
+Returns list of privileged categories
+
+### Usage
+* Unknown, possibly to recognize hidden categories?
+
+### Params
+None
+
+### Response
+Array of categories
+
+    [{"title":"Applications","path":["artid","3383"]},{"title":"Customization > Skins & Themes > Internet Utilities > Deviantart.com Skins","path":["artid","1364"]},{"title":"deviantART Related > deviantWEAR & Prints > Featured Action Shots","path":["artid","1860"]},{"title":"deviantART Related > deviantWEAR & Prints > For Sale","path":["artid","1834"]},{"title":"deviantART Related > deviantWEAR & Prints > Reprinting","path":["artid","1835"]},{"title":"deviantART Related > deviantWEAR & Prints > Sold Out","path":["artid","1836"]},{"title":"Journals > General","path":["artid","3486"]}]
