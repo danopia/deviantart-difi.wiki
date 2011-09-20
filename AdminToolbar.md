@@ -155,9 +155,9 @@
 
 ## changeChatroomOwner
 ### Params
-* `username`: string
-* `reason`: string
 * `admin_id`: number
+* `new_owner`: string
+* `reason`: string
 
 ## zapJournalFromTodayPage
 ### Params
@@ -165,6 +165,11 @@
 
 ## unzapJournalFromTodayPage
 ### Params
+* `admin_id`: number
+
+## deleteUserPoll
+### Params
+* `poll_id`: number?
 * `admin_id`: number
 
 ## deleteUserJournal
@@ -219,68 +224,83 @@
 * `admin_id`: number
 * `reason`: string
 * `unknown`: number (always 1)
+* `deviation_id`: number  (unsure if this is included?)
 
 ## addCopyrightViolation
 ### Params
 * `admin_id`: number
 * `reason`: string
 * `unknown`: number (always 1)
+* `deviation_id`: number (unsure if this is included?)
 
 ## purgeFullview
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## purgeDeviation
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## undeleteDeviation
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## editDeviationDescription
 ### Params
 * `admin_id`: number
 * `description`: string
+* `deviation_id`: number (unsure if this is included?)
 
 ## moveToScraps
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## relocateDeviation
 ### Params
 * `admin_id`: number
 * `reason`: string
 * `category`: string?
+* `deviation_id`: number (unsure if this is included?)
 
 ## requestNarf
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## requestSprf
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## requestModelRelease
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## fixPreview
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## resetGroupExclusive
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
 
 ## setMatureContent
 ### Params
 * `admin_id`: number
 * `unknown`: number (0 to unset, 1 to set)
 * `unknown`: number (0 to unset, 1 to set)
+* `deviation_id`: number (unsure if this is included?)
 
 Both unknowns must be the same
 
 ## fixDeviationCommentCount
 ### Params
 * `admin_id`: number
+* `deviation_id`: number (unsure if this is included?)
