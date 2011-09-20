@@ -210,3 +210,9 @@ Moves note
 ### Params
 * `path`: string (folder?)
 * `messageid`: number
+
+## delete_note
+Deletes note
+
+### Params
+* `messageid`: number
