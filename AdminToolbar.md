@@ -95,68 +95,82 @@
 ## unbanFromUsingDrawTool
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unbanFromForums
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unbanFromOrdering
 ### Params
 * `user_id`: number(?)
 * `reason`: string(?)
+* `admin_id`: number
 
 ## unbanFromPortfolio
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unbanUser
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unbanUserFromCritiques
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unbanUserFromHelpDesk
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unbanUserFromShoutbox
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## unblockUserFromMature
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## gruserPageReset
 ### Params
 * `gruser_id`: number(?)
+* `admin_id`: number
 
 ## gruserModuleRemove
 ### Params
 * `gruser_id`: number(?)
+* `admin_id`: number
 
 ## galleryFolderDisableCSS
 ### Params
 * `gallery_id`: number(?)
+* `admin_id`: number
 
 ## changeChatroomOwner
 ### Params
 * `username`: string
 * `reason`: string
+* `admin_id`: number
 
 ## zapJournalFromTodayPage
 ### Params
-None
+* `admin_id`: number
 
 ## unzapJournalFromTodayPage
 ### Params
-None
+* `admin_id`: number
 
 ## deleteUserJournal
 ### Params
 * `journal_id`: number?
+* `admin_id`: number
 
 ## clearUserCache
 ### Params
