@@ -28,6 +28,7 @@ The easiest way to divide the docs up is by objects:
 * [[DrawPlz]]: Muro-related methods
   * [[DrawPlzModals]]: Muro-related modals
 * [[Film]]: Get film metadata. Undocumented.
+* [[Forum]]: Manage forums
 * [[Friends]]: Manage friends.
 * [[Gallections]]: Manage collections, folders, galleries.
 * [[Grusers]]: Manage users.
