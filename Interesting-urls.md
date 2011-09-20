@@ -1,4 +1,5 @@
 Some URLs which could be useful, theoretical variable in brackets.
+
 * http://admin.deviantart.com/deviantwear/submit/?deviationid=(devid) - Add to Store?
 * http://admin.deviantart.com/prints/details/(printid) - Show print details
 * http://admin.deviantart.com/dd/(devid) - Make a DD
