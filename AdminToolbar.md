@@ -119,11 +119,11 @@
 
 ## gruserPageReset
 ### Params
-* `user_id`: number(?)
+* `gruser_id`: number(?)
 
 ## gruserModuleRemove
 ### Params
-* `user_id`: number(?)
+* `gruser_id`: number(?)
 
 ## galleryFolderDisableCSS
 ### Params
@@ -134,6 +134,14 @@
 * `username`: string
 * `reason`: string
 
-## deleteUserPoll
+## zapJournalFromTodayPage
 ### Params
-* `user_id`: number
+None
+
+## unzapJournalFromTodayPage
+### Params
+None
+
+## deleteUserJournal
+### Params
+* `journal_id`: number?
