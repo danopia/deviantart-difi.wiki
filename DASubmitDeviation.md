@@ -60,3 +60,15 @@ None
 Array of categories
 
     [{"title":"Applications","path":["artid","3383"]},{"title":"Customization > Skins & Themes > Internet Utilities > Deviantart.com Skins","path":["artid","1364"]},{"title":"deviantART Related > deviantWEAR & Prints > Featured Action Shots","path":["artid","1860"]},{"title":"deviantART Related > deviantWEAR & Prints > For Sale","path":["artid","1834"]},{"title":"deviantART Related > deviantWEAR & Prints > Reprinting","path":["artid","1835"]},{"title":"deviantART Related > deviantWEAR & Prints > Sold Out","path":["artid","1836"]},{"title":"Journals > General","path":["artid","3486"]}]
+
+## format_literature
+Returns preview of literature
+
+### Usage
+* Show preview of literature
+
+### Params
+* `literature`: string
+
+### Response
+Formatted literature in HTML.
