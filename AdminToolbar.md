@@ -116,3 +116,15 @@
 ## unblockUserFromMature
 ### Params
 * `user_id`: number(?)
+
+## gruserPageReset
+### Params
+* `user_id`: number(?)
+
+## gruserModuleRemove
+### Params
+* `user_id`: number(?)
+
+## galleryFolderDisableCSS
+### Params
+* `gallery_id`: number(?)
