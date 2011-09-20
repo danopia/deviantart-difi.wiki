@@ -41,6 +41,7 @@ The easiest way to divide the docs up is by objects:
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
 * [[Moderation]]: Report deviations.
+* [[Mood]]: Mood information
 * [[News]]: Managing News
 * [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Poll]]: Vote in polls.
