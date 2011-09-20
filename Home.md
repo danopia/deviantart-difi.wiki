@@ -17,6 +17,7 @@ The easiest way to divide the docs up is by objects:
 * [[Aggregations]]: Managing folders.
 * [[Apps]]: Browse the channels at the bottom of certain pages.
 * [[Badges]]: Sending badges to others.
+* [[CommentAttributes]]: Managing comments
 * [[Comments]]: Previewing and posting comments.
 * [[DAChat]]: Provides chat information.
 * [[DASubmitDeviation]]: Categorize and submit deviations.
