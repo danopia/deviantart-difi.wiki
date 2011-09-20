@@ -50,7 +50,6 @@ Return a list of message objects with some HTML. Example item:
          { . . . }
         ]}}
 
-
 ## set_settings
 Saves settings for the Message Center.
 
@@ -98,3 +97,19 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
+
+## move_messages
+Moves messages to a folder?
+
+### Params
+* `path`: string (folder?)
+* `devid`: number
+* `query`: query string
+
+## move_message
+Moves messages to a folder?
+
+### Params
+* `path`: string (folder?)
+* `devid`: number
+* `message_id`: messages id
