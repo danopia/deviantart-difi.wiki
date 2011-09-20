@@ -30,3 +30,13 @@ Loading deck items?
 
 ### Response
 Unknown
+
+## deleteDeckItem
+### Usage
+Deleting deck items?
+
+### Params
+* `deck_id`: number?
+
+### Response
+Unknown
