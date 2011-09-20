@@ -18,3 +18,15 @@ Returns a list of title/description pairs, for display. The descriptions contain
                      pencils, ink, paint, markers, etc.</p>"},
      . . .
     ]
+
+## loadDeckItemsMulti
+Load Deck Items
+
+### Usage
+Loading deck items?
+
+### Params
+* `deck_id`: number?
+
+### Response
+Unknown
