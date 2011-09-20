@@ -195,3 +195,11 @@ Returns the array of note IDs in `noteids` and the new starred count in `count`.
 * `template_to_update` : string
 * `title` : string
 * `content` : string
+
+## issueWarning
+## Params
+* `username` : string
+* `item_type` : number?
+* `item_id` : number
+* `admin_id`: number
+* `message`: string
