@@ -145,3 +145,42 @@ None
 ## deleteUserJournal
 ### Params
 * `journal_id`: number?
+
+## clearUserCache
+### Params
+* `admin_id`: number
+
+## getLastUserVisit
+### Params
+* `admin_id`: number
+
+## updateUserMessages
+### Params
+* `admin_id`: number
+
+## resetPublicDateOfBirth
+### Params
+* `admin_id`: number
+
+## purgeIcon
+### Params
+* `admin_id`: number
+
+## purgeSignature
+### Params
+* `admin_id`: number
+* `comment_id`: 1 (always 1 in this case)
+
+## renameCollection
+### Params
+* `admin_id`: number
+* `gallery_id`: number
+* `new_name`: string
+* `gallery_type`: fav, gallery, collection (I think?)
+* `clear_icon`: Boolean
+
+## get_gallections_info_by_username
+## Params
+* `username`: string
+* `gallery_type`: number (20, 21 etc)
+
