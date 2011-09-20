@@ -51,3 +51,20 @@ Previews a comment, parsing all formatting into HTML.
 Returns a simple string with the HTML version of the comment. Example:
 
     "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
+
+## getBodies
+Returns a comment in HTML
+
+### Usage
+* When viewing a comment?
+
+### Params
+* `comment_id`: number
+* `type_id`: number
+* `item_id`: number
+* `user_id`: number (for sig)
+
+### Response
+Returns the comment in HTML
+
+    "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
