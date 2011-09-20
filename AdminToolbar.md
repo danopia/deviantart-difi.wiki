@@ -128,3 +128,8 @@
 ## galleryFolderDisableCSS
 ### Params
 * `gallery_id`: number(?)
+
+## changeChatroomOwner
+### Params
+* `username`: string
+* `reason`: string
