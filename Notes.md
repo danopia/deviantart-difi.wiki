@@ -203,3 +203,10 @@ Returns the array of note IDs in `noteids` and the new starred count in `count`.
 * `item_id` : number
 * `admin_id`: number
 * `message`: string
+
+## move_note
+Moves note
+
+### Params
+* `path`: string (folder?)
+* `messageid`: number
