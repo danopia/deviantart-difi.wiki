@@ -50,3 +50,6 @@ The easiest way to divide the docs up is by objects:
 * [[ShopModules]]: Shop Modules, Undocumented
 * [[User]]: Check yourself out. ;D
 * [[Wishlist]]: Add/remove items from your wishlist.
+
+## Other Snippets
+* [[Admin Privs]]: List of Admin Privs and associated ids.
