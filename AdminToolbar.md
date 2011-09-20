@@ -8,6 +8,7 @@
 * `user_id`: number(?)
 * `howlong`: number ( 0 is forever )
 * `banreason`: string (?)
+* `admin_id`: number
 
 ## banEmailOfUser
 * Makes a curtain user's email unusable on DA.
@@ -19,6 +20,7 @@
 * `user_id`: number(?)
 * `howlong`: number ( 0 is forever )
 * `banreason`: string (?)
+* `admin_id`: number
 
 ## banEmailProviderOfUser
 * Makes it so a user is unable to use a certain email provider such as GMail.
@@ -30,23 +32,28 @@
 * `user_id`: number(?)
 * `howlong`: number ( 0 is forever )
 * `banreason`: string (?)
+* `admin_id`: number
 
 ## banFromForums
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## banFromOrdering
 ### Params
 * `user_id`: number(?)
 * `reason`: string(?)
+* `admin_id`: number
 
 ## banFromPortfolio
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## banFromUsingDrawTool
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## banUser
 ### Usage
@@ -58,27 +65,32 @@
 * `banreason`: string (?)
 * `deleteallcontent`: bool ( 1, 0 )
 * `mark_all_comments_as_spam`: bool ( 1, 0 )
+* `admin_id`: number
 
 ## banUserFromCritiques
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## banUserFromHelpDesk
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## banUserFromShoutbox
 ### Params
 * `user_id`: number(?)
 * `how_long`: number(?)
+* `admin_id`: number
 
 ## blockUserFromMature
 ### Params
 * `user_id`: number(?)
+* `admin_id`: number
 
 ## getReleaseForms
 ### Params
-* `deviantion_id` : number
+* `deviation_id` : number
 
 ## unbanFromUsingDrawTool
 ### Params
@@ -180,7 +192,7 @@ None
 * `clear_icon`: Boolean
 
 ## get_gallections_info_by_username
-## Params
+### Params
 * `username`: string
 * `gallery_type`: number (20, 21 etc)
 
