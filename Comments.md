@@ -79,3 +79,17 @@ In Message Center "View Original"?
 
 ### Response
 Returns the comment in HTML
+
+## getArtistComment
+Grabs the artist comment for a deviation
+
+### Params
+* `deviation_id`: number
+
+## getThread
+Grabs thread
+
+### Params
+* `typeid`: number
+* `item_id`: number (item id of thread you want)
+* `unknown`: number
