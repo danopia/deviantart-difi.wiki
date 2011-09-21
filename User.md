@@ -42,3 +42,11 @@ Sets your user status.
 
 ### Response
 Returns `null` on success, object with user-friendly 'error' key on error
+
+## setPublicBirthdayOptions
+Set option to show birthday publicly
+
+### Params
+* `user_id`: number
+* `dob_public`: number (0 = don't show, 1 = month and day, 2 = show full age/birthday)
+* `dob`: date of birth in year-month-day format
