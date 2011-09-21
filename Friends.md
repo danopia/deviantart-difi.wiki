@@ -52,3 +52,25 @@ Updates a [[DeviantWATCH]] friendship's flags.
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
+
+## removeWatch
+Removes friend from watch
+
+### Params
+* `username`: string
+* `unwatch_bit`: string (what to unwatch e.g. devwatch&tg=polls)
+
+## removeWatchKeepMessages
+Removes friend from watch but keeps messages in center?
+
+### Params
+* `username`: string
+* `unwatch_bit`: string (what to unwatch e.g. devwatch&tg=polls)
+
+## removeAllMessages
+Removes all messages by a user?
+
+### Params
+* `username`: string
+* `query`: string (what to unwatch e.g. devwatch&tg=polls)
+* `filter`: string (purpose unknown as of yet)
