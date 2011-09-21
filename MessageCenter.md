@@ -120,3 +120,23 @@ Trash messages
 ### Params
 * `path`: string (folder?) ???
 * `message_id`: messages id
+
+## create_folder
+Creates a folder, if name not set, defaults to Devious Folder
+
+### Params
+* `foldername`: string
+
+## delete_folder
+Deletes a folder
+
+### Params
+* `folderid`: number
+
+## rename_folder
+Renames a folder
+
+## Params
+* `folderid`: string ??
+* `new_name`: string
+
