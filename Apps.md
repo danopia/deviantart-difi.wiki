@@ -39,3 +39,9 @@ Resets app channels?
 
 ### Params
 None
+
+## setApps
+Saves chosen channels
+
+### Params
+* `appid`: number
