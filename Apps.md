@@ -45,3 +45,16 @@ Saves chosen channels
 
 ### Params
 * `appid`: number
+
+## vote 
+Votes on poll in channels at bottom of dA
+
+### Params
+* `Poll_id`: number
+* `Answer_id`: number
+
+## getPoll
+Gets poll for in footer
+
+### Params
+* `offset`: number
