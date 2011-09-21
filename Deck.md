@@ -40,3 +40,15 @@ Deleting deck items?
 
 ### Response
 Unknown
+
+## loadLicense
+Loads license information
+
+### Params
+* `license_type`: string?
+
+## loadLicenseHelp
+Loads license help
+
+### Params
+* `license_type`: string?
