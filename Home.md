@@ -29,6 +29,7 @@ The easiest way to divide the docs up is by objects:
 * [[DomainMap]]: ???
 * [[DrawPlz]]: Muro-related methods
   * [[DrawPlzModals]]: Muro-related modals
+* [[DREAlerts]]: DRE alerting of objects
 * [[Film]]: Get film metadata. Undocumented.
 * [[Forum]]: Manage forums
 * [[Friends]]: Manage friends.
