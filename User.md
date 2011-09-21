@@ -56,3 +56,40 @@ Get your current status
 
 ### Params
 None
+
+## setDetails
+Sets details on welcome page
+
+### Params
+* `user_id`: number
+* `type_id`: number (related to things like "Software Developer")
+* `country_id`: number (country id on welcome page)
+
+## signupGuideDone
+When signup guide is done
+
+### Params
+* `done`: number (1)
+
+## resetAvatar
+Resets avatar?
+
+### Params
+* `user_id`: number
+
+## setAvatar
+Sets avatar?
+
+### Params
+* `user_id`: number
+* `deck_id`: number (unknown)
+* `position_x`: number
+* `position_y`: number
+* `position_dx`: number
+
+## avatarChangeStatus
+Unknown 
+
+### Params
+* `unknown`:
+* `unknown`:
