@@ -38,3 +38,7 @@ TODO
 
 ### Response
 Returns null on success.
+
+## getUserCompactHeader
+### Params
+* `groupname`: string?
