@@ -44,6 +44,7 @@ The easiest way to divide the docs up is by objects:
 * [[Mood]]: Mood information
 * [[News]]: Managing News
 * [[Notes]]: Browse and create notes. Mostly undocumented.
+* [[Points]]: Give points
 * [[Poll]]: Vote in polls.
 * [[Prints]]: Managing Prints
 * [[PrintShop]]: Add prints to the cart.
