@@ -33,3 +33,9 @@ None.
 
 ### Response
 Returns a raw HTML string. And a rather long one, too. It has renderings of deviations in it, and there's not much to parse easily.
+
+## reset
+Resets app channels?
+
+### Params
+None
