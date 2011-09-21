@@ -67,4 +67,15 @@ Returns a comment in HTML
 ### Response
 Returns the comment in HTML
 
-    "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
+## getParent
+Returns parent?
+
+### Usage
+In Message Center "View Original"?
+
+### Params
+* `comment_id`: number
+* `item_id`: number
+
+### Response
+Returns the comment in HTML
