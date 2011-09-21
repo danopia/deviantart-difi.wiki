@@ -50,3 +50,9 @@ Set option to show birthday publicly
 * `user_id`: number
 * `dob_public`: number (0 = don't show, 1 = month and day, 2 = show full age/birthday)
 * `dob`: date of birth in year-month-day format
+
+## getStatus
+Get your current status
+
+### Params
+None
