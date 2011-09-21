@@ -99,7 +99,6 @@ Mark notes as "unread".
 ### Response
 Returns the array of note IDs in `noteids` and the new unread count in `count`.
 
-
 ## move
 Moves some notes to a new folder. Errors if they're already there, apparently.
 
@@ -213,6 +212,18 @@ Moves note
 
 ## delete_note
 Deletes note
+
+### Params
+* `messageid`: number
+
+## display_draft
+Displays a note draft?
+
+### Params
+* `messageid`: number
+
+## display
+Displays a note
 
 ### Params
 * `messageid`: number
