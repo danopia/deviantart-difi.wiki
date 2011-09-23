@@ -5,6 +5,8 @@ Virtually all of the included calls were obtained by entering the following filt
 
     http.request.uri contains "/difi/" or (data-text-lines contains "DiFi" and data-text-lines contains "status")
 
+Other calls were found by looking through the javascript files on deviantART either using grep to find DiFi calls or by looking by hand.
+
 ## Protocol Basics
 DiFi calls are sent to `/global/difi/`. HTTP request verbs are either `GET` or `POST`, based on the type of action requested (auth-dependent actions always use POST). A list of DiFi call requests are sent in the c[] param; more than one call may be performed per HTTP request. Each call names an object to perform the call on, a method to call on the object, and a list of params.
 
