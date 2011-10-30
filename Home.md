@@ -1,5 +1,5 @@
 # DiFi Documentation Home
-My goal with this wiki is to document DeviantART's DiFi protocol as much as I can. The name "difi" apparently stands for "deviantART interactive fragmented interface" according to dA lore. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. I personally am using my research to build an Android DeviantART application.
+The goal with this wiki is to document DeviantART's DiFi protocol as much as we can. The name "difi" apparently stands for "deviantART interactive fragmented interface" according to dA lore. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. 
 
 Virtually all of the included calls were obtained by entering the following filter into Wireshark and surfing dA:
 
@@ -63,3 +63,6 @@ The easiest way to divide the docs up is by objects:
 ## Other Snippets
 * [[Admin Privs]]: List of Admin Privs and associated ids.
 * [[Interesting URLs]]: List of interesting URLs on dA.
+
+#### Disclaimer
+_DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
