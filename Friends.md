@@ -74,3 +74,13 @@ Removes all messages by a user?
 * `username`: string
 * `query`: string (what to unwatch e.g. devwatch&tg=polls)
 * `filter`: string (purpose unknown as of yet)
+
+## getFriendsCount
+Removes all messages by a user?
+
+### Params
+* None
+
+### Response
+
+Count of friends
