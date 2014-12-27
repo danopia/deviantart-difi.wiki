@@ -60,9 +60,9 @@ Previews a comment, parsing all formatting into HTML, new dA-call.
 
 ### Params
 * `comment`: string (i.e. "Hey, what's up? :P")
-* bool:"1" TODO
-* bool:"1" TODO
-* ID:"426223868" TODO
+* `bool`:"1" TODO
+* `bool`:"1" TODO
+* `ID`:"426223868" TODO
 
 ### Response
 Returns a simple string with the HTML version of the comment.
