@@ -52,6 +52,32 @@ Returns a simple string with the HTML version of the comment. Example:
 
     "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
 
+##preview_v2
+Previews a comment, parsing all formatting into HTML, new dA-call.
+
+### Usage
+* When previewing a comment.
+
+### Params
+* `comment`: string (i.e. "Hey, what's up? :P")
+* bool:"1" TODO
+* bool:"1" TODO
+* ID:"426223868" TODO
+
+### Response
+Returns a simple string with the HTML version of the comment.
+
+###JS Example (from dAhub Contest widget):
+
+    DiFi.pushPost("Comments","preview_v2",[zwiicon,"1","1","426223868"],function(success, data){
+        var imgrex=/<a (?:[^>]*?)><img (?:[^>]*?)><\/a>/gi;
+        var iconlist=data.response.content.match(imgrex);
+        $("<div id='dahub_icon_temp'>").attr("data",JSON.stringify(iconlist)).appendTo($("body"));
+        $("#dAhub_CM_Tab.selected").click();
+    });
+    DiFi.send();
+
+
 ## getBodies
 Returns a comment in HTML
 
