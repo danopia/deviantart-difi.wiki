@@ -14,10 +14,12 @@ For more info on the basic protocol, see [[Protocol]].
 
 ##Userscript Requests
 The easiest third-party opportunity is to use userscripts which are basically javascript-injections e.g. using 
+
 *Firefox' [Greasemonkey](https://addons.mozilla.org/de/firefox/addon/greasemonkey/), 
 *Opera's [Violentmonkey](https://addons.opera.com/de/extensions/details/violent-monkey/?display=en), 
 *Chrome's [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or 
 *Safari's [Ninjakit](http://www.deviantart.com/users/outgoing?http://ss-o.net/safari/extension/NinjaKit.safariextz).
+
 [[JS_Access]] shows you how to use DIFI-requests in GET and POST using javascript, especially within userscripts.    
 
 ## Browsing the Docs
