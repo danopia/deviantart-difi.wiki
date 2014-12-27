@@ -3,6 +3,7 @@ Loads the dynamic Give menu on Deviant's pages.
 
 ### Usage
 * When loading the Give menu.
+* replicate it as POST request in userscripts.
 
 ### Params
 * `deviant`: string, names the target page (i.e. "BrenTayB")
