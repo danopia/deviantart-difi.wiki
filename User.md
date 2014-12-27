@@ -8,6 +8,14 @@ Loads the dynamic Give menu on Deviant's pages.
 ### Params
 * `deviant`: string, names the target page (i.e. "BrenTayB")
 
+### Javascript example (from AMALL):
+
+    DiFi.pushPost("User","getGiveMenu",[u],function (success, data) {
+        if (success&&data.response.content.html.indexOf("Give a <span>Llama Badge")===-1)
+            $(".amall-give[pruf="+u+"]").addClass('amall-already').removeClass('amall-working');
+    });
+    DiFi.send();
+
 ### Response
 Returns a [[Dialog]] object, which resembles:
 
