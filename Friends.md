@@ -42,15 +42,16 @@ Returns an array of friends. Example friend object:
 ###JS example
 
     GM_xmlhttpRequest({
-    method: 'GET',
-    url: "http://www.deviantart.com/global/difi.php?c[]=Friends;getFriendsMenu;0,"+offset+"&t=xml&t=json",
-    onload: function (responseDetails) {
-        var data=JSON.parse("("+responseDetails.responseText+")");
-        console.log(data);	
-    },
-    onerror:function(data){
-        console.log(data.responseText)	
-    }})
+        method: 'GET',
+        url: "http://www.deviantart.com/global/difi.php?c[]=Friends;getFriendsMenu;0,"+offset+"&t=xml&t=json",
+        onload: function (responseDetails) {
+            var data=JSON.parse("("+responseDetails.responseText+")");
+            console.log(data);	
+        },
+        onerror:function(data){
+            console.log(data.responseText);
+        }
+    });
 
 ## setAttributes
 Updates a [[DeviantWATCH]] friendship's flags.
