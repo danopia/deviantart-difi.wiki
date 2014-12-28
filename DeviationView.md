@@ -60,3 +60,23 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
        "deviation_width":"1024",
        "pimp_deviation_artist":"Coz-man",
        "deviationid":190209552}}
+
+##getAllGroups
+
+### Usage
+* Get a list of groups a deviation is submitted to
+* to replicate you can use a GET-request
+
+### Params
+* `deviationid`: number
+
+###JS example
+
+    var duser=$("div.dev-title-container h1 a.u").html().toLowerCase(); //author's name toLower
+    var devid=$("div.dev-title-container h1 a").first().attr("href").match(/\d+$/i); //deviation-id
+    $.ajax({
+        mimeType: "text/html; charset=ISO-8859-1", //sometimes some strange behavior without charset...
+        url: "http://"+duser+".deviantart.com/global/difi/?c[]=%22DeviationView%22,%22getAllGroups%22,["+devid+"]&t=xml"
+    }).done(function(data){
+        console.log(data)
+    });
