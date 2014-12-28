@@ -12,6 +12,22 @@ Used to load subpages in the Messaging system.
   * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page.
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
   * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
+* `available classes are`:
+  * `oq:fb_comments:0:0:f`  main comments
+  * `oq:fb_replies:0:0:f`   main replies
+  * `oq:notes_unread:0:0:f` unread notes
+  * `oq:notices:0:0:f` hot topics
+  * `oq:contests:0:0:f` contest announcements
+  * `oq:fb_activity:0:0:f` main activity
+  * `oq:fb_critiques:0:0:f` critiques on your own art
+  * `oq:correspondence:0:0:f` correspondences
+  * `oq:devwatch:0:0:f:tg=deviations` deviations
+  * `oq:devwatch:0:0:f:tg=forums` forums responses (no news!)
+  * `oq:devwatch:0:0:f:tg=journals` journals
+  * `oq:devwatch:0:0:f:tg=polls` polls
+  * `oq:devwatch:0:0:f:tg=critiques` critiques from watched people
+  * `oq:bulletins:0:0:f` bulletins from groups
+  * `oq:zendesk:0:0:f` zendesk replies
 
 ### Response
 Return a list of message objects with some HTML. Example item:
