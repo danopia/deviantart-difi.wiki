@@ -67,6 +67,14 @@ Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead 
      "offset":0,
      "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    "}
 
+### JS example
+
+    DiFi.pushPost('Notes', 'display_folder', [1,i,true], function (C, B, F, D) {
+        if (B.response.status == 'SUCCESS') {
+            console.log(B.response.content.body);
+        }
+    });
+    DiFi.send();
 
 ## display_note
 Returns the HTML view of a note.
