@@ -72,9 +72,10 @@ Removes messages from the notification system.
 ### Usage
 * Called when clicking the red X on a message,
 * Or when using Delete All.
+* Replicate using POST-requests in Javascript
 
 ### Params
-* `folderid`: number (i.e. 17054129)
+* `userid`: number (i.e. 17054129)
 * `messagepath`: string (i.e. "id:devwatch:3:195947827"; see the Paths subsection)
 
 ### Paths
@@ -97,6 +98,15 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
+
+###JS Example
+
+    var userid= /{"(\d+),oq:/.exec(document.body.innerHTML)[1];
+    var lastakt=hintlist[$(this).attr("hintlistid")].msgid;
+    unsafeWindow.DiFi.pushPost("MessageCenter", "trash_messages", [userid, "id:fb_activity:"+lastakt],function(a,s){
+        console.log(a,s);
+    });
+				
 
 ## move_messages
 Moves messages to a folder?
