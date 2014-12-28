@@ -20,9 +20,10 @@ Example content object:
 
 ### Usage
 * Called when the "Friends" button is clicked in the menu bar.
+* to replicate this you can use a GET-request
 
 ### Params
-* `???`: number (1)
+* `mode`: number:  `0`: watching, `1` is for friends.
 
 ### Response
 Returns an array of friends. Example friend object:
@@ -38,7 +39,18 @@ Returns an array of friends. Example friend object:
 
 `"lastvisit"` can also be "Invisible" instead of a time string.
 
+###JS example
 
+    GM_xmlhttpRequest({
+    method: 'GET',
+    url: "http://www.deviantart.com/global/difi.php?c[]=Friends;getFriendsMenu;0,"+offset+"&t=xml&t=json",
+    onload: function (responseDetails) {
+        var data=JSON.parse("("+responseDetails.responseText+")");
+        console.log(data);	
+    },
+    onerror:function(data){
+        console.log(data.responseText)	
+    }})
 
 ## setAttributes
 Updates a [[DeviantWATCH]] friendship's flags.
