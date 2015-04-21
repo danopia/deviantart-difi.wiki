@@ -30,10 +30,10 @@
 
 ## hide
 ### Params
-* `admin_id`: number (unsure?)
+<!-- * `admin_id`: number (unsure?)
 * `comment_id`: number
 * `item_id`: number 
-* `type_id`: number (message type ID?)
+* `type_id`: number (message type ID?) -->
 
 ## unhide
 ### Params
