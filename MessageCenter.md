@@ -74,7 +74,7 @@ Saves settings for the Message Center.
 
 ### Params
 * `settingpath`: string
-  * "fb_activity:b:list" to reorder the Activity messages to oldest-first, ":f:" for newest-first.
+  * "fb_activity:<i></i>b:list" to reorder the Activity messages to oldest-first, ":f:" for newest-first.
   * "fb_activity:f:list:stack" to enable stacking (default), "fb_activity:f:list:time" to disable stacking.
   * "fb_replies:f:list:stack" for list view of replies, "fb_replies:f:full:stack" for full view.
 
