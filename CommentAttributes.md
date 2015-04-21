@@ -29,11 +29,17 @@
 * `type_id`: number (message type ID?)
 
 ## hide
+###Usage
+* Called when choosing "hide" on a comment
+* Replicate using POST-requests in Javascript
+* the date at the top of a comment contains all needed information to hide:
+`http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","hide",["3786087755","3396247","4"]`
+
 ### Params
 <!-- * `admin_id`: number (unsure?)
-* `comment_id`: number
+* `comment_id`: number -->
 * `item_id`: number 
-* `type_id`: number (message type ID?) -->
+* `type_id`: number
 
 ## unhide
 ### Params
