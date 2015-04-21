@@ -36,8 +36,8 @@
 `http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","hide",["3786087755","3396247","4"]`
 
 ### Params
-<!-- * `admin_id`: number (unsure?)
-* `comment_id`: number -->
+<!-- * `admin_id`: number (unsure?) -->
+* `comment_id`: number
 * `item_id`: number 
 * `type_id`: number
 
