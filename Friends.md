@@ -2,10 +2,11 @@
 Returns a friendship's attributes.
 
 ### Usage
+* Requires POST request
 * Called when opening the dialog to modify a DeviantWATCH friendship.
 
 ### Params
-* `deviant`: string (i.e. "FlameShuken")
+* `deviant id`: integer
 
 ### Response
 Example content object:
