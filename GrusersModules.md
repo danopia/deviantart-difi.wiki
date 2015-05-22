@@ -1,3 +1,10 @@
+##General Information:
+* Most calls inside the GrusersModules require Post Messages
+* the userid can be fetched by dA's html code 
+    * using code-injection: `var id=deviantART.deviant.id`
+    * using userscript's unsafeWindow: `var id=unsafeWindow.deviantART.deviant.id`
+    * parsing dA's html code matching: `if (!window.deviantART) deviantART = {};deviantART.deviant ={"loggedIn":true,"browseShadows":true,"username":"Dediggefedde","symbol":"=","usericon":35,"id":**3396247**,"`
+
 ## addModuleCommit
 Commits the modules, saving the changes for future visitors.
 
@@ -5,8 +12,8 @@ Commits the modules, saving the changes for future visitors.
 * Called when closing the modules modal dialog.
 
 ### Params
-* `pageid`: string (i.e. "16020530")
-* `moduleid` (?): string (i.e. "324398321")
+* `userid`: string (i.e. "160230")
+* `pageid` (?): string (i.e. "324391")
 * `moduleid` (?): string (i.e. "344422741")
 
 ### Response
@@ -94,8 +101,8 @@ Saves a module config.
 * Called when exiting a module's settings screen.
 
 ### Params
-* `pageid`: string (i.e. "16020530")
-* `moduleid`: string (i.e. "344422741")
+* `user_id`: string (i.e. "160530")
+* `gallery_id`: string (i.e. "322741")
 * `module` (?): string (i.e. "config")
 * `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`)
 
