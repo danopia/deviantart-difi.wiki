@@ -140,12 +140,23 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 
 ##addPreviewModule 
 ###Usage
-* not yet documented
+* used to display the little left bar in your message center with your groups icons.
 
 ###Params
 * `module_id`:string,
 * `page_id`:string, 
 * `module_name`:string
+
+###Response
+* responds contains the HTML code that is display for the groups in your message Center.
+
+##Example
+    //var DiFi=unsafeWindow.DiFi; // needed for userscripts
+    DiFi.pushPost("GrusersModules","addPreviewModule",["3396247","6010785","group_list"],function(success, data){
+        console.log(data.response.content.html); //conteins the response HTML
+    });
+    DiFi.send();
+
 
 
 ##fetchPageList 
