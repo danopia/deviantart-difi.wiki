@@ -3,7 +3,11 @@
 * the userid can be fetched by dA's html code 
     * using code-injection: `var id=deviantART.deviant.id`
     * using userscript's unsafeWindow: `var id=unsafeWindow.deviantART.deviant.id`
-    * parsing dA's html code matching: `if (!window.deviantART) deviantART = {};deviantART.deviant ={"loggedIn":true,"browseShadows":true,"username":"Dediggefedde","symbol":"=","usericon":35,"id":**3396247**,"`
+    * parsing dA's html code matching: `if (!window.deviantART) deviantART = {};deviantART.deviant ={"loggedIn":true,"browseShadows":true,"username":"Dediggefedde","symbol":"=","usericon":35,"id":3396247,"`
+* the pageid has to be fetched on the page that is targeted (in this case mostly profile pages). This works similar like the userid, however as it is a key, not a value, the first two ways need to look more like 
+    var pageid=0;
+    for(pageid in deviantART.pageData.user_page_permissions) break;
+* a lot of those functions were fetched from the gist paste at https://gist.github.com/ConnorA/1033594 and are undocumented and untested
 
 ## addModuleCommit
 Commits the modules, saving the changes for future visitors.
@@ -51,6 +55,17 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
 **Note**: `"delete":true` is only present if it is true.
 
 
+##fetchModuleList 
+###Usage
+Not documentated
+
+### Params
+* `owner_id`: integer
+* `module_id`: integer
+
+
+
+
 ## findAndDisplayModule
 
 ### Params
@@ -71,10 +86,10 @@ Saves a module config.
 * Called when exiting a module's settings screen.
 
 ### Params
+* `ownerid` (?): string (i.e. "160205")
 * `pageid`: string (i.e. "16020530")
-* `moduleid` (?): string (i.e. "324398321")
 * `moduleid` (?): string (i.e. "344422741")
-* `zone`: string (i.e. "top_left", list in Response section)
+* `name`: string (i.e. "top_left", list in Response section)
 * `position`: number, post-move
 * `version` (?): number, pre-move
 
@@ -108,3 +123,72 @@ Saves a module config.
 
 ### Returns
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
+
+##addAndCommitModule 
+###Usage
+* not yet documented
+
+###Params
+* `module_id`:string,
+* `page_id`:string,
+* `module_name`:string,
+* `unknown`:string, e.g. 'mid-left'
+* `position`:integer, = 1
+* `viewname`:string,  = 'generic'
+* `boolean`:bool = true
+
+
+##addPreviewModule 
+###Usage
+* not yet documented
+
+###Params
+* `module_id`:string,
+* `page_id`:string, 
+* `module_name`:string
+
+
+##fetchPageList 
+###Usage
+* not yet documented
+
+###Params
+* `user_id`:string
+
+
+##fetchLayoutList 
+###Usage
+* not yet documented
+
+###Params
+* `group_id`:string,
+* `layout_type`:string e.g. 'group.' + the page_name 
+
+
+##setPageLayout
+###Usage
+* not yet documented
+
+###Params
+* `group_id`:string,
+* `page_name`:string,
+* `layout_to_changes_value `:string
+
+
+##renamePage
+###Usage
+* not yet documented
+
+###Params
+* `group_id`:string,
+* `page_id`:string
+
+
+##addPage
+###Usage
+* not yet documented
+
+###Params
+* `group_id`:string,
+* `page_name`:string
+* `position `:string
