@@ -32,6 +32,20 @@ Returns a [[Dialog]] object, which resembles:
      "html":"    <div class=\"pager2\" style=\"display:none\"> . . . <\/div>\n    "}
 
 
+## usernameAvailable
+Checks if a certain username does not exist on the site.
+
+### Usage
+* At the new deviant registeration page.
+* replicate it as POST request in userscripts.
+
+### Params
+* `deviant`: string, names the target username (i.e. "spyed")
+
+### Response
+Returns `content` with a boolean value, true if the username does not exist, false if the username is already taken.
+
+
 ## grantNoAdsOffer
 Removes ads from the site for 24 hours. Limited-time thing, added here on June 18th 2011 and probably won't work anymore within a few days.
 
