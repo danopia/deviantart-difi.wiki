@@ -48,6 +48,24 @@
 * `item_id`: number 
 * `type_id`: number (message type ID?)
 
+## feature
+###Usage
+* Called when choosing "feature" on a comment
+* Replicate using POST-requests in Javascript
+* the date at the top of a comment contains all needed information to feature:
+`http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","feature",["3786087755","3396247","4"]`
+
+### Params
+* `comment_id`: number
+* `item_id`: number 
+* `type_id`: number
+
+## unfeature
+### Params
+* `comment_id`: number
+* `item_id`: number 
+* `type_id`: number (message type ID?)
+
 ## lock
 ### Params
 * `admin_id`: number
