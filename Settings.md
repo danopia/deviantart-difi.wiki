@@ -11,14 +11,16 @@ Sets the top menu bar as sticky or not.
 Returns `null` on success.
 
 
-## setMessageCountSplit
-Sets whether or not the message counters should be splintered in the top menu bar.
+## resendVerification
+Re-sends an email verification in order to finish registration process.
 
 ### Usage
-* Called when toggling "Splinter Menu"
+* When clicked on the resend button.
 
 ### Params
-* `splinter`: number; 1 to splinter, 0 to merge (default is 1)
+none
 
 ### Response
-Returns `null` on success.
+Returns the following:
+* content: true
+* status: "SUCCESS"
