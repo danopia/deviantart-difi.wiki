@@ -20,8 +20,9 @@ Adds a deviation to a gallery.
 Return true on success.
 
 ### Example
-The following DiFi request is called when a user adds a deviation to a gallection:
+The following DiFi request is called when a user adds a deviation to a gallection:<br>
 (Here, `foldertype` is 21)
+
     "Gallections","add_resource",["`userid`","`foldertype`","`gallectionid`","1","`deviationid`","0"]
 
 ## get_galleries_initial
