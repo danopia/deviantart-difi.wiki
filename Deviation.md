@@ -14,6 +14,46 @@ Returns a string that can be shown to the user.
     "Favourite removed"
 
 
+## add_favourite
+Similar to 'Favourite', but is used exclusively to add the indicated deviation to the user's favorites.
+
+### Usage
+* Used when favoriting deviations using the deviation's page.
+
+### Params
+* `deviationid`: number
+
+### Response
+If successful, returns a string that can be shown to the user.
+
+    "Favourite added"
+
+If the request is a failure, returns an error message similar to:
+
+    "Error adding/removing favourite: Trackback: #errno"
+
+Whereas #errorno is a negative number indicating the error codes;
+Known values with probable causes are:
+
+    -3: deviation does not exist or can not be accessed.
+    -7: deviation is already in a favourite list.
+
+
+## add_favourite
+Similar to 'Favourite', but is used exclusively to remove the indicated deviation from the user's favorites.
+
+### Usage
+* Used when removing deviations from the favourites.
+
+### Params
+* `deviationid`: number
+
+### Response
+If successful, returns a string that can be shown to the user.
+
+    "Favourite removed"
+
+
 ## IsFavourite
 Determines whether or not a deviation is favorited.
 
