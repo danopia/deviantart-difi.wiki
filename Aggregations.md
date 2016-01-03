@@ -4,19 +4,25 @@ Adds a deviation to a gallery.
 ### Usage
 * Drag-and-drop actions between folders.
 * Copying or moving deviations using the context menu.
+* Adding deviations directly to the gallections.
 
 ### Params
 * `userid`: string
-* `???`: number/string (observed `0` and `"326330479"`) (TODO: might be the deviation to place this one before)
+* `???`: number/string (observed `0` and `"326330479"`) (TODO: might be the deviation to place this one before) *NOTE* Recently observed that this was omitted when adding a deviation to the Gallections.
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
+* `gallectionid`: number (i.e. 62756121) *NOTE* Observed only when adding deviations to a gallection. Otherwise omitted.
+* `???`: number (1) *NOTE* Observed only when adding deviations to a gallection. Otherwise omitted.
 * `deviationid`: number (i.e. 42787550)
 * `???`: number (1) *NOTE* This was observed only when the second param had a non-zero value. Otherwise this param is omitted. Completely.
-* `???`: number (i.e. 196838222) (TODO: retarded timestamp?)
 * `???`: number (0)
 
 ### Response
 Return true on success.
 
+### Example
+The following DiFi request is called when a user adds a deviation to a gallection:
+(Here, `foldertype` is 21)
+    "Gallections","add_resource",["`userid`","`foldertype`","`gallectionid`","1","`deviationid`","0"]
 
 ## get_galleries_initial
 Returns an array of galleries that belong to a user. Assumed to work for any user, but only tested on the current user. Also tells you what you can do to each gallery and a list of a few deviations in the gallery, for the purpose of showing the gallery to the user.
