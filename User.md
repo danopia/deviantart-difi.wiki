@@ -116,3 +116,9 @@ Unknown
 ### Params
 * `unknown`:
 * `unknown`:
+
+## block
+Adds the username to the blocked users list.
+
+### Params
+* `username`: The selected username to be blocked.
