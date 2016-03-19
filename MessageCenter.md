@@ -9,7 +9,7 @@ Used to load subpages in the Messaging system.
 * `messagepath`: string
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
-  * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page. Here, 16020530 is the deviant's user id.
+  * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page. Here, `itemid` is the deviant's user id.
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
   * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
 * `available classes are`:
