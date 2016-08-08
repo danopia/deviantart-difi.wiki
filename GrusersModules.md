@@ -69,11 +69,11 @@ Not documentated
 ## findAndDisplayModule
 
 ### Params
-* `pageid`: number (i.e. 16020530)
-* `???`: string ("hidden")
-* `module`: string ("submit_to_groups")
+* `pageid` or `userid`: number (i.e. 16020530, 27200967)
+* `???`: string (i.e. "hidden", "frontroom")
+* `module`: string (i.e. "submit_to_groups", "joinrequest")
 * `view`: string ("generic")
-* `options`: hash (`{"deviationid":209522027}`)
+* `options`: hash (`{"deviationid":209522027}`) or empty array
 
 ### Response
 Returns a [[Dialog]] with a *LOT* of HTML.
@@ -116,10 +116,10 @@ Saves a module config.
 * Called when exiting a module's settings screen.
 
 ### Params
-* `user_id`: string (i.e. "160530")
+* `userid`: string (i.e. "160530")
 * `gallery_id`: string (i.e. "322741")
-* `module` (?): string (i.e. "config")
-* `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`)
+* `module` (?): string (i.e. "config", "generic")
+* `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`, or `{"roleid":"2351847","message_text":""}`)
 
 ### Returns
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
@@ -164,7 +164,7 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * not yet documented
 
 ###Params
-* `user_id`:string
+* `userid`:string
 
 
 ##fetchLayoutList 
