@@ -15,6 +15,7 @@ Used to load subpages in the Messaging system.
 * `available classes are`:
   * `oq:fb_comments:0:0:f`  main comments
   * `oq:fb_replies:0:0:f`   main replies
+  * `oq:fb_mentions:0:0:f`  account mentions
   * `oq:notes_unread:0:0:f` unread notes
   * `oq:notices:0:0:f` hot topics
   * `oq:contests:0:0:f` contest announcements
