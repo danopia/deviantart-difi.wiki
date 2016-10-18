@@ -1,4 +1,4 @@
-TODO: I need to work with dA notes before I can fill this in more.
+TODO: We need to work with dA notes before we can fill this in more.
 
 ## create_folder
 Creates a new folder for organizing notes.
@@ -38,6 +38,22 @@ Returns an object repeating your `folderid`, and `counts.1` containing the new a
 ## deleteWarningTemplate
 ### Params
 * `templateid`: number.
+
+
+## search
+Searches Notes for a certain word or attribute.
+
+### Params
+TODO: These variables need to be analyzed and documented.
+* `???`: search text.
+* `[]`: ??.
+* `[]`: ??.
+* `[]`: ??.
+* `[]`: ??.
+* `0`: ??.
+
+### Response
+Response is similar to `display_folder`.
 
 
 ## display_folder
