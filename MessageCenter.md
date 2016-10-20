@@ -23,6 +23,7 @@ Used to load subpages in the Messaging system.
   * `oq:fb_critiques:0:0:f` critiques on your own art
   * `oq:correspondence:0:0:f` correspondences
   * `oq:devwatch:0:0:f:tg=deviations` deviations
+  * `oq:devwatch:0:0:f:tg=groupdeviations` group deviations
   * `oq:devwatch:0:0:f:tg=forums` forums responses (no news!)
   * `oq:devwatch:0:0:f:tg=journals` journals
   * `oq:devwatch:0:0:f:tg=polls` polls
