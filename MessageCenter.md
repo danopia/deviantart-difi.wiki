@@ -149,6 +149,15 @@ Trash messages
 * `path`: string (folder?) ???
 * `message_id`: messages id
 
+## get_folders
+Get a list of all folderids in the Notifications for a logged-in user. This includes (as could be found out so far, in this order):
+*custom folders
+*the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
+*Groups
+
+### Params
+None
+
 ## create_folder
 Creates a folder, if name not set, defaults to Devious Folder
 
