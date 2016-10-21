@@ -24,6 +24,8 @@ Used to load subpages in the Messaging system.
   * `oq:correspondence:0:0:f` correspondences
   * `oq:devwatch:0:0:f:tg=deviations` deviations
   * `oq:devwatch:0:0:f:tg=groupdeviations` group deviations
+  * `oq:devwatch:0:0:f:tg=status` Deviant Status in the Status Update Stack
+  * `oq:devwatch:0:0:f:tg=activities` "Miscellaneous"
   * `oq:devwatch:0:0:f:tg=forums` forums responses (no news!)
   * `oq:devwatch:0:0:f:tg=journals` journals
   * `oq:devwatch:0:0:f:tg=polls` polls
