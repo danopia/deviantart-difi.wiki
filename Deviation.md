@@ -104,3 +104,7 @@ Updates a deviation's share settings.
 
 ### Response
 Returns null on success.
+
+## DeleteSingle
+### Params
+Undocumented, but there are some
