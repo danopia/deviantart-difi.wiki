@@ -26,6 +26,10 @@ Returns an array of `id`s for each item in a users gallery
 ## remove_resource
 Removes a deviation from a gallery.
 
+## add_resource
+
+## move_resource
+
 ### Usage
 * Drag-and-drop actions between folders.
 * Moving deviations using the context menu.
