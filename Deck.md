@@ -52,3 +52,8 @@ Loads license help
 
 ### Params
 * `license_type`: string?
+
+## categoryHelpPreview
+
+### Params
+* id
