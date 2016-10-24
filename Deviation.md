@@ -38,8 +38,10 @@ Known values with probable causes are:
     -3: deviation does not exist or can not be accessed.
     -7: deviation is already in a favourite list.
 
+## add_favourite_to_folder
+undocumented. TODO: Test this, probably similar to add_favourite
 
-## add_favourite
+## remove_favourite
 Similar to 'Favourite', but is used exclusively to remove the indicated deviation from the user's favorites.
 
 ### Usage
