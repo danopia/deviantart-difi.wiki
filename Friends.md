@@ -109,3 +109,7 @@ Called when editing the watch settings on a user's page
 * `???` : string? (i.e. "devwatch-editor")
 
 ## removeFriend
+
+## removeWatchAndFriend
+### Params
+* `username` :string
