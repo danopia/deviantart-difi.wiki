@@ -39,3 +39,10 @@ Removes a deviation from a gallery.
 
 ### Response
 Return true on success.
+
+## get_gallections_with_permissions
+
+### Params
+* id
+* id
+* nullable_uint
