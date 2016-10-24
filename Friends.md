@@ -101,3 +101,5 @@ Count of friends
 
 ## addFriendGetAttributes
 undocumented
+
+## removeFriend
