@@ -57,3 +57,8 @@ Unknown
 
 ### Response
 Unknown, most likely html
+
+## categories_from_query
+
+### Params
+* `queries`  : string
