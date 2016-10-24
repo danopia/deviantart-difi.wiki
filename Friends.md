@@ -98,3 +98,6 @@ Removes all messages by a user?
 ### Response
 
 Count of friends
+
+## addFriendGetAttributes
+undocumented
