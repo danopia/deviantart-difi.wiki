@@ -11,7 +11,7 @@ Used to load a deviation's page, including comments and descriptions. Probably a
 * `???`: array ([])
 * `extras`: object (below entries are OPTIONAL, but this hash needs to exist)
   * `is_referred`: boolean (i.e. 0)
-  * `origin`: string (i.e. "dynamic_first_click")
+  * `origin`: string (i.e. "dynamic_first_click","dynamic_nav_click")
   * `is_new_tab`: boolean (i.e. 1)
 
 ### Response
