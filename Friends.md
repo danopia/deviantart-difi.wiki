@@ -100,6 +100,12 @@ Removes all messages by a user?
 Count of friends
 
 ## addFriendGetAttributes
-undocumented
+
+### Usage
+Called when editing the watch settings on a user's page
+
+### Params
+* `username` : string (the person you watch
+* `???` : string? (i.e. "devwatch-editor")
 
 ## removeFriend
