@@ -3,8 +3,8 @@ Checks whether or not the user to submit to a certain group, by username.
 
 ### Params
 * `groupname`: string
-* `???`: number (i.e. 209522027)
-* `???`: boolean (true)
+* `deviationid`: number (i.e. 209522027)
+* `is_gallery`: boolean (true)
 
 ### Response
 Returns a `FAIL` if no such group. Otherwise, returns some JSON and HTML describing the possible target collections. Example:
