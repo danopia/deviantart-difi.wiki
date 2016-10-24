@@ -80,3 +80,12 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
     }).done(function(data){
         console.log(data)
     });
+
+## getInlineEditor
+
+### Usage
+
+When you click the Edit button for Deviations you own?
+
+### Params
+* `deviationid`: number
