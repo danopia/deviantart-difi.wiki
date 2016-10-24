@@ -71,3 +71,9 @@ Returns the sidebar Header of the group's icon for your message center.
                     <title />
                     <downloads />
                     <rollups />
+## fetchGroupListForSubmitTheSecond
+
+### Params
+* id
+* boolean
+* boolean
