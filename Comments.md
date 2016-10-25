@@ -119,3 +119,5 @@ Grabs thread
 * `typeid`: number
 * `item_id`: number (item id of thread you want)
 * `unknown`: number
+## post_from_messagecenter
+undocumented
