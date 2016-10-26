@@ -71,7 +71,7 @@ Not documentated
 ### Params
 * `pageid` or `userid`: number (i.e. 16020530, 27200967)
 * `???`: string (i.e. "hidden", "frontroom")
-* `module`: string (i.e. "submit_to_groups", "joinrequest")
+* `module`: string (i.e. "submit_to_groups", "joinrequest", "recruitment")
 * `view`: string ("generic")
 * `options`: hash (`{"deviationid":209522027}`) or empty array
 
