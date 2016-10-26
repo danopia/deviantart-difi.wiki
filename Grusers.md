@@ -77,3 +77,11 @@ Returns the sidebar Header of the group's icon for your message center.
 * id
 * boolean
 * boolean
+
+## fetchMembersPaged
+### Params
+* `id` : numbers
+* `id` : numbers
+* `id` : numbers
+* `id` : numbers
+* `id` : numbers
