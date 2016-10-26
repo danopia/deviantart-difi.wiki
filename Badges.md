@@ -69,3 +69,11 @@ Returns some info on the target, their badge, and a notification.
      "quantity":1,
      "html":"    <div class=\"modal-dialog badgeModal\" id=\"givebadgeModalReceipt\" style=\"display:none;\"> . . . <\/div>",
      "url":"http:\/\/snowmask.deviantart.com\/badges\/361\/"}
+
+## setBadgeDisplay
+### Usage
+When switching Llama levels
+### Params
+* `???`: numbers
+* `???`: numbers
+* `???`: numbers
