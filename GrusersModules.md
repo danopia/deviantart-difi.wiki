@@ -34,7 +34,7 @@ Fetches the HTML to display a module.
 * `pageid`: string (i.e. "16020530")
 * `moduleid` (?): string (i.e. "324398324")
 * `module` (?): string (i.e. "stats_pageviews" or "generic")
-* `???`: array (i.e. {offset: "10"} or [])
+* `???`: array (i.e. {offset: "10"}, {"badgeid":"4588722"} or [])
 
 ### Response
 Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "has_errors". Basic framework:
