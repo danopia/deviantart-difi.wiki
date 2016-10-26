@@ -8,7 +8,7 @@ Unknown purpose.
 None
 
 ### Response
-Returned an empty array. (TODO)
+Returned a list of all Favourites folders of all adminstrated Groups.
 
 
 ## findSubmittableFolders
