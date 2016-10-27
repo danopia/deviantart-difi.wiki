@@ -7,6 +7,11 @@
 undocumented, but there are some
 Example: `["15722926","Devious Journal Draft","","-1",{"skinid":"12655479","skin_authorid":"15722926","fullview":false,"song":"","book":"","movie":"","game":"","food":"","drink":"","flip":true}]`
 
+## update_journal
+### Params
+undocumented, but there are some
+Example: `["642421342","0","Devious Journal Draft","",{"skinid":"12655479","skin_authorid":"15722926","fullview":false,"song":"","book":"","movie":"","game":"","food":"","drink":"","flip":true}]`
+
 ## get_groups_having_skins
 ### Params
 none
