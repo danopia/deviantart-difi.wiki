@@ -86,6 +86,11 @@ Enables or disables comments for a deviation.
 ### Response
 Returns null on success.
 
+## TogglePrints
+### Params
+Undocumented, but there are some
+
+Example: `["629604259",false]`
 
 ## Unstore
 Unstores a deviation, restoring public view.
@@ -106,6 +111,8 @@ Updates a deviation's share settings.
 
 ### Response
 Returns null on success.
+
+
 
 ## DeleteSingle
 ### Params
@@ -128,3 +135,10 @@ Example: `["629604259","[]"]`
 Undocumented, but there are some
 
 Example: `["629604259","1123"]
+
+## UpdateDescription
+### Params
+* id
+* string (new description)
+
+Example: `
