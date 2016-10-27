@@ -1,10 +1,19 @@
+## installskin
+### Usage
+Called when installing an Installable Journal Skin with the Install button on the Deviation page. Loads Skin into "get_skins" of the Stash class, but it needs to be confirmed with needsAgree.
+### Params
+* int (i.e. "0")
+* string (i.e. "journal")
+* string (i.e. "")
+* int (i.e. "402818542")
+
 ## allowed
 ### Params
 * `id` : int (i.e. "15722926")
 
 ## needsAgree
 ### Usage
-Probably called when checking if the terms of using/editing a Journal Skin need to be agreed with?
+Called when agreeing to the terms of using a newly installed skin.
 ### Params
 * int
 * int
