@@ -21,3 +21,9 @@ none
 Called when accessing skins. Returns list of installed Skins for a user. Any user.
 ### Params
 * `username` : string
+
+## get_pager_html
+### Params
+Undocumented, but there are some
+
+Example: `["4299857874503359","root","0","360"]`
