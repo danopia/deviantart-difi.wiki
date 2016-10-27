@@ -48,18 +48,24 @@ The easiest way to divide the docs up is by objects:
 * [[Friends]]: Manage friends.
 * [[Gallections]]: Manage collections, folders, galleries.
 * [[Grusers]]: Manage users.
+  * [[GrusersAffiliationIncomingModule]]: Affiliate with other Groups.
   * [[GrusersModules]]: Manage modules on your profile page.
+  * [[GrusersPrivs]]: Group admin functions?
   * [[GrusersSubmitToGroupsModule]]: Submit art to groups.
   * [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
+* [[Journal]]: Unknown use
+* [[Logr]]: Unknown use
 * [[Logs]]: Unknown use
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
+  * [[MobileMessageCenter]]
 * [[Moderation]]: Report deviations.
 * [[Mood]]: Mood information
 * [[News]]: Managing News
 * [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Points]]: Give points
 * [[Poll]]: Vote in polls.
+* [[PortalCore]]: Unknown use
 * [[Prints]]: Managing Prints
 * [[PrintShop]]: Add prints to the cart.
 * [[Ratings]]: Submit/revoke ratings on stuff.
@@ -67,6 +73,8 @@ The easiest way to divide the docs up is by objects:
 * [[Settings]]: Change site-wide settings.
 * [[ShopModules]]: Shop Modules, Undocumented
 * [[Stash]]: Stash Uploader
+* [[Stashes]]: Unknown use
+* [[SubmitFeatures]]: Functions on the Submit page
 * [[User]]: Check yourself out. ;D
 * [[vms]]: Related to VMS Features
 * [[Wishlist]]: Add/remove items from your wishlist.
