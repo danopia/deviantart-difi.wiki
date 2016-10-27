@@ -33,7 +33,7 @@ Fetches the HTML to display a module.
 ### Params
 * `pageid`: string (i.e. "16020530")
 * `moduleid` (?): string (i.e. "324398324")
-* `module` (?): string (i.e. "stats_pageviews" or "generic")
+* `module` (?): string (i.e. "stats_pageviews", "config_bar" or "generic")
 * `???`: array (i.e. {offset: "10"}, {"badgeid":"4588722"} or [])
 
 ### Response
