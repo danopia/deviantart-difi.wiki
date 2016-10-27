@@ -33,6 +33,7 @@ The easiest way to divide the docs up is by objects:
 * [[Cart]]: Shopping cart
 * [[CommentAttributes]]: Managing comments
 * [[Comments]]: Previewing and posting comments.
+* [[CSS]]: Managing skins.
 * [[DAChat]]: Provides chat information.
 * [[DASubmitDeviation]]: Categorize and submit deviations.
 * [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
