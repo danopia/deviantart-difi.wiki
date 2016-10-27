@@ -2,5 +2,6 @@
 
 ## get_root_stream
 ##Params
-Undocumented, but there are some
-Example: `["0","0",null]`
+Undocumented, but there are some.
+
+Examples: `["0","0",null]`, `["0","15","writer_sidebar"]`
