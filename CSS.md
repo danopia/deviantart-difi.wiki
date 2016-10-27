@@ -15,6 +15,7 @@ Called when agreeing to the terms of using/editing a Journal Skin
 ### Params
 * int
 * int
+
 Example: `["2","10152478"]`
 
 ## loadskin
