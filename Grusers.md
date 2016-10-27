@@ -85,3 +85,7 @@ Returns the sidebar Header of the group's icon for your message center.
 * `id` : numbers
 * `id` : numbers
 * `id` : numbers
+
+## leaveGroup
+### Params
+* `id` : numbers
