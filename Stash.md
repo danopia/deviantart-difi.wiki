@@ -27,3 +27,9 @@ Called when accessing skins. Returns list of installed Skins for a user. Any use
 Undocumented, but there are some
 
 Example: `["4299857874503359","root","0","360"]`
+
+## save_defaults
+### Params
+Undocumented, but there are some
+
+Example: `["629604259",{"groups":{},"generate_track_id":true,"generate_track_type":"ga_submit_new","notify_devwatch":true,"authoronly":false,"image_size":"0","more_options":true,"more_pubmods":true,"remember_settings":false,"agreements":{"accept-submission-policy":true,"accept-tos":true},"gallery":{"27202808":false},"print":false,"auto_print":true,"application":false}]`
