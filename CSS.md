@@ -12,6 +12,7 @@ Probably called when accepting the terms of using/editing a Journal Skin?
 ## loadskin
 ### Usage
 When loading a skin. Returns skin CSS + Footer + Header
+### Params
 * `id`: int
 * `type` : string (i.e. "journal")
 * `id`: int
