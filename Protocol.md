@@ -8,7 +8,7 @@ The url consists of the request-parameters and a transmission-parameter.
 
 javascript example:
 
-    "http://www.deviantart.com/global/difi/?c[]="MessageCenter","get_views", "123123","oq:devwatch:0:48:f:tg=deviations"]&t=json"
+    "http://www.deviantart.com/global/difi/?c[]="MessageCenter","get_views", ["123123","oq:devwatch:0:48:f:tg=deviations"]&t=json"
 
 The c[] parameter contains the request parameters and can be given either divided with "," like this or using the old way liket his:
 
@@ -28,6 +28,8 @@ The second Parameter t is the transmission-parameter.
 * *php* gives you a multi-dimensional PHP array
 * *page* gives you a deviantart.com page with an JSON-Object
 * *default* gives you a table
+
+It is also possible to access DiFi via "http://www.deviantart.com/global/difi.php" with the same results.
 
 ##POST
 Post-requests require not only the post-transmitting-method and the browser's cookies as identification but are often also checked for their source of call. This means most POST-requests will fail if you don't start them from a deviantart-page.
