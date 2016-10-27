@@ -4,10 +4,18 @@
 
 ## needsAgree
 ### Usage
-Probably called when accepting the terms of using/editing a Journal Skin?
+Probably called when checking if the terms of using/editing a Journal Skin need to be agreed with?
 ### Params
 * int
 * int
+
+## acceptTerms
+### Usage
+Called when agreeing to the terms of using/editing a Journal Skin
+### Params
+* int
+* int
+Example: `["2","10152478"]`
 
 ## loadskin
 ### Usage
