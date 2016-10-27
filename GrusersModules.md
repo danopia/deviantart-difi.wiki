@@ -33,7 +33,7 @@ Fetches the HTML to display a module.
 ### Params
 * `pageid`: string (i.e. "16020530")
 * `moduleid` (?): string (i.e. "324398324")
-* `module` (?): string (i.e. "stats_pageviews", "config_bar" or "generic")
+* `module` (?): string (i.e. "stats_pageviews", "config_bar", "config" or "generic")
 * `???`: array (i.e. {offset: "10"}, {"badgeid":"4588722"} or [])
 
 ### Response
@@ -57,7 +57,7 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
 
 ##fetchModuleList 
 ###Usage
-Not documentated
+When editing a user's profile page
 
 ### Params
 * `owner_id`: integer
@@ -118,8 +118,8 @@ Saves a module config.
 ### Params
 * `userid`: string (i.e. "160530")
 * `gallery_id`: string (i.e. "322741")
-* `module` (?): string (i.e. "config", "generic")
-* `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`, or `{"roleid":"2351847","message_text":""}`)
+* `module` (?): string (i.e. "config", "generic", "config_bar")
+* `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`, `{"tab":"why_bar","version":"49","validate_token":"2cd9f44a12c40413589c","validate_key":"1477554338","tagline":"super interesting tagline","really_realname":"this is my real name","gender":"m","gender_display":"1","dob_public_display":"1","countryid":"81"}` or `{"roleid":"2351847","message_text":""}`)
 
 ### Returns
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
@@ -138,29 +138,35 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * `boolean`:bool = true
 
 
-##addPreviewModule 
-###Usage
+## addPreviewModule 
+### Usage
 * used to display the little left bar in your message center with your groups icons.
 
-###Params
+### Params
 * `module_id`:string,
 * `page_id`:string, 
 * `module_name`:string
 
-###Response
+### Response
 * responds contains the HTML code that is display for the groups in your message Center.
 
-##Example
+### Example
     //var DiFi=unsafeWindow.DiFi; // needed for userscripts
     DiFi.pushPost("GrusersModules","addPreviewModule",["3396247","6010785","group_list"],function(success, data){
         console.log(data.response.content.html); //conteins the response HTML
     });
     DiFi.send();
 
+## removeModule
+
+### Params
+* id
+* id
+* id
 
 
-##fetchPageList 
-###Usage
+## fetchPageList 
+### Usage
 * not yet documented
 
 ###Params
