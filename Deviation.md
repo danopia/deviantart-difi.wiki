@@ -116,3 +116,15 @@ Undocumented, but there are some
 Called when accessing the Deviation's description in the "Edit Skin" box .
 ### Params
 * `id` : int
+
+## UpdateTags
+### Params
+Undocumented, but there are some
+
+Example: `["629604259","[]"]`
+
+## UpdateCategoryId
+### Params
+Undocumented, but there are some
+
+Example: `["629604259","1123"]
