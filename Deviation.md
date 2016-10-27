@@ -110,3 +110,9 @@ Returns null on success.
 ## DeleteSingle
 ### Params
 Undocumented, but there are some
+
+## GetOriginalText
+### Usage
+Called when accessing the Deviation's description in the "Edit Skin" box .
+### Params
+* `id` : int
