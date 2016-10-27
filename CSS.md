@@ -27,6 +27,14 @@ Called when agreeing to the terms of using/editing a Journal Skin
 
 Example: `["2","10152478"]`
 
+## deleteskin
+### Usage
+Deletes a skin from the installed skins.
+### Params
+* int (i.e. "15722926")
+* string (i.e. "")
+* string (i.e. "13115528")
+
 ## loadskin
 ### Usage
 When loading a skin. Returns skin CSS + Footer + Header
