@@ -26,8 +26,8 @@ The second Parameter t is the transmission-parameter.
 * *json* gives you the response as JSON string
 * *xml* gives you a xml-page
 * *php* gives you a multi-dimensional PHP array
-* *page* gives you a deviantart.com page with an JSON-Object
-* *default* gives you a table
+* *page* gives you a deviantart.com page with an JSON-Object (removed)
+* *default* gives you a table (removed)
 
 It is also possible to access DiFi via "http://www.deviantart.com/global/difi.php" with the same results.
 
