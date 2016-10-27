@@ -74,7 +74,7 @@ The easiest way to divide the docs up is by objects:
 * [[Settings]]: Change site-wide settings.
 * [[ShopModules]]: Shop Modules, Undocumented
 * [[Stash]]: Stash Uploader
-* [[Stashes]]: Unknown use
+* [[Stashes]]: Stash folder managing
 * [[SubmitFeatures]]: Functions on the Submit page
 * [[User]]: Check yourself out. ;D
 * [[vms]]: Related to VMS Features
