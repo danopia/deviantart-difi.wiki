@@ -123,3 +123,7 @@ Adds the username to the blocked users list.
 ### Params
 * `username`: The selected username to be blocked.
 ## pauseDownloadAd
+
+## getDetailsByUsername
+### Params
+* string/array
