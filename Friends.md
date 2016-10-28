@@ -146,3 +146,6 @@ Probably when editing and saving what to show in the Watch feed.
 ### Params
 Undocumented, but there are some
 Example: `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0","256":"1"}]`
+
+## addWatchPopulateMessages
+undocumented
