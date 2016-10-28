@@ -89,3 +89,8 @@ When you click the Edit button for Deviations you own?
 
 ### Params
 * `deviationid`: number
+
+## create_from_text_and_edit
+### Params
+Undocumented, but there are some
+Example: `["example Literature Deviation text submitted by user","Saved Submissions",""]`
