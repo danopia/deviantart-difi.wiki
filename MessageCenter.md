@@ -5,7 +5,7 @@ Used to load subpages in the Messaging system.
 * Called when entering "stacks" in the UI.
 
 ### Params
-* `folderid`: number (i.e. 17054129)
+* `folderid`: number (i.e. 17054129, see get_folders and get_inbox below)
 * `messagepath`: string
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
