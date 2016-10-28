@@ -77,3 +77,20 @@ When switching Llama levels
 * `???`: numbers
 * `???`: numbers
 * `???`: numbers
+
+## unfeatureBadge
+### Usage
+When removing one Badge from Featured Badges
+### Params
+* `gruser_id`
+* `badgeid?`
+
+## unfeatureAllBadges
+### Usage
+When clicking "Clear all featured badges"
+### Params
+* `gruser_id`
+
+## removeTrade
+### Params
+* `trade_id`
