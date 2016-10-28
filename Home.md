@@ -25,6 +25,7 @@ The easiest third-party opportunity is to use userscripts which are basically ja
 ## Browsing the Docs
 The easiest way to divide the docs up is by objects:
 
+* [[ActifityFeed]]: Watch Feed and Statuses.
 * [[AdminToolbar]]: The Admin only DiFi calls. They have a toolbar for controlling DA.
 * [[Aggregations]]: Managing folders.
 * [[Apps]]: Browse the channels at the bottom of certain pages.
@@ -40,10 +41,12 @@ The easiest way to divide the docs up is by objects:
 * [[Deck]]: So far, just views category info.
 * [[Deviation]]: Managing and favoriting deviations.
   * [[DeviationView]]: Navigating deviations.
+* [[DiscoveryTags]]: Interactive #tags.
 * [[DomainMap]]: ???
 * [[DrawPlz]]: Muro-related methods
   * [[DrawPlzModals]]: Muro-related modals
 * [[DREAlerts]]: DRE alerting of objects
+* [[Emoticons]]: dA Emoticons. =)
 * [[Film]]: Get film metadata. Undocumented.
 * [[Forum]]: Manage forums
 * [[Friends]]: Manage friends.
@@ -79,6 +82,7 @@ The easiest way to divide the docs up is by objects:
 * [[User]]: Check yourself out. ;D
 * [[vms]]: Related to VMS Features
 * [[Wishlist]]: Add/remove items from your wishlist.
+* [[Writer]]: unknown use
 
 ## Other Snippets
 * [[Admin Privs]]: List of Admin Privs and associated ids.
