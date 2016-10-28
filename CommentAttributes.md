@@ -83,3 +83,6 @@
 * `comment_id`: number
 * `item_id`: number (system ID of thing to add violation to)
 * `type_id`: number (message type ID?)
+
+## removeSpamOnUser
+undocumented
