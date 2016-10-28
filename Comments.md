@@ -128,3 +128,12 @@ undocumented
 * id
 * int
 * int
+
+## edit
+undocumented
+
+## filmPost
+undocumented
+
+## getEditBody
+undocumented
