@@ -19,3 +19,6 @@ Examples: `["6566674588052091",""]`
 Undocumented, but there are some
 
 Examples: `["8736158813794610","3496505973744672"]`
+
+## get_folder_id
+undocumented
