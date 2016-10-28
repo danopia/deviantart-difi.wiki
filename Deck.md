@@ -57,3 +57,8 @@ Loads license help
 
 ### Params
 * id
+
+## loadDeckItemsFull
+undocumented
+### Params
+None
