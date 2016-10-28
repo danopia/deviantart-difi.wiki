@@ -209,3 +209,6 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * `group_id`:string,
 * `page_name`:string
 * `position `:string
+
+## destroyModule
+undocumented
