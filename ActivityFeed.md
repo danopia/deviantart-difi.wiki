@@ -1,3 +1,12 @@
+## post_status
+undocumented
+
+## edit_status
+undocumented
+
+## delete_status
+undocumented
+
 ## get_edit_form
 ### Usage
 When editing Statuses on the Watch feed.
