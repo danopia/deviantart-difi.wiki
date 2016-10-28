@@ -136,3 +136,12 @@ None
 
 ## setBrowseSidebarState
 undocumented
+
+## verifyMe
+### Usage
+Returned 1 on success. Login check, maybe?
+### Params
+None
+
+## getVerifyModal
+undocumented
