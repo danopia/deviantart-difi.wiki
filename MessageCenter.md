@@ -10,6 +10,7 @@ Used to load subpages in the Messaging system.
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
   * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page. Here, `itemid` is the deviant's user id.
+  * "oq:devwatch:0:48:f:tg=deviations,group=sender" stacks Deviations together by sender
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
   * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
 * `available classes are`:
@@ -81,6 +82,8 @@ Saves settings for the Message Center.
   * "fb_activity:<i></i>b:list" to reorder the Activity messages to oldest-first, ":f:" for newest-first.
   * "fb_activity:f:list:stack" to enable stacking (default), "fb_activity:f:list:time" to disable stacking.
   * "fb_replies:f:list:stack" for list view of replies, "fb_replies:f:full:stack" for full view.
+  * "bulletins:f:preview", "bulletins:b:preview"
+  * "devwatch/tg=deviations:f:thumb:time"
 
 ### Response
 Returns `null` on success.
