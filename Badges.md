@@ -94,3 +94,9 @@ When clicking "Clear all featured badges"
 ## removeTrade
 ### Params
 * `trade_id`
+
+## featureBadge
+### Params
+* id
+* id
+* id
