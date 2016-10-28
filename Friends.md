@@ -125,3 +125,14 @@ Returns list of 100 watched Deviants and Groups
 ### Params
 * string
 * int
+
+## unsuggest
+### Usage
+Watch suggestions? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
+### Params
+* id
+
+## getWatchSuggestionsStream
+### Params
+*object 
+Example: `[{"offset":"6","length":"6","mature_filter":true,"paging_mode":"infinite","result_type":"artists","thumb_mode":"wall","view_mode":"row","suggestion_type":"home","suggestions_cursor":[{"source":"1","offset":"1","alive":true},{"source":"2","offset":"0","alive":true},{"source":"4","offset":"5","alive":true},{"source":"5","offset":"7","alive":true}]}]`
