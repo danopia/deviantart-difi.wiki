@@ -24,3 +24,8 @@ none
 Returns the following:
 * content: true
 * status: "SUCCESS"
+
+## updateMatureFilter
+
+### Params
+* boolean (true filters Mature Deviations, false shows Mature Deviations)
