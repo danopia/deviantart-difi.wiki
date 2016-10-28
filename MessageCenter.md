@@ -181,3 +181,16 @@ Renames a folder
 ## Params
 * `folderid`: string ??
 * `new_name`: string
+
+## get_inbox
+### Usage
+Returns folderid of the main inbox. Very useful!
+### Params
+None
+
+## get_counts
+### Usage
+Returns only the number (for the type) of messages. Very useful!
+### Params
+* `folderid`
+* `query` (i.e. "uq:devwatch:tg=deviations", see above)
