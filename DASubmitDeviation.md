@@ -72,3 +72,10 @@ Returns preview of literature
 
 ### Response
 Formatted literature in HTML.
+
+## dbliteraturecategories
+### Usage
+Seems to return a list of Literature categories
+### Params
+* boolean (false = Literature, true = Journals?)
+* boolean (false and previous is also false = all Literature categories, true and previous is false = only pure Literature categories; doesn't do anything if previous is true)
