@@ -137,3 +137,11 @@ undocumented
 
 ## getEditBody
 undocumented
+
+## getLimitedComments
+### Params
+* nzid
+* nzid
+* id
+* int
+* int
