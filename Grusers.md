@@ -89,3 +89,6 @@ Returns the sidebar Header of the group's icon for your message center.
 ## leaveGroup
 ### Params
 * `id` : numbers
+
+## submitFaveFromLub
+undocumented
