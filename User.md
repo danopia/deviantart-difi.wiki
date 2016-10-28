@@ -145,3 +145,20 @@ None
 
 ## getVerifyModal
 undocumented
+
+## openAgeGate
+undocumented, age validation
+### Params
+* year?
+* month?
+* day?
+
+## closeAgeGate
+undocumented
+### Params
+None
+
+## getAgeGateModal
+undocumented
+### Params
+None
