@@ -251,3 +251,6 @@ Displays a note
 
 ### Params
 * `messageid`: number
+
+## show
+undocumented
