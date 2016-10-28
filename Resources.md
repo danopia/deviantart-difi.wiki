@@ -70,3 +70,9 @@ Unknown, most likely html
 * id : number (i.e. "0")
 * string
 * [int] : integer array
+
+## writerSidebarHTMLFromResourceRoot_v2
+### Params
+* id
+* id
+* id
