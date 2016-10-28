@@ -22,3 +22,6 @@ Examples: `["8736158813794610","3496505973744672"]`
 
 ## get_folder_id
 undocumented
+
+## remove_from_named_stack
+undocumented
