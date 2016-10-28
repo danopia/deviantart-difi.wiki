@@ -1,0 +1,2 @@
+## getImageResultsBing
+undocumented
