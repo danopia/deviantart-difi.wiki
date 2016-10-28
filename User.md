@@ -127,3 +127,12 @@ Adds the username to the blocked users list.
 ## getDetailsByUsername
 ### Params
 * string/array
+
+## getSymbolsModal
+### Usage
+Returns HTML with a list and explanation of all membership levels, with your own membership level at the end
+### Params
+None
+
+## setBrowseSidebarState
+undocumented
