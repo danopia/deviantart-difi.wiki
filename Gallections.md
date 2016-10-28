@@ -55,3 +55,6 @@ Return true on success.
 
 ## get_collections_for_lub
 * id
+
+## toggle_watch
+undocumented
