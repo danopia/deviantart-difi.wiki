@@ -121,3 +121,10 @@ Grabs thread
 * `unknown`: number
 ## post_from_messagecenter
 undocumented
+
+## getThreadRange
+### Params
+* id
+* id
+* int
+* int
