@@ -6,9 +6,10 @@ Returns basic info on the current page and the pages below it.
 * When using the mood explorer for comments
 * When loading a list of friends in a Modal
 * When browsing art from a Modal
+* Getting categories
 
 ### Params
-* `path`: string, path to the current page (i.e. "gallections/danopia/20", "friends/danopia", "mood", "art")
+* `path`: string, path to the current page (i.e. "gallections/danopia/20", "friends/danopia", "mood", "art", "art/digitalart/3d/characters" ...)
 * `depth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
 
 ### Response
