@@ -92,3 +92,9 @@ Returns the sidebar Header of the group's icon for your message center.
 
 ## submitFaveFromLub
 undocumented
+
+## setPrimaryGroup
+### Usage
+Setting a Group as the Main Group.
+### Params
+* id
