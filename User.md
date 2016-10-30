@@ -122,9 +122,13 @@ Adds the username to the blocked users list.
 
 ### Params
 * `username`: The selected username to be blocked.
+
 ## pauseDownloadAd
+undocumented
 
 ## getDetailsByUsername
+### Usage
+Returns formatted user name and a link to the avatar.
 ### Params
 * string/array
 
