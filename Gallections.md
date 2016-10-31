@@ -58,3 +58,12 @@ Return true on success.
 
 ## toggle_watch
 undocumented
+
+## move_under
+undocumented
+
+## delete
+undocumented
+
+## reposition
+undocumented
