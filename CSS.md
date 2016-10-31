@@ -42,3 +42,18 @@ When loading a skin. Returns skin CSS + Footer + Header
 * `id`: int
 * `type` : string (i.e. "journal")
 * `id`: int
+
+## saveskin
+### Params
+* int
+* string
+* string
+* object
+
+## renameskin
+### Params
+* int
+* string
+* string
+* string
+* string
