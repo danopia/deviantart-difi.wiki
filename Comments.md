@@ -145,3 +145,13 @@ undocumented
 * id
 * int
 * int
+
+## getAnnotations
+### Usage
+Seems to return form with how to display the comments (Nested/Threaded/Flat, Oldest First/Newest First).
+### Params
+* id
+* id
+* int
+* int
+* int
