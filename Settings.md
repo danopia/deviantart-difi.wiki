@@ -29,3 +29,6 @@ Returns the following:
 
 ### Params
 * boolean (true filters Mature Deviations, false shows Mature Deviations)
+
+## setBrowseThumbMode
+undocumented
