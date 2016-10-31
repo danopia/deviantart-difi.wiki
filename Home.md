@@ -25,7 +25,7 @@ The easiest third-party opportunity is to use userscripts which are basically ja
 ## Browsing the Docs
 The easiest way to divide the docs up is by objects:
 
-* [[ActifivyFeed]]: Watch Feed and Statuses.
+* [[ActivityFeed]]: Watch Feed and Statuses.
 * [[AdminToolbar]]: The Admin only DiFi calls. They have a toolbar for controlling DA.
 * [[Aggregations]]: Managing folders.
 * [[Apps]]: Browse the channels at the bottom of certain pages.
