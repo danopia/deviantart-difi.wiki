@@ -98,3 +98,8 @@ undocumented
 Setting a Group as the Main Group.
 ### Params
 * id
+
+## checkExistingGroupKill
+undocumented
+
+## requestGroupKill
