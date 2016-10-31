@@ -139,7 +139,10 @@ Returns HTML with a list and explanation of all membership levels, with your own
 None
 
 ## setBrowseSidebarState
-undocumented
+### Usage
+Hides/shows left sidebar on http://www.deviantart.com/browse/all/
+### Params
+* boolean
 
 ## verifyMe
 ### Usage
