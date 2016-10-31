@@ -212,3 +212,6 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 
 ## destroyModule
 undocumented
+
+## addModule
+undocumented
