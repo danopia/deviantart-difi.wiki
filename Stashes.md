@@ -25,3 +25,16 @@ undocumented
 
 ## remove_from_named_stack
 undocumented
+
+## set_description
+undocumented
+### Params
+* current_folderid
+
+## get_description
+undocumented
+### Params
+* current_folderid
+
+## rename
+undocumented
