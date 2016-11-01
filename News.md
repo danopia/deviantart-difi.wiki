@@ -1,3 +1,5 @@
+Stopped working, probably around 2012.
+
 ## delete
 ### Params
 * `admin_id`: number?
@@ -16,3 +18,6 @@
 ### Params
 * `admin_id`: number?
 * `category`: string
+
+## preview
+undocumented
