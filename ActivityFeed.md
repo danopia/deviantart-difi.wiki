@@ -24,3 +24,6 @@ When previewing a status on the Watch feed.
 Making sharing a Status on Watch feed? Returns HTML with Form.
 ### Params
 None
+
+## update_settings
+undocumented
