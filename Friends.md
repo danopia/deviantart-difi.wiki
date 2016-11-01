@@ -152,3 +152,9 @@ undocumented
 
 ## unsubscribePromoted
 undocumented
+
+## addToGroup
+undocumented
+
+## addToNewGroup
+undocumented
