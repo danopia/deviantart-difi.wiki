@@ -149,3 +149,6 @@ Example: `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0"
 
 ## addWatchPopulateMessages
 undocumented
+
+## unsubscribePromoted
+undocumented
