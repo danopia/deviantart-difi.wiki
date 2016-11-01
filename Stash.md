@@ -37,3 +37,11 @@ Example: `["629604259",{"groups":{},"generate_track_id":true,"generate_track_typ
 ## fetch_thumb_preview_for_deviationids
 ### Params
 * object
+
+## get_delta
+undocumented
+
+## get_cursor
+undocumented
+### Params
+None
