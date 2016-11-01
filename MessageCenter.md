@@ -194,3 +194,6 @@ Returns only the number (for the type) of messages. Very useful!
 ### Params
 * `folderid`
 * `query` (i.e. "uq:devwatch:tg=deviations", see above)
+
+## ignore_deviation_mention
+undocumented
