@@ -84,3 +84,12 @@ Seems to return a list of Literature categories
 
 ## dbliteraturecategories
 undocumented
+
+## special_terms
+### Params
+* string (i.e. "submitpolicy", returns the dA Submit Policy)
+
+## agree
+undocumented
+### Params
+* string (i.e. "submitpolicy", returns the dA Submit Policy)
