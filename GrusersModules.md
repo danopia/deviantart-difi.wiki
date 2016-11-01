@@ -215,3 +215,6 @@ undocumented
 
 ## addModule
 undocumented
+
+## moduleCallback
+undocumented
