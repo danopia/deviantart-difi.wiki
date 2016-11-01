@@ -32,3 +32,6 @@ Returns an array of report types. Sample item:
 ## unban
 ### Params
 * `user_id`: number(?)
+
+## saveReport
+undocumented
