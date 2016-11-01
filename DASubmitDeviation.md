@@ -30,6 +30,8 @@ A large string of labels and IDs, formatted into an ASCII tree. Here's the first
     Anthro
     .Digital Media
 
+## dbcategories_retry
+undocumented
 
 ## format_description
 Renders a preview of a deviation's description.
@@ -79,3 +81,6 @@ Seems to return a list of Literature categories
 ### Params
 * boolean (false = Literature, true = Journals?)
 * boolean (false and previous is also false = all Literature categories, true and previous is false = only pure Literature categories; doesn't do anything if previous is true)
+
+## dbliteraturecategories
+undocumented
