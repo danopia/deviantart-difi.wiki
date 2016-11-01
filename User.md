@@ -175,3 +175,17 @@ undocumented
 
 ## recordMentoringAction
 undocumented
+
+## whoami
+### Usage
+For the commission widget? Returns very basic user information (username, symbol, usericon, usericonurl, is_test_group)
+### Params
+None
+
+## price
+For the commission widget?
+### Params
+* float
+* boolean
+* boolean
+* [string]
