@@ -21,3 +21,8 @@ Stopped working, probably around 2012.
 
 ## preview
 undocumented
+
+## sprinkler
+undocumented
+### Params
+None
