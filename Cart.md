@@ -109,3 +109,5 @@ Removes credit/debit card
 ### Params
 * `card_id`: number
 
+## removeCoupon
+undocumented
