@@ -37,3 +37,30 @@ Example: `["629604259",{"groups":{},"generate_track_id":true,"generate_track_typ
 ## fetch_thumb_preview_for_deviationids
 ### Params
 * object
+
+## merge
+undocumented
+
+## rename
+undocumented
+
+## set_position
+undocumented
+
+## get_root_stream
+undocumented
+
+## get_folder_stream
+undocumented
+
+## move_to_parent_stack
+undocumented
+
+## move_into
+undocumented
+
+## get_folder_as_stack_thumbs
+undocumented
+
+## delete_deviation_from_stashes
+undocumented
