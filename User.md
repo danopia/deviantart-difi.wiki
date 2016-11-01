@@ -154,7 +154,7 @@ None
 undocumented
 
 ## openAgeGate
-undocumented, age validation
+Age validation when viewing a mature Deviation as an unregistered user.
 ### Params
 * year?
 * month?
