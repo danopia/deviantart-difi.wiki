@@ -254,3 +254,12 @@ Displays a note
 
 ## show
 undocumented
+
+## change_read_status
+undocumented
+
+## change_starred
+undocumented
+
+## report_as_spam
+undocumented
