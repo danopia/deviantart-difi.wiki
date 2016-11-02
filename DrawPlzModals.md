@@ -41,3 +41,9 @@ None.
 
 ### Response
 The usual suspect... JSON object with an HTML string in `htmlContent`. No unique data in the HTML.
+
+## image_import
+### Usage
+Returns import form
+### Params
+None
