@@ -94,3 +94,16 @@ When you click the Edit button for Deviations you own?
 ### Params
 Undocumented, but there are some
 Example: `["example Literature Deviation text submitted by user","Saved Submissions",""]`
+
+## getBlankInlineEditor
+### Usage
+Returns the Submit page HTML?
+### Params
+None
+
+## getILEPiecesWithDefaults
+undocumented
+### Params
+* id
+* string
+* boolean
