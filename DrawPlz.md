@@ -155,3 +155,8 @@ Example data (with trimmed PNGs):
 Returns a single object with some basic infoz on the new file. For some reason, the new JSON download is linked to, even though you just uploaded it.
 
 The object has `draftid`, `url`, `title`, `version`, and `layer_data` (which was nil?).
+
+## login_noop
+undocumented
+### Params
+None
