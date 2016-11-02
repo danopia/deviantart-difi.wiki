@@ -47,3 +47,13 @@ The usual suspect... JSON object with an HTML string in `htmlContent`. No unique
 Returns import form
 ### Params
 None
+
+## recordedDrawingPlayback
+undocumented, returns HTML
+### Params
+* string
+
+## annotation
+undocumenterd, returns HTML
+### Params
+None
