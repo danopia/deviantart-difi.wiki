@@ -155,3 +155,6 @@ undocumented
 
 ## add_attachment
 undocumented
+
+## Resize
+undocumented
