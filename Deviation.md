@@ -146,3 +146,12 @@ undocumented
 
 ## deviationids_from_stashids
 undocumented
+
+## delete_attachment
+undocumented
+### Params
+* `deviationid`
+* `assetid`
+
+## add_attachment
+undocumented
