@@ -26,3 +26,8 @@ When adding a tag from http://my.deviantart.com/tags/
 
 ## approveDeviationTags
 undocumented
+
+## getAutotagsForCategoryPath
+undocumented
+### Params
+* `path` : string
