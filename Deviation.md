@@ -161,3 +161,8 @@ undocumented
 
 ## save_group_destination
 undocumented
+
+## get_madefire_pages
+undocumented
+### Params
+* `deviationid`
