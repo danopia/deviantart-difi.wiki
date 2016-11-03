@@ -189,3 +189,13 @@ For the commission widget?
 * boolean
 * boolean
 * [string]
+
+## setDefaultUnits
+undocumented
+### Params
+* `unitid`
+
+## setDefaultCurrency
+undocumented
+### Params
+* `currency`
