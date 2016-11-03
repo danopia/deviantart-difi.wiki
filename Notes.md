@@ -263,3 +263,13 @@ undocumented
 
 ## report_as_spam
 undocumented
+
+## pimp
+It seems that this method is used to send a deviation to someone in a note, but it is not known whether you need to send a cookie with this method or not. It seems logical that you would need to be logged in. 
+### Params
+
+* Thumb ID number
+* Recipient
+* Message
+
+Example: `85433934,miksago,check out this flower it has a lol on it`
