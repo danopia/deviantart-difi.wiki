@@ -24,4 +24,5 @@ This is a dump for all classes that must have been supported at one point, but n
  * findOwnerDomains
  * findOwner
 * Drealerts
+ * alert
 * MobileMessageCenter
