@@ -166,3 +166,8 @@ undocumented
 undocumented
 ### Params
 * `deviationid`
+
+## wantsComment
+undocumented
+### Params
+* id?
