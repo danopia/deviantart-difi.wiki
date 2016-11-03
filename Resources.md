@@ -76,3 +76,8 @@ Unknown, most likely html
 * id
 * id
 * id
+
+## get_print_thumbs
+### Params
+* `object`
+Example: `{"offset":"0","view_mode":"small_thumb","mature_filter":false,"enable_small_thumb_view":true,"userid":"15722221","length":"8"}`
