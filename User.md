@@ -152,6 +152,8 @@ None
 
 ## getVerifyModal
 undocumented
+### Params
+None
 
 ## openAgeGate
 Age validation when viewing a mature Deviation as an unregistered user.
