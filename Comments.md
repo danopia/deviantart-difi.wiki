@@ -158,11 +158,12 @@ undocumented
 
 ## getLimitedComments
 ### Params
-* nzid
-* nzid
-* id
-* int
-* int
+, this., 0, this., this.
+* `COMMENT_DEVIATION`
+* itemid
+* id (0?)
+* `offset` : int
+* `limit + 1` : int
 
 ## getAnnotations
 ### Usage
