@@ -1,3 +1,6 @@
+## create
+undocumented
+
 ## create_featured
 Appears to create a "Featured" gallery for the current user if he doesn't have one already? The actual purpose is kinda unknown. It seems to take the current user as a param, but you wouldn't be able to create galleries for other users. The second param appears to indicate a Favorites gallery.
 
@@ -67,3 +70,9 @@ undocumented
 
 ## reposition
 undocumented
+
+## get_gallections
+undocumented
+### Params
+* id
+* id
