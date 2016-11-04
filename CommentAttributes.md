@@ -85,4 +85,6 @@
 * `type_id`: number (message type ID?)
 
 ## removeSpamOnUser
-undocumented
+Called after reportSpam? And after `Would you also like to scan for comments by ' + author + ' on your user page, deviations, journals, etc.?` Results in a JS alert `The process of removing spam from your user page, deviations, journals, etc., has started.\nYou will be notified with a note once this is complete.` or `DeviantArt was unable to start the process of removing all spam by this user.\nWe appreciate your effort, and ask you to please try again shortly.`
+### Params
+* `deviant`
