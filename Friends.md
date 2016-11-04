@@ -118,8 +118,8 @@ Called when editing the watch settings on a user's page
 ### Usage
 Returns list of 100 watched Deviants and Groups
 ### Params
-* boolean (i.e. true or false, true seems to expand `groupname`)
-* id (i.e. "0", "1", "2" ... for the next n*100 watches)
+* `grouped`: boolean (i.e. true or false, true seems to expand `groupname`)
+* `currentPage` : id (i.e. "0", "1", "2" ... for the next n*100 watches)
 
 ## getFriendsForLetter
 ### Params
@@ -157,4 +157,23 @@ undocumented
 undocumented
 
 ## addToNewGroup
+undocumented
+
+## getGroupOffset
+undocumented
+### Params
+* `groupid`
+
+## getFriendsCount
+### Usage
+Returns number of watches/friends. Very useful!
+### Params
+None
+
+## getAlphaGroupOffset
+undocumented
+### Params
+* string
+
+## setFriendAttributes
 undocumented
