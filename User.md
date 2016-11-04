@@ -201,3 +201,8 @@ undocumented
 undocumented
 ### Params
 * `currency`
+
+## email_is_current
+undocumented
+### Params
+None
