@@ -151,6 +151,10 @@ undocumented, almost definitely for posts on films, especially when commenting w
 
 ## getEditBody
 undocumented
+### Params
+* `itemid`
+* `commentid`
+* `typeid`
 
 ## getLimitedComments
 ### Params
