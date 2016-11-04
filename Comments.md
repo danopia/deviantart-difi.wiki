@@ -44,8 +44,8 @@ Previews a comment, parsing all formatting into HTML.
 * When previewing a comment.
 
 ### Params
-* `comment`: string (i.e. "Hey, what's up? :P")
-* `???`: number (0) (TODO: mood?)
+* `TextToSave`: string (i.e. "Hey, what's up? :P")
+* `previewHasThumbs`: bool
 
 ### Response
 Returns a simple string with the HTML version of the comment. Example:
@@ -59,10 +59,10 @@ Previews a comment, parsing all formatting into HTML, new dA-call.
 * When previewing a comment.
 
 ### Params
-* `comment`: string (i.e. "Hey, what's up? :P")
-* `bool`:"1" TODO
-* `bool`:"1" TODO
-* `ID`:"426223868" TODO
+* `TextToSave`: string (i.e. "Hey, what's up? :P")
+* `previewHasThumbs`:"1" 
+* `typeid`:"1" 
+* `itemid`:"426223868" 
 
 ### Response
 Returns a simple string with the HTML version of the comment.
@@ -121,6 +121,13 @@ Grabs thread
 * `unknown`: number
 ## post_from_messagecenter
 undocumented
+### Params
+* `TextToSave`
+* `itemid`
+* `parentid` or 0
+* `typeid`
+* `ownerid` or 0
+* `remove_message_after_reply` (1 or 0, if checked or unchecked)
 
 ## getThreadRange
 ### Params
@@ -133,7 +140,14 @@ undocumented
 undocumented
 
 ## filmPost
-undocumented
+undocumented, almost definitely for posts on films, especially when commenting while the film is playing
+### Params
+* `TextToSave`
+* `itemid`
+* `parentid` or 0
+* `typeid`
+* `ownerid` or 0
+* `time_index` or 0
 
 ## getEditBody
 undocumented
