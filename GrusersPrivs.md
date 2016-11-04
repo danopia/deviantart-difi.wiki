@@ -26,6 +26,11 @@ undocumented
 
 ## reset
 undocumented
+### Params
+* `gruser_id`
+* `type`
+* `id`
+* 0?
 
 ## addActionToRole
 undocumented
