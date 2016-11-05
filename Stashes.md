@@ -38,3 +38,27 @@ undocumented
 
 ## rename
 undocumented
+
+## merge
+undocumented
+### Params
+* `surviving_id`
+* `stashid`
+
+## set_position
+### Params
+* `surviving_id`
+* `position`
+
+## get_folder_stream
+undocumented
+### Params
+* `current_folderid`
+* `limit`
+* `filter`
+* `limit`
+
+## move_to_parent_stack
+undocumented
+### Params
+* `stashid`
