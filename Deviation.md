@@ -247,3 +247,8 @@ undocumented
 ## UpdatePrints
 undocumented
 
+## Publish
+undocumented
+
+## UpdateOriginalText
+unocumented
