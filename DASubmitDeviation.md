@@ -93,3 +93,9 @@ undocumented
 undocumented
 ### Params
 * string (i.e. "submitpolicy", returns the dA Submit Policy)
+
+## dbmadefirecategories
+### Usage
+Returns the Motion Books category.
+### Params
+None
