@@ -118,7 +118,7 @@ Saves a module config.
 ### Params
 * `userid`: string (i.e. "160530")
 * `gallery_id`: string (i.e. "322741")
-* `module` (?): string (i.e. "config", "generic", "config_bar")
+* `module` (?): string (i.e. "config", "generic", "config_bar", "bpp_config")
 * `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`, `{"tab":"why_bar","version":"49","validate_token":"2cd9f44a12c40413589c","validate_key":"1477554338","tagline":"super interesting tagline","really_realname":"this is my real name","gender":"m","gender_display":"1","dob_public_display":"1","countryid":"81"}` or `{"roleid":"2351847","message_text":""}`)
 
 ### Returns
