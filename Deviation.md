@@ -159,7 +159,16 @@ undocumented
 ## Resize
 undocumented
 
+## save_gallery_destination
+undocumented
+
+## unsave_gallery_destination
+undocumented
+
 ## save_group_destination
+undocumented
+
+## unsave_group_destination
 undocumented
 
 ## get_madefire_pages
@@ -171,3 +180,70 @@ undocumented
 undocumented
 ### Params
 * id?
+
+## UpdateKeywords
+undocumented
+
+## UpdateDownloadURL
+undocumented
+
+## UpdateLicenseType
+undocumented
+
+## UpdateRedrawDisplayAs
+undocumented
+
+## UpdatePremiumContentPrice
+undocumented
+
+## UpdatePremiumContentTerms
+undocumented
+
+## UpdateOauth2OriginalURLWhitelist
+undocumented
+
+## UpdateOauth2RedirectURIWhitelist
+undocumented
+
+## UpdateOauth2ClientType
+undocumented
+
+## UpdateOauth2UserAgreementURL
+undocumented
+
+## UpdateOauth2UserAgreementTitle
+undocumented
+
+## TogglePremiumContent
+undocumented
+
+## ToggleDownloadable
+undocumented
+
+## ToggleWatermark
+undocumented
+
+## ToggleCritique
+undocumented
+
+## ToggleMature
+undocumented
+
+## ToggleJournalFeatured
+undocumented
+
+## toggle_excluded_from_scrapbook
+undocumented
+
+## DeleteFullview
+undocumented
+
+## RenotifyDevwatch
+undocumented
+
+## ToggleMatureOption
+undocumented
+
+## UpdatePrints
+undocumented
+
