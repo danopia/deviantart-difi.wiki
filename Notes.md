@@ -44,13 +44,12 @@ Returns an object repeating your `folderid`, and `counts.1` containing the new a
 Searches Notes for a certain word or attribute.
 
 ### Params
-TODO: These variables need to be analyzed and documented.
-* `???`: search text.
-* `[]`: ??.
-* `[]`: ??.
-* `[]`: ??.
-* `[]`: ??.
-* `0`: ??.
+* `query`: search text.
+* `from`: ??.
+* `to`: ??.
+* `folders`: ??.
+* `statuses`: ??.
+* `offset`: ??.
 
 ### Response
 Response is similar to `display_folder`.
