@@ -5,8 +5,9 @@ Votes in a poll and returns results.
 * Called when the user interacts with a running poll.
 
 ## Params
-* `???`: string (`"8390163"`)
-* `???`: string (`"12932451"`)
+* `answerid`: string (`"8390163"`)
+* `pollid`: string (`"12932451"`)
+* `poll_ownerid`
 
 ## Response
 Returns an object which contains a [[Dialog]]-like `"html"` entry (which is used to replace the poll voting UI), and nothing else. If you like, you should be able to scrape the running tally from the HTML.
@@ -15,3 +16,7 @@ Returns an object which contains a [[Dialog]]-like `"html"` entry (which is used
 
 ## site_poll_vote
 Voting on the "Today" page, undocumented
+### Params
+* `pollid`
+* `answerid`
+* `'mc'`
