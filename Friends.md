@@ -152,6 +152,8 @@ undocumented
 
 ## unsubscribePromoted
 undocumented
+### Params
+None
 
 ## addToGroup
 undocumented
