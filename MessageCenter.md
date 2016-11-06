@@ -33,6 +33,7 @@ Used to load subpages in the Messaging system.
   * `oq:devwatch:0:0:f:tg=critiques` critiques from watched people
   * `oq:bulletins:0:0:f` bulletins from groups
   * `oq:zendesk:0:0:f` zendesk replies
+  * `oq:devwatch_gallection_summaries:0:0:f` undocumented
 
 ### Response
 Return a list of message objects with some HTML. Example item:
