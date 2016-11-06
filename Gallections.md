@@ -60,7 +60,14 @@ Return true on success.
 * id
 
 ## toggle_watch
-undocumented
+### Usage
+When watching a collection.
+### Params
+* `???` i.e. "11555439"
+* `???` i.e. "21"
+* `collectionid` i.e. "50016531"
+* boolean (true means watch, false means unwatch)
+
 
 ## move_under
 undocumented
