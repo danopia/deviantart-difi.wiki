@@ -31,4 +31,7 @@ Returns the following:
 * boolean (true filters Mature Deviations, false shows Mature Deviations)
 
 ## setBrowseThumbMode
-undocumented
+### Usage
+Switch between "Wall View" and "Grid View"
+### Params
+* boolean (0 = wall, 1 = grid)
