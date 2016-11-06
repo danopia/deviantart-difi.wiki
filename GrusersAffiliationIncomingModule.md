@@ -3,3 +3,4 @@
 Called when trying to affiliate with another Group
 ### Params
 * `groupname` : string
+* `id`
