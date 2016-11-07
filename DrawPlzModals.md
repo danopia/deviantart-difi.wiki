@@ -51,7 +51,7 @@ None
 ## recordedDrawingPlayback
 undocumented, returns HTML
 ### Params
-* string
+* `type` : string
 
 ## annotation
 undocumenterd, returns HTML
