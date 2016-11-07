@@ -11,6 +11,9 @@ undocumented
 
 ## load_drawing
 undocumented, stopped working
+### Params
+* `???` (i.e. 2)
+* `drawingid`
 
 ## should_resend_recording_keyframe_complete
 undocumented
