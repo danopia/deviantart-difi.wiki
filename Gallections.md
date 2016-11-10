@@ -49,6 +49,9 @@ Return true on success.
 
 ## get_gallections_with_permissions
 
+### Usage
+When moving Faves from one folder to another and clicking on "Move to", probably returns a list of all collections you can move them into.
+
 ### Params
 * id
 * id
