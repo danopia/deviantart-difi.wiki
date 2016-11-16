@@ -174,9 +174,13 @@ None
 
 ## getMentorSuggestion
 undocumented
+### Params
+* `newbie_username`
 
 ## recordMentoringAction
 undocumented
+### Params
+* `newbie_username`
 
 ## whoami
 ### Usage
