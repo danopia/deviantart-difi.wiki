@@ -19,4 +19,4 @@ Voting on the "Today" page, undocumented
 ### Params
 * `pollid`
 * `answerid`
-* `'mc'`
+* `'mc'` (i.e. "today")
