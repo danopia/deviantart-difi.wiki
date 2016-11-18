@@ -9,6 +9,7 @@ Used to load subpages in the Messaging system.
 * `messagepath`: string (In `fb_...`, the 'fb' stands for 'feedback'.)
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
+  * "oq:fb_replies:0:20:f:group=parent" refers to all replies in the inbox folder.
   * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page. Here, `itemid` is the deviant's user id.
   * "oq:devwatch:0:48:f:tg=deviations,group=sender" stacks Deviations together by sender
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
