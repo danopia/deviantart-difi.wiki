@@ -7,3 +7,5 @@ undocumented
 
 ## hide_alert
 undocumented
+### Params
+* `gruserid`
