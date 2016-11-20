@@ -210,3 +210,11 @@ undocumented
 undocumented
 ### Params
 None
+
+## adCatch
+Doesn't seem to work any more.
+### Params
+* `type`
+* `content`
+* `desc`
+* `window.location.href`
