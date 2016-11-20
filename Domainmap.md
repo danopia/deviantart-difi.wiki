@@ -10,3 +10,9 @@ Returns an array of portfolios of user or null if there are none
 
 ### Params
 * `userid`: string
+
+## isAvailable
+undocumented
+
+## setPrimaryPortfolio
+undocumented
