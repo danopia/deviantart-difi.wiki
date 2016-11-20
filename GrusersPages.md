@@ -13,6 +13,10 @@ undocumented
 
 ## addPage
 undocumented
+### Params
+* `gruser_id`
+* `name`
+* `position`
 
 ## renamePage
 undocumented
