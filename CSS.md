@@ -31,29 +31,29 @@ Example: `["2","10152478"]`
 ### Usage
 Deletes a skin from the installed skins.
 ### Params
-* int (i.e. "15722926")
-* string (i.e. "")
-* string (i.e. "13115528")
+* `userid` : int (i.e. "15722926")
+* `gruser_page` : string (i.e. "")
+* `deviationid` : string (i.e. "13115528")
 
 ## loadskin
 ### Usage
 When loading a skin. Returns skin CSS + Footer + Header
 ### Params
-* `id`: int
-* `type` : string (i.e. "journal")
-* `id`: int
+* `userid`: int
+* `skinClass` : string (i.e. "journal")
+* `skinid`: int
 
 ## saveskin
 ### Params
-* int
-* string
-* string
-* object
+* `userid` : int
+* string (i.e. "journal")
+* `gruser_page` : string
+* `skin` : object
 
 ## renameskin
 ### Params
-* int
-* string
-* string
-* string
-* string
+* `userid` : int
+* `skinClass` : string
+* `gruser_page` : string
+* `deviationid` : string
+* `label` : string
