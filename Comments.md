@@ -169,8 +169,8 @@ undocumented
 ### Usage
 Seems to return form with how to display the comments (Nested/Threaded/Flat, Oldest First/Newest First).
 ### Params
-* id
-* id
-* int
-* int
-* int
+* `comment_typeid`
+* `deviationid`
+* `time_index_beg` : int
+* `time_index_end` : int
+* `offset` : int
