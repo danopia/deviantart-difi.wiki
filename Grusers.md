@@ -103,3 +103,10 @@ Setting a Group as the Main Group.
 undocumented
 
 ## requestGroupKill
+undocumented
+
+## removeMembers
+undocumented
+### Params
+* `gruserid`
+* `userid`
