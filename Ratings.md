@@ -2,8 +2,8 @@
 Stores a rating, I guess
 
 ### Params
-* `???`: number (i.e. 153495)
-* `???`: number (0)
+* `id`: number (i.e. 153495)
+* `type`: number (0)
 * `???`: number (1)
 
 ### Response
@@ -13,7 +13,7 @@ Returns null on success.
 Deletes a rating, I guess
 
 ### Params
-* `???`: number (i.e. 153495)
+* `id`: number (i.e. 153495)
 * `???`: number (1)
 
 ### Response
