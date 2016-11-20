@@ -58,7 +58,12 @@ When moving Faves from one folder to another and clicking on "Move to", probably
 * nullable_uint
 
 ## rename
-
+undocumented
+### Params
+* `userid`
+* `typeid`
+* `setid`
+* `name`
 ## get_collections_for_lub
 * id
 
