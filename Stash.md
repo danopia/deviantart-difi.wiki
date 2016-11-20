@@ -64,3 +64,8 @@ undocumented
 ### Params
 * `deviationid`
 * `options`
+
+## get_skins_picker
+undocumented
+### Params
+* `???` : object
