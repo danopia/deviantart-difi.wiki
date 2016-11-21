@@ -131,10 +131,10 @@ undocumented
 
 ## getThreadRange
 ### Params
-* id
-* id
-* int
-* int
+* `itemid` : id
+* typeid` : id
+* int (i.e. 0)
+* `count_per_page` : int
 
 ## edit
 undocumented
