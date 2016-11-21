@@ -14,18 +14,21 @@ Autocomplete for tags. Returns list of suggested tags based on input
 ### Usage
 When removing a tag from http://my.deviantart.com/tags/
 ### Params
-* array (contains all tags to be removed)
-* array (contains all Deviation ids from which to remove tags)
+* `tagnames_remove` : array (contains all tags to be removed)
+* `deviationids` : array (contains all Deviation ids from which to remove tags)
 
 ## addDeviationTags
 ### Usage
 When adding a tag from http://my.deviantart.com/tags/
 ### Params
-* array (contains all tags to be added)
-* array (contains all Deviation ids for which to add tags)
+* `tagnames_add` : array (contains all tags to be added)
+* `deviationids` : array (contains all Deviation ids for which to add tags)
 
 ## approveDeviationTags
 undocumented
+### Params
+* `tagnames_approve`
+* `deviationids`
 
 ## getAutotagsForCategoryPath
 undocumented
