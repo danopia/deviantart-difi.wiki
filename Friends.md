@@ -162,7 +162,7 @@ undocumented
 undocumented
 
 ## getGroupOffset
-undocumented
+Getting friends in a group of friends?
 ### Params
 * `groupid`
 
@@ -175,7 +175,9 @@ None
 ## getAlphaGroupOffset
 undocumented
 ### Params
-* string
+* `character` : string
 
 ## setFriendAttributes
 undocumented
+### Params
+* `unsaved`?
