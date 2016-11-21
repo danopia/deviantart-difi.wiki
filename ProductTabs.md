@@ -6,6 +6,8 @@ undocumented
 
 ## getPrintView
 undocumented
+### Params
+* `print_id`
 
 ## getModalContent
 ### Usage
