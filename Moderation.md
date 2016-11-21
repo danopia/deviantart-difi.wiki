@@ -35,3 +35,7 @@ Returns an array of report types. Sample item:
 
 ## saveReport
 undocumented
+### Params
+* `typeid`
+* `deviationid`
+* `answers`
