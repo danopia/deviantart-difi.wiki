@@ -2,9 +2,9 @@
 Adds something to the cart, second generation. :D
 
 ### Params
-* `itemid` (?): number (i.e. 28281176)
-* `???`: number (0)
-* `???`: number (0)
+* `variantid` (?): number (i.e. 28281176)
+* `frameid`: number (0)
+* `foruserid`: number (0)
 * `???`: string ("1")
 
 ### Reponse
