@@ -116,7 +116,8 @@ Returns null on success.
 
 ## DeleteSingle
 ### Params
-Undocumented, but there are some
+* `deviationid`
+* `???` (i.e. 0)
 
 ## GetOriginalText
 ### Usage
