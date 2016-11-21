@@ -207,7 +207,10 @@ undocumented
 undocumented
 
 ## UpdateOauth2ClientType
-undocumented
+Somewhere in the process of publishing/submitting an Application.
+### Params
+* `submission id?` (i.e. "643564432")
+* `???` (i.e. "1")
 
 ## UpdateOauth2UserAgreementURL
 undocumented
