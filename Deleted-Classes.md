@@ -1,6 +1,5 @@
 This is a dump for all classes that must have been supported at one point, but now clearly aren't.
-* GrusersShoutboxModule
- * shout
+
 * Vms
  * listFeatures
  * clearFeatures
