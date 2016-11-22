@@ -212,7 +212,7 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 
 ## destroyModule
 ### Usage
-When clicking on "x" when previewing a module on "Edit Page".
+When clicking on "Cancel" when previewing a module on "Edit Page".
 
 ## addModule
 undocumented
