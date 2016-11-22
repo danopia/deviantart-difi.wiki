@@ -16,3 +16,6 @@ Unknown, more research needed
 Unknown, most likely returns terms of service for points
 ### Params
 None
+
+## transferModal
+undocumented
