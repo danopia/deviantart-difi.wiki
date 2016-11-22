@@ -211,7 +211,8 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * `position `:string
 
 ## destroyModule
-undocumented
+### Usage
+When clicking on "x" when previewing a module on "Edit Page".
 
 ## addModule
 undocumented
