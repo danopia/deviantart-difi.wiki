@@ -5,7 +5,7 @@ Returns basic information on a deviation category, basically what it means and w
 * Used by the category browser when you click "Help"
 
 ### Params
-* `category`: number, see [[DASubmitDeviation].dbcategories (i.e. 1153)
+* `category`: number, see [[DASubmitDeviation#dbcategories]] (i.e. 1153)
 
 ### Response
 Returns a list of title/description pairs, for display. The descriptions contain HTML tags that can be safely stripped AFAIK.
@@ -54,9 +54,9 @@ Loads license help
 * `license_type`: string?
 
 ## categoryHelpPreview
-
+Similar to categoryPathHelp, but with thumbnail previews
 ### Params
-* id
+* `categoryid`
 
 ## loadDeckItemsFull
 undocumented
