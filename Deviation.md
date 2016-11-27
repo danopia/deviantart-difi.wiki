@@ -256,3 +256,11 @@ undocumented
 
 ## UpdateOriginalText
 unocumented
+
+## oembed
+undocumented
+### Params
+* string
+* id
+* id
+* string
