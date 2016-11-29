@@ -1,3 +1,7 @@
+> ### More Information
+> The methods described here can be reverse-engineered by the analyzing the source-code presented in `deviant3.js` found [here](https://web.archive.org/web/20161129102628/https://s.deviantart.net/css/deviant3.js)
+> (Hit Ctrl+F and Find `MessageCenter`).
+
 ## get_views
 Used to load subpages in the Messaging system.
 
