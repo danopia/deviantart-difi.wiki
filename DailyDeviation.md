@@ -4,3 +4,6 @@ undocumented
 * `next_date`
 * `columns`
 * `is_small`
+
+## search
+undocumented
