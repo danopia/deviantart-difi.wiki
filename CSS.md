@@ -57,3 +57,9 @@ When loading a skin. Returns skin CSS + Footer + Header
 * `gruser_page` : string
 * `deviationid` : string
 * `label` : string
+
+## format
+undocumented
+### Params
+* string
+* string
