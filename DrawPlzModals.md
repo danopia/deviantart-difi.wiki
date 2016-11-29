@@ -57,3 +57,8 @@ undocumented, returns HTML
 undocumenterd, returns HTML
 ### Params
 None
+
+## confirm
+Returns HTML, probably for a confirmation message
+### Params
+None
