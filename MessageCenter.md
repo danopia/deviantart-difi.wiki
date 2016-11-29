@@ -13,6 +13,7 @@ Used to load subpages in the Messaging system.
   * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page. Here, `itemid` is the deviant's user id.
   * "oq:devwatch:0:48:f:tg=deviations,group=sender" stacks Deviations together by sender
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
+  * "oq:fb_activity:0:40:f:type=1,resourceid=0" can be used to fetch all activity regarding deviants who have watched this account.
   * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
 * `available classes are`:
   * `oq:fb_comments:0:0:f`  main comments
