@@ -7,3 +7,6 @@ undocumented
 
 ## search
 undocumented
+
+## delete
+undocumented
