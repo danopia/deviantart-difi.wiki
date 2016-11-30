@@ -18,3 +18,6 @@
 ### Params
 * `product_ids`: joint by _
 * `item_ids`: joint by -
+
+## delete
+undocumented
