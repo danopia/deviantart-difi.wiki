@@ -89,7 +89,7 @@ The easiest way to divide the docs up is by objects:
 * [[rebilling]]: Rebilling for Core?
 * [[Resources]]: Load HTML for pages.
 * [[Settings]]: Change site-wide settings.
-* [[ShopModules]]: Shop Modules, Undocumented
+* <strike>[[ShopModules]]: Shop Modules, Undocumented</strike>
 * [[Stash]]: Stash Uploader
 * [[Stashes]]: Stash folder managing
 * [[Stats]]: Unknown use
