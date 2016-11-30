@@ -27,25 +27,31 @@ The easiest way to divide the docs up is by objects:
 
 * [[ActivityFeed]]: Watch Feed and Statuses.
 * [[AdminToolbar]]: The Admin only DiFi calls. They have a toolbar for controlling DA.
-* [[Aggregations]]: Managing folders.
+* <strike>[[Aggregations]]: Managing folders.</strike>
 * [[Apps]]: Browse the channels at the bottom of certain pages.
 * [[Badges]]: Sending badges to others.
 * [[BPPMsgModules]]: Voting on group stuff?
 * [[Cart]]: Shopping cart
+* [[CategoriesContests]]: Access information for the contest categories
 * [[CommentAttributes]]: Managing comments
 * [[Comments]]: Previewing and posting comments.
+* [[Critique]]: Critique box
 * [[CSS]]: Managing skins.
 * [[DAChat]]: Provides chat information.
+* [[DailyDeviation]]: Calling (and administrating?) Daily Deviations
 * [[DASubmitDeviation]]: Categorize and submit deviations.
 * [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
 * [[Deck]]: So far, just views category info.
+* [[DeveloperConsole]]: Managing some of the functions of the console on the developers page
 * [[Deviation]]: Managing and favoriting deviations.
   * [[DeviationView]]: Navigating deviations.
+  * [[DeviationWidget]]: dA announcement options?
 * [[DiscoveryTags]]: Interactive #tags.
-* [[DomainMap]]: ???
+* <strike>[[DomainMap]]: ???</strike>
 * [[DrawPlz]]: Muro-related methods
+  * [[DrawPlzDrafts]]: recording/autosaving Muro
   * [[DrawPlzModals]]: Muro-related modals
-* [[DREAlerts]]: DRE alerting of objects
+* <strike>[[DREAlerts]]: DRE alerting of objects</strike>
 * [[Emoticons]]: dA Emoticons. =)
 * [[Film]]: Get film metadata. Undocumented.
 * [[Forum]]: Manage forums
@@ -54,7 +60,9 @@ The easiest way to divide the docs up is by objects:
 * [[Grusers]]: Manage users.
   * [[GrusersAffiliationIncomingModule]]: Affiliate with other Groups.
   * [[GrusersModules]]: Manage modules on your profile page.
+  * [[GrusersPages]]: Edit the profile?
   * [[GrusersPrivs]]: Group admin functions?
+  * [[GrusersShoutboxModule]]: Shoutbox Widget
   * [[GrusersSubmitToGroupsModule]]: Submit art to groups.
   * [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
 * [[Journal]]: Unknown use
@@ -62,31 +70,43 @@ The easiest way to divide the docs up is by objects:
 * [[Logs]]: Unknown use
 * [[Menu]]: Load a hierarchy menu for certain page.
 * [[MessageCenter]]: Manage messages.
-  * [[MobileMessageCenter]]
+  * <strike>[[MobileMessageCenter]]</strike>
 * [[Moderation]]: Report deviations.
-* [[Mood]]: Mood information
-* [[News]]: Managing News
+* <strike>[[Mood]]: Mood information</strike>
+* [[MultiSubmit]]: Upload and submit multiple files at once
+* <strike>[[News]]: Managing News</strike>
 * [[Notes]]: Browse and create notes. Mostly undocumented.
+* [[Order]]: Unknown use
 * [[Points]]: Give points
+  * [[PointsDownload]]: Premium Content or Commission Widgets?
 * [[Poll]]: Vote in polls.
-* [[PortalCore]]: Unknown use
+* [[PortalCore]]: Browsing Deviations?
+* [[Portfolio]]: Managing Portfolios
 * [[Prints]]: Managing Prints
-* [[PrintShop]]: Add prints to the cart.
+  * [[PrintShop]]: Add prints to the cart.
+* [[ProductTabs]]: Prints sidebar on Deviations
 * [[Ratings]]: Submit/revoke ratings on stuff.
+* [[rebilling]]: Rebilling for Core?
 * [[Resources]]: Load HTML for pages.
 * [[Settings]]: Change site-wide settings.
 * [[ShopModules]]: Shop Modules, Undocumented
 * [[Stash]]: Stash Uploader
 * [[Stashes]]: Stash folder managing
+* [[Stats]]: Unknown use
 * [[SubmitFeatures]]: Functions on the Submit page
+* [[Test]]: Unknown use
+* [[Today]]: Fetching (and administrating?) the Today page
 * [[User]]: Check yourself out. ;D
-* [[vms]]: Related to VMS Features
+* [[Util]]: Unknown use
+* [[Valentine]]: Information for the most romantical of categories
+* <strike>[[vms]]: Related to VMS Features</strike>
 * [[Wishlist]]: Add/remove items from your wishlist.
 * [[Writer]]: unknown use
 
 ## Other Snippets
 * [[Admin Privs]]: List of Admin Privs and associated ids.
 * [[Interesting URLs]]: List of interesting URLs on dA.
+* [[Deleted Classes]]: List of now inaccessible classes
 
 ### Disclaimer
 _DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
