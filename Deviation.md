@@ -264,3 +264,14 @@ undocumented
 * id
 * id
 * string
+
+## get_paid_download_link
+undocumented
+### Params
+* `deviationid`
+
+## rate_assets
+undocumented
+### Params
+* `deviationid`
+* `rating?`
