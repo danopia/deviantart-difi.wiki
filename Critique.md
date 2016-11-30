@@ -19,3 +19,6 @@ undocumented
 * `ratings`
 * `validate_key`
 * `validate_token`
+
+## delete
+undocumented
