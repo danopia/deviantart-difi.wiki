@@ -25,3 +25,4 @@ This is a dump for all classes that must have been supported at one point, but n
 * Drealerts
  * alert
 * MobileMessageCenter
+* ShopModules
