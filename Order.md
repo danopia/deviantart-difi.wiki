@@ -1,1 +1,2 @@
-undocumented class
+## cancel
+undocumented
