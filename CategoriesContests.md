@@ -5,3 +5,6 @@ Might be unique to dA Announcements.
 
 ## get
 undocumented
+
+## save
+undocumented
