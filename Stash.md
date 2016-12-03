@@ -72,3 +72,8 @@ undocumented
 
 ## space
 undocumented
+
+## getHeaderHTML
+Returns the Stash webpage header in HTML format. Pretty much just contains the menubar.
+### Params
+None
