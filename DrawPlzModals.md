@@ -54,11 +54,16 @@ undocumented, returns HTML
 * `type` : string
 
 ## annotation
-undocumenterd, returns HTML
+undocumented, returns HTML
 ### Params
 None
 
 ## confirm
 Returns HTML, probably for a confirmation message
+### Params
+None
+
+## load_recording
+undocumented, returns HTML
 ### Params
 None
