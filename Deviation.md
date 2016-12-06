@@ -275,3 +275,7 @@ undocumented
 ### Params
 * `deviationid`
 * `rating?`
+
+# Deleted methods
+* RequestPrint
+  * `id`
