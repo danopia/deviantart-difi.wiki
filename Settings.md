@@ -39,3 +39,19 @@ Switch between "Wall View" and "Grid View"
 ## setMessageCountSplit
 ### Params
 * `on` : boolean
+
+## setBrowseOrder
+undocumented
+### Params
+* `order`
+
+## setWaybackRange
+undocumented
+### Params
+* `startts`
+* `endts`
+
+## setBrowseLimit
+undocumented
+### Params
+* `limit` : bool?
