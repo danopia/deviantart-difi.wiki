@@ -279,3 +279,5 @@ undocumented
 # Deleted methods
 * RequestPrint
   * `id`
+* reload_meta_pane
+  * `deviationid`
