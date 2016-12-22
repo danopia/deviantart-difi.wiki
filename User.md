@@ -221,3 +221,10 @@ Doesn't seem to work any more.
 
 ## damntoken
 undocumented
+
+##getAvatarByUsername
+Returns address to the user icon.
+###Usage
+Encountered when trying to find a Deviant for the "Give one, get one" action in the Notifications.
+###Params
+* `username`:string 
