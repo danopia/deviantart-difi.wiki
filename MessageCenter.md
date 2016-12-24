@@ -206,3 +206,8 @@ Returns only the number (for the type) of messages. Very useful!
 undocumented
 ### Params
 * `deviationid`
+
+##placebo_call
+See [[Notes#placebo_call]].
+###Params
+None
