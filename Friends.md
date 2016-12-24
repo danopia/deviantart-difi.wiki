@@ -123,8 +123,8 @@ Returns list of 100 watched Deviants and Groups
 
 ## getFriendsForLetter
 ### Params
-* string
-* int
+* `initial_letter`:string
+* `letters_fetched`:int (or 0)
 
 ## unsuggest
 ### Usage
