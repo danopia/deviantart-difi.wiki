@@ -48,3 +48,6 @@ Returns an epic amount of data in a JSON structure. Example:
        "downloadstoday":0,
        "width":"400",
        "viewstoday":0}}
+
+##signature
+undocumented
