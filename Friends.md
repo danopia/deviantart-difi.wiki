@@ -122,6 +122,8 @@ Returns list of 100 watched Deviants and Groups
 * `currentPage` : id (i.e. "0", "1", "2" ... for the next n*100 watches)
 
 ## getFriendsForLetter
+### Usage
+When mentioning a Deviant with @, this is called to autocomplete. It seems like only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
 ### Params
 * `initial_letter`:string
 * `letters_fetched`:int (or 0)
