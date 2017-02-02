@@ -158,10 +158,13 @@ undocumented
 None
 
 ## addToGroup
-undocumented
+* `friendid`
+* `gid?` (groupid?)
 
 ## addToNewGroup
-undocumented
+### Params
+* `friendid`
+* `new_group_name`
 
 ## getGroupOffset
 Getting friends in a group of friends?
