@@ -272,3 +272,11 @@ It seems that this method is used to send a deviation to someone in a note, but 
 * Message
 
 Example: `85433934,miksago,check out this flower it has a lol on it`
+
+
+## valentine
+Used when sending Valentines Deviations to other Deviants. Results in a "You've Received a Valentine!" Note for the recipient
+### Params
+* `id`
+* `username`
+* `text`
