@@ -277,6 +277,6 @@ Example: `85433934,miksago,check out this flower it has a lol on it`
 ## valentine
 Used when sending Valentines Deviations to other Deviants. Results in a "You've Received a Valentine!" Note for the recipient
 ### Params
-* `id`
+* `note_id`
 * `username`
-* `text`
+* `message`
