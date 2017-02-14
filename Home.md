@@ -57,6 +57,7 @@ The easiest way to divide the docs up is by objects:
 * [[Forum]]: Manage forums
 * [[Friends]]: Manage friends.
 * [[Gallections]]: Manage collections, folders, galleries.
+* [[GeoLog]]: deviantArt World map
 * [[Grusers]]: Manage users.
   * [[GrusersAffiliationIncomingModule]]: Affiliate with other Groups.
   * [[GrusersModules]]: Manage modules on your profile page.
