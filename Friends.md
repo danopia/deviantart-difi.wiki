@@ -102,11 +102,11 @@ Count of friends
 ## addFriendGetAttributes
 
 ### Usage
-Called when editing the watch settings on a user's page
+Called when editing the watch settings on a user's page or watching a user using the one-click button
 
 ### Params
-* `username` : string (the person you watch
-* `???` : string? (i.e. "devwatch-editor")
+* `username` : string (the person you watch)
+* `???` : string (i.e. "devwatch-editor" for one-click button)
 
 ## removeFriend
 
