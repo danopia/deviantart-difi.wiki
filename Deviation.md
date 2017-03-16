@@ -57,7 +57,7 @@ If successful, returns a string that can be shown to the user.
 
 
 ## IsFavourite
-Determines whether or not a deviation is favorited.
+`REMOVED` Determines whether or not a deviation is favorited.
 
 ### Params
 * `deviationid`: number
