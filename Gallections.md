@@ -17,7 +17,7 @@ See also [[Aggregations]].`get_galleries_initial` (both methods are typically ca
 Returns the new/existing gallery ID in `galleryid`. Used to also return a list of deviations, but that is apparently no more.
 
 ## get_gallections_info_by_username
-Appears to return the gallery id of each item in a users gallery.
+`Removed`: Appears to return the gallery id of each item in a users gallery.
 
 ### Params
 * `deviantid`: number
