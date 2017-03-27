@@ -1,5 +1,5 @@
 ## htmlFromQuery
-Generates HTML to represent something (a deviation?)
+`Removed`: Generates HTML to represent something (a deviation?)
 
 ### Usage
 * Was called along with [[Aggregations]].`add_resource` and [[Gallections]].`remove_resource`, so it looks like it is used when moving deviations between folders.
