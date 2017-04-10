@@ -228,3 +228,6 @@ Returns address to the user icon.
 Encountered when trying to find a Deviant for the "Give one, get one" action in the Notifications.
 ###Params
 * `username`:string 
+
+##joinModalCanceled
+undocumented
