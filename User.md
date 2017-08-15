@@ -233,3 +233,11 @@ Encountered when trying to find a Deviant for the "Give one, get one" action in 
 undocumented
 ### Params
 None
+
+## openAgeGate2
+undocumented
+### Params
+* `year value`
+* `month value`
+* `day value`
+* unknown
