@@ -16,7 +16,8 @@ Examples: `["6566674588052091",""]`
 
 ## move_into
 ### Params
-Undocumented, but there are some
+* `options.stackid`
+* unknown
 
 Examples: `["8736158813794610","3496505973744672"]`
 
@@ -27,6 +28,9 @@ undocumented
 
 ## remove_from_named_stack
 undocumented
+### Params
+* unknown
+* unknown:string, e.g. "Drafts"
 
 ## set_description
 undocumented
