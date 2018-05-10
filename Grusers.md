@@ -8,7 +8,7 @@ Unknown purpose.
 None
 
 ### Response
-Returned a list of all Favourites folders of all adminstrated Groups.
+Returns a list of all Favourites folders of all administered Groups.
 
 
 ## findSubmittableFolders
@@ -29,7 +29,7 @@ Returns an array of folders. Example elements (not from the same request):
 
 
 ## setGroupAttribute
-TODO
+**TODO**
 
 ### Params
 * `groupid` (?): number (i.e. 15753461)
