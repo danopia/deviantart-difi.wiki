@@ -5,6 +5,8 @@ Loads the dynamic Give menu on Deviant's pages.
 * When loading the Give menu.
 * replicate it as POST request in userscripts.
 
+This API can be used to determine whether if a target page is eligble to receive a llama badge from the current logged-in user. For example, the [One-click Llama Button](https://github.com/KishanBagaria/OCLB/blob/master/OCLB.user.js) script uses this behaviour.
+
 ### Params
 * `deviant`: string, names the target page (i.e. "BrenTayB")
 
