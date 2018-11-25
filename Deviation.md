@@ -116,8 +116,16 @@ Returns null on success.
 
 ## DeleteSingle
 ### Params
-* `deviationid`
-* `???` (i.e. 0)
+* `deviationid`: number
+* `reasonid`: number (i.e. 0)
+
+Possible `reasonid`s are:
+
+    0: Unspecified
+    1: Updating with newer revision
+    2: No longer desired
+    4: Cleaning up deviation submissions
+    5: Leaving DeviantArt
 
 ## GetOriginalText
 ### Usage
