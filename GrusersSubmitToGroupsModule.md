@@ -21,7 +21,23 @@ If the parameters are valid, returns some JSON and HTML describing the possible 
           "grouphtml": "<div class=\"selected_group_info\"> . . . <\/div>"
      }
 
-`grouphtml` contains an image tag with the group avatar if you'd like to parse it.
+`grouphtml` contains the name and description of the group, plus an image tag with the group avatar if you'd like to parse it.
+
+```html
+<div class="selected_group_info">
+    <table>
+        <tr>
+            <td width="100" align="right">
+                <img alt="#deviantWISHES" src="https://a.deviantart.net/avatars/s/h/shareart.gif?9">
+            </td>
+            <td valign="top" style="padding: 8px;"> # 
+                <span class="fakelink">ShareART</span><br>
+                <span class="group_tagline">Share the moment</span>
+            </td>
+        </tr>
+    </table>
+</div>
+```
 
 _–– OR ––_
 
