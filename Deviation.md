@@ -39,7 +39,17 @@ Known values with probable causes are:
     -7: deviation is already in a favourite list.
 
 ## add_favourite_to_folder
-undocumented. TODO: Test this, probably similar to add_favourite
+
+### Params
+* `????`: number
+* `????`: number
+
+### Response
+If successful, _undocumented_
+
+If the request is a failure, returns an error message similar to:
+
+    "Deviation can not be favourited."
 
 ## remove_favourite
 Similar to 'Favourite', but is used exclusively to remove the indicated deviation from the user's favorites.
