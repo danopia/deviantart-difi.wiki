@@ -59,23 +59,72 @@ When moving Faves from one folder to another and clicking on "Move to", probably
 
 ## rename
 undocumented
+
 ### Params
 * `userid`
 * `typeid`
 * `setid`
 * `name`
+
 ## get_collections_for_lub
-* id
+Returns the list of gallections for a user.
+
+### Params
+* `userid`
+
+### Response
+An array containing user gallections, e.g.: `[ {...}, {...}, {...} ]`.
+
+
+    "galleryid": <id>,
+    "type": 21,
+    "position": 0,
+    "parentid": null,
+    "title": "Featured",
+    "url": "https:\/\/www.deviantart.com\/<username>\/favourites\/<id>\/Featured",
+    "approx_total": 143,
+    "attributes": "0",
+    "behavior": {
+        "create_folder": true,
+        "delete_folder": true,
+        "edit_folder": true,
+        "view_folder": true,
+        "contribute_deviations": true,
+        "recommend_deviations": true,
+        "delete": true,
+        "view": true,
+        "log": true,
+        "options_button": true,
+        "arrange_folders": true,
+        "edit_button": true,
+        "blue_buttons": true,
+        "drop_resources": true,
+        "arrange_resources": true,
+        "rename": true,
+        "contribute": true,
+        "recommend": true
+    },
+    "ids": [
+        [1, <id>, 0],
+        [1, <id>, 0],
+        [1, <id>, 0]
+    ],
+    "top_resources": [
+        [1, <id>, ". . . ."],
+        [1, <id>, ". . . ."],
+        [1, <id>, ". . . ."]
+    ]
 
 ## toggle_watch
+
 ### Usage
 When watching a collection.
+
 ### Params
 * `???` i.e. "11555439"
 * `???` i.e. "21"
 * `collectionid` i.e. "50016531"
 * boolean (true means watch, false means unwatch)
-
 
 ## move_under
 undocumented
@@ -88,12 +137,14 @@ undocumented
 
 ## get_gallections
 undocumented
+
 ### Params
 * id
 * id
 
 ## Gallections
 undocumented
+
 ### Params
 * string
 * id
@@ -102,6 +153,7 @@ undocumented
 
 ## ## oembed
 undocumented
+
 ### Params
 * string
 * id
