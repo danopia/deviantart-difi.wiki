@@ -139,8 +139,17 @@ undocumented
 undocumented
 
 ### Params
-* id
-* id
+* `userid`
+* `type`
+
+### Response
+An array containing an object for each gallection.
+
+    attributes: "0",
+    gallectionid: "<id>",
+    parentid: null,
+    position: 0,
+    title: "Featured"
 
 ## Gallections
 undocumented
