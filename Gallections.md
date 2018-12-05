@@ -144,8 +144,26 @@ When watching a collection.
 ## move_under
 undocumented
 
+## save
+
+### Usage
+* Creates a new gallection (e.g. add a folder in your gallery or favourites.)
+
+### Params
+* `userid`: string
+* `???`: string
+* `???`: string (e.g.: "generic")
+* `???`: object (e.g.: `{"set":"....."}`)
+
 ## delete
-undocumented
+
+### Usage
+* Removes a gallection (e.g. delete a folder in your gallery or favourites.)
+
+### Params
+* `userid`: string
+* `foldertype`: number (20 for Gallery, 21 for Favorites)
+* `folderid`: string
 
 ## reposition
 undocumented
