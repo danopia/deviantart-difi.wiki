@@ -31,6 +31,21 @@ Removes a deviation from a gallery.
 
 ## add_resource
 
+### Usage
+* Drag-and-drop actions between folders.
+* Copying deviations using the context menu.
+
+### Params
+* `userid`: string
+* `foldertype`: number (20 for Gallery, 21 for Favorites)
+* `deviationid`: string (i.e. 42231485)
+* `???`: number (1)
+* `???`: number (i.e. 196838222) (TODO: retarded timestamp?)
+* `???`: number (0)
+
+### Response
+Return true on success.
+
 ## move_resource
 
 ### Usage
