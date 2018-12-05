@@ -20,7 +20,7 @@ Returns a list of title/description pairs, for display. The descriptions contain
     ]
 
 ## loadDeckItemsMulti
-Load Deck Items
+Load Deck Items (TODO: I'm pretty sure this was called during an image upload process)
 
 ### Usage
 Loading deck items?
@@ -32,6 +32,7 @@ Loading deck items?
 Unknown
 
 ## deleteDeckItem
+
 ### Usage
 Deleting deck items?
 
@@ -55,10 +56,12 @@ Loads license help
 
 ## categoryHelpPreview
 Similar to categoryPathHelp, but with thumbnail previews
+
 ### Params
 * `categoryid`
 
 ## loadDeckItemsFull
 undocumented
+
 ### Params
 None
