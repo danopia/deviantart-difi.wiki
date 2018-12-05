@@ -8,6 +8,7 @@
     var pageid=0;
     for(pageid in deviantART.pageData.user_page_permissions) break;
 * a lot of those functions were fetched from the gist paste at https://gist.github.com/ConnorA/1033594 and are undocumented and untested
+* Further information can be acquired by studying the [`v6gruser.js`](https://web.archive.org/web/20181205134108/https://st.deviantart.net/css/v6gruser.js) file.
 
 ## addModuleCommit
 Commits the modules, saving the changes for future visitors.
@@ -22,7 +23,6 @@ Commits the modules, saving the changes for future visitors.
 
 ### Response
 Returns `null` on success.
-
 
 ## displayModule
 Fetches the HTML to display a module.
@@ -54,7 +54,6 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
 
 **Note**: `"delete":true` is only present if it is true.
 
-
 ##fetchModuleList 
 ###Usage
 When editing a user's profile page
@@ -62,8 +61,6 @@ When editing a user's profile page
 ### Params
 * `owner_id`: integer
 * `module_id`: integer
-
-
 
 
 ## findAndDisplayModule
@@ -124,11 +121,12 @@ Saves a module config.
 ### Returns
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
 
-##addAndCommitModule 
-###Usage
+## addAndCommitModule
+
+### Usage
 * not yet documented
 
-###Params
+### Params
 * `module_id`:string,
 * `page_id`:string,
 * `module_name`:string,
@@ -138,7 +136,8 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * `boolean`:bool = true
 
 
-## addPreviewModule 
+## addPreviewModule
+
 ### Usage
 * used to display the little left bar in your message center with your groups icons.
 
@@ -160,30 +159,31 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 ## removeModule
 
 ### Params
-* id
-* id
-* id
+* `id`
+* `id`
+* `id`
 
+## fetchPageList
 
-## fetchPageList 
 ### Usage
 * not yet documented
 
-###Params
+### Params
 * `userid`:string
 
+## fetchLayoutList
 
-##fetchLayoutList 
-###Usage
+### Usage
 * not yet documented
 
-###Params
+### Params
 * `group_id`:string,
 * `layout_type`:string e.g. 'group.' + the page_name 
 
 
-##setPageLayout
-###Usage
+## setPageLayout
+
+### Usage
 * not yet documented
 
 ###Params
@@ -192,25 +192,28 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * `layout_to_changes_value `:string
 
 
-##renamePage
-###Usage
+## renamePage
+
+### Usage
 * not yet documented
 
-###Params
+### Params
 * `group_id`:string,
 * `page_id`:string
 
 
-##addPage
-###Usage
+## addPage
+
+### Usage
 * not yet documented
 
-###Params
+### Params
 * `group_id`:string,
 * `page_name`:string
 * `position `:string
 
 ## destroyModule
+
 ### Usage
 When clicking on "Cancel" when previewing a module on "Edit Page".
 
