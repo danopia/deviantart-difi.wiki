@@ -14,6 +14,7 @@ Used to load subpages in the Messaging system.
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
   * "oq:fb_replies:0:20:f:group=parent" refers to all replies in the inbox folder.
+  * "oq:fb_activity:10:20:f:group=item" refers to the second page of the activity notification stack (i.e. points, favourites, watches, any types of badges such as cakes, llamas, etc.)
   * "oq:fb_comments:0:20:f:typeid=4,itemid=16020530" refers to comments on a certain profile/page. Here, `itemid` is the deviant's user id.
   * "oq:devwatch:0:48:f:tg=deviations,group=sender" stacks Deviations together by sender
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
@@ -129,7 +130,7 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
 
-###JS Example
+### Javascript Example
 
     var userid= /{"(\d+),oq:/.exec(document.body.innerHTML)[1];
     var lastakt=hintlist[$(this).attr("hintlistid")].msgid;
@@ -139,7 +140,7 @@ Returns a simple string, i.e. `"trashed"` on success.
 				
 
 ## move_messages
-Moves messages to a folder?
+`TODO:` Moves messages to a folder?
 
 ### Params
 * `path`: string (folder?)
@@ -182,6 +183,10 @@ Deletes a folder
 ### Params
 * `folderid`: number
 
+### Response
+* `status`: 'SUCCESS'
+* `content`: null
+
 ## rename_folder
 Renames a folder
 
@@ -190,24 +195,30 @@ Renames a folder
 * `new_name`: string
 
 ## get_inbox
+
 ### Usage
 Returns folderid of the main inbox. Very useful!
+
 ### Params
 None
 
 ## get_counts
+
 ### Usage
 Returns only the number (for the type) of messages. Very useful!
+
 ### Params
 * `folderid`
 * `query` (i.e. "uq:devwatch:tg=deviations", see above)
 
 ## ignore_deviation_mention
 undocumented
+
 ### Params
 * `deviationid`
 
 ##placebo_call
 See [[Notes#placebo_call]].
+
 ###Params
 None
