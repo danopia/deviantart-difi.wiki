@@ -1,5 +1,6 @@
 ## fetch_deviation_previews
 undocumented
+
 ### Params
 * `type`
 * `stream`
@@ -12,11 +13,12 @@ undocumented
 
 ## hide_alert
 undocumented
+
 ### Params
 * `gruserid`
 
 ## preview
 undocumented
 
-#publish
+## publish
 undocumented
