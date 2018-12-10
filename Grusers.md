@@ -40,13 +40,14 @@ Returns an array of folders. Example elements (not from the same request):
 Returns null on success.
 
 ## getUserCompactHeader
+
 ### Params
 * `groupname`: string
 
 ### Response
 Returns the sidebar Header of the group's icon for your message center.
 
-###Example
+### Example
     <html>&lt;a target=&quot;_self&quot; href=&quot;http://final-fantasy--4ever.deviantart.com/&quot; >&lt;img class=&quot;avatar group float-left&quot; width=&quot;100&quot; height=&quot;50&quot; height=&quot;50&quot; src=&quot;http://a.deviantart.net/avatars/f/i/final-fantasy--4ever.png?11&quot; alt=&quot;:iconfinal-fantasy--4ever:&quot; title=&quot;Final-Fantasy--4Ever&quot; />&lt;/a>&lt;span style=&quot;position:relative;left:4px;top:13px&quot;>&lt;span class=&quot;username-with-symbol u&quot;>&lt;a class=&quot;u group username&quot; href=&quot;http://final-fantasy--4ever.deviantart.com/&quot;>Final-Fantasy--4Ever&lt;/a>&lt;span class=&quot;user-symbol group&quot; data-quicktip-text=&quot;Group&quot; data-show-tooltip=&quot;1&quot; data-gruser-type=&quot;group&quot; data-clickthrough=&quot;http://groups.deviantart.com&quot;>&lt;/span>&lt;/span>&lt;br/>&lt;!--span style=&quot;font:9pt Verdana, sans-serif&quot;>Final Fantasy History!&lt;/span-->&lt;/span></html><side_html />
                     <css />
                     <dwaitcalls />
