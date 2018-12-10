@@ -1,5 +1,3 @@
-TODO: We need to work with dA notes before we can fill this in more.
-
 ## create_folder
 Creates a new folder for organizing notes.
 
@@ -8,7 +6,8 @@ Creates a new folder for organizing notes.
 * `parentid`: number, 0 for a root folder
 
 ### Response
-Returns the `foldername` as well as a `folderid`.
+* `folderid`: number, an id that is assigned to the new folder.
+* `foldername`: string, the name of the folder.
 
 ##createWarningTemplate
 
@@ -36,6 +35,7 @@ Deletes a custom folder, moving all messages inside to folder `1` (inbox).
 Returns an object repeating your `folderid`, and `counts.1` containing the new amount of messages in the inbox, if applicable.
 
 ## deleteWarningTemplate
+
 ### Params
 * `templateid`: number.
 
@@ -63,7 +63,7 @@ Loads a Notes folder.
 * When loading the initial Notes screen.
 
 ### Params
-* `folderid`: number/string, i.e. 1 for inbox, 2 for sent, as well as 'starred', 'drafts', 'unread', and custom folders.
+* `folderid`: number/string, i.e. 0 for spam, 1 for inbox, 2 for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
 * `offset`: number, i.e. 0
 * `deselectnote`: boolean, i.e. true
 
@@ -91,11 +91,12 @@ Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead 
     });
     DiFi.send();
 
+
 ## display_note
 Returns the HTML view of a note.
 
 ### Params
-* `folderid`: number/string.
+* `folderid`: number/string. (e.g. 0 for spam, 1 is for inbox, 2 is for sent.)
 * `noteid`: number.
 
 ### Response
@@ -171,14 +172,14 @@ Returns an HTML string. Example: `"Hey! :iconrickrollplz: :devart:",true` return
 
 
 ## rename_folder
-Renames a folder. Duh.
+Renames a folder.
 
 ### Params
 * `folderid`: number, the folder to rename
 * `foldername`: string, the new name
 
 ### Response
-Returns the `foldername` as well as a `folderid`. (TODO: Returned a `folderid` of **0**! WTH?)
+Returns the `foldername` as well as a `folderid`.
 
 
 ## save_draft
@@ -213,12 +214,14 @@ Mark notes as "unstarred".
 Returns the array of note IDs in `noteids` and the new starred count in `count`.
 
 ## updateWarningTemplate
+
 ## Params
 * `template_to_update` : string
 * `title` : string
 * `content` : string
 
 ## issueWarning
+
 ## Params
 * `username` : string
 * `item_type` : number?
@@ -240,10 +243,16 @@ Deletes note
 * `messageid`: number
 
 ## display_draft
-Displays a note draft?
+Displays a note draft.
 
 ### Params
 * `messageid`: number
+
+### Response
+* `messageid`: number
+* `subject`: string
+* `body`: string
+* `recipients`: array
 
 ## display
 Displays a note
@@ -255,16 +264,39 @@ Displays a note
 undocumented
 
 ## change_read_status
-undocumented
+Changes the **unread** value for notes.
+
+### Params
+* `noteid`: string, i.e. `2087135593`
+* `is_unread`: boolean, false for not not read and true for read
+
+### Response
+* `count`: ??? number, i.e. `7`.
+* `noteids`: array containing the note ids.
 
 ## change_starred
-undocumented
+Changes the **starred** value of a note.
+
+### Params
+* `noteid`: string, i.e. `2087135593`
+* `is_starred`: boolean, false for not starred and true for starred
+
+### Response
+* `count`: ??? number, i.e. `28`.
+* `noteids`: array containing the note ids.
 
 ## report_as_spam
+Reports the note as spam. The spam flag cannot be removed even after the note is moved out of the spam folder, unless an administrator takes action.
+
+### Params
+* `noteid`: array containing string, i.e. `[2087135593]`
+
+### Response
 undocumented
 
 ## pimp
-It seems that this method is used to send a deviation to someone in a note, but it is not known whether you need to send a cookie with this method or not. It seems logical that you would need to be logged in. 
+It seems that this method is used to send a deviation to someone in a note, but it is not known whether you need to send a cookie with this method or not. It seems logical that you would need to be logged in.
+
 ### Params
 
 * Thumb ID number
@@ -276,6 +308,7 @@ Example: `85433934,miksago,check out this flower it has a lol on it`
 
 ## valentine
 Used when sending Valentines Deviations to other Deviants. Results in a "You've Received a Valentine!" Note for the recipient
+
 ### Params
 * `note_id`
 * `username`
