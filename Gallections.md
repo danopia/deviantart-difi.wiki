@@ -169,11 +169,11 @@ undocumented
 undocumented
 
 ## get_gallections
-undocumented
+This method is called to return a user's gallections (such as favourite folders). This method could be called when hovering the mouse on the add to favourite button of a deviation to display possible destination favourite folders.
 
 ### Params
-* `userid`
-* `type`
+* `userid`: number
+* `foldertype`: number (i.e. `20` is for gallery and `21` is for favourites)
 
 ### Response
 An array containing an object for each gallection.
