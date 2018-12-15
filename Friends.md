@@ -133,40 +133,51 @@ Called when editing the watch settings on a user's page or watching a user using
 ## removeFriend
 
 ## removeWatchAndFriend
+
 ### Params
 * `username` :string
 
 ## getFriendsList
+
 ### Usage
 Returns list of 100 watched Deviants and Groups
+
 ### Params
 * `grouped`: boolean (i.e. true or false, true seems to expand `groupname`)
 * `currentPage` : id (i.e. "0", "1", "2" ... for the next n*100 watches)
 
 ## getFriendsForLetter
+
 ### Usage
 When mentioning a Deviant with @, this is called to autocomplete. It seems like only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
+
 ### Params
 * `initial_letter`:string
 * `letters_fetched`:int (or 0)
 
 ## unsuggest
+
 ### Usage
 Delete watch suggestion? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
+
 ### Params
 * id
 
 ## getWatchSuggestionsStream
+
 ### Usage
 Get new suggestion(s) in the "Discover More Deviants To Watch!" widget in the Watch feed.
+
 ### Params
 *object 
 
 Example: `[{"offset":"6","length":"6","mature_filter":true,"paging_mode":"infinite","result_type":"artists","thumb_mode":"wall","view_mode":"row","suggestion_type":"home","suggestions_cursor":[{"source":"1","offset":"1","alive":true},{"source":"2","offset":"0","alive":true},{"source":"4","offset":"5","alive":true},{"source":"5","offset":"7","alive":true}]}]`
 
 ## update_settings
+
 ### Usage
 Probably when editing and saving what to show in the Watch feed.
+
 ### Params
 Undocumented, but there are some
 Example: `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0","256":"1"}]`
@@ -176,35 +187,50 @@ undocumented
 
 ## unsubscribePromoted
 undocumented
+
 ### Params
 None
 
 ## addToGroup
-* `friendid`
-* `gid?` (groupid?)
+
+### Params
+* `friendid`: string (i.e. "37591934")
+* `gid` (groupid) string (i.e. "0" for ungrouped, or "1836667" for the group id.)
+
+### Response
+Always returns null. Check for success with the response's `status` field.
 
 ## addToNewGroup
+
 ### Params
-* `friendid`
-* `new_group_name`
+* `friendid`: string (i.e. "37591934")
+* `new_group_name`: string (i.e. "Test Group")
+
+### Response
+Always returns null. Check for success with the response's `status` field.
 
 ## getGroupOffset
 Getting friends in a group of friends?
+
 ### Params
 * `groupid`
 
 ## getFriendsCount
+
 ### Usage
 Returns number of watches/friends. Very useful!
+
 ### Params
 None
 
 ## getAlphaGroupOffset
 undocumented
+
 ### Params
 * `character` : string
 
 ## setFriendAttributes
 undocumented
+
 ### Params
 * `unsaved`?
