@@ -40,7 +40,7 @@ Returns an array of friends. Example friend object:
 
 `"lastvisit"` can also be "Invisible" instead of a time string.
 
-###JS example
+### JS example
 
     GM_xmlhttpRequest({
         method: 'GET',
@@ -59,13 +59,35 @@ Updates a [[DeviantWATCH]] friendship's flags.
 
 ### Usage
 * Called when submitting the DeviantWATCH friendship status window.
+* Called after modifying the watch items of a friendship window.
 
 ### Params
 * `deviant`: string (i.e. "FlameShuken")
-* `flags`: number (i.e. 15 (to include scraps)
+* `flags`: number (i.e. 15 or 241)
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
+
+### Flags
+The `flags` parameter is calculated by applying the bitwise OR operator to the `v` attribute of each checkbox depending on the condition of the `checked` state.
+
+| Checkbox                           | Value | Condition      |
+| ---------------------------------- | ----: | -------------: |
+| Friend                             |   `1` | checked        |
+| Deviations                         |   `2` | checked        |
+| Scraps                             |   `4` | checked        |
+| Journals, Polls and status updates |   `8` | checked        |
+| Critiques                          |  `16` | **un**-checked |
+| Miscellaneous activity             |  `32` | **un**-checked |
+| Forum Threads                      |  `64` | **un**-checked |
+| Collections                        | `128` | **un**-checked |
+
+**NOTE:** The value of some checkboxes (e.g. those above 16) are added on the opposite condition, meaning that their value should be added _if they are unchcked_.  All other values should be added _if their checkbox is checked_.
+
+#### Example
+* Checking **none** of the checkboxes will result in `16` + `32` + `64` + `128` **= `240`**
+* Checking **all** of the checkboxes will result in `1` + `2` + `4` + `8` **= `15`**
+* Checking _Friend_, _Scraps_, _Critiques_ and _Forum Threads_ will result in `1` + `4` + `32` + `128` **= `165`**
 
 ## removeWatch
 Removes friend from watch
