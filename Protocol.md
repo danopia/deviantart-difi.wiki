@@ -1,12 +1,12 @@
 ## GET requests
 GET requests are usually used to gather public or personal information. 
-It usually depends on deviantart's cookies (mainly "auth" and "userinfo" when you log yourself in).
+Some actions will require authentication, which usually depend on sending login cookies (e.g. `auth` and `userinfo`) alongside your request.
 Userscripts are usually using the Browser's Cookie-Container automatically, website-javascript or executables need to store the cookies when logged in, though, so GET-requests work correctly.
 
 ### URL
 The url consists of the request-parameters and a transmission-parameter.
 
-* example:
+**Example:**
 
     "http://www.deviantart.com/global/difi/?c[]="MessageCenter","get_views", ["123123","oq:devwatch:0:48:f:tg=deviations"]&t=json"
 
@@ -35,3 +35,8 @@ It is also possible to access DiFi via "http://www.deviantart.com/global/difi.ph
 Post-requests require not only the post-transmitting-method and the browser's cookies as identification but are often also checked for their source of call. This means most POST-requests will fail if you don't start them from a deviantart-page.
 
 More about sending Requests in [[JS_Access]].
+
+## DiFi object
+The `DiFi` object is responsible to handle DiFi calls in the DeviantArt website, and can be used by either native calls or user-script calls to perform actions on the site.
+
+More information is (here)[DiFi object].
