@@ -125,6 +125,18 @@ Adds the username to the blocked users list.
 ### Params
 * `username`: The selected username to be blocked.
 
+## unblock
+Removes the username from the blocked users list?
+
+### Params
+* `username`: The selected username to be blocked.
+
+## unblockDeviation
+undocumented
+
+### Params
+* `deviationid`
+
 ## pauseDownloadAd
 undocumented
 
