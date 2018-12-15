@@ -1,8 +1,8 @@
-##GET requests
+## GET requests
 Sending GET-requests using userscripts is pretty easy and in multiple ways possible.
 
-###GM_xmlhttpRequest
-This inbuild-feature of userscript should be the matter of choice if you need cross-site-requests. This means you want to access pages with a different domain. As this is a security-issue, allowing websites to contact each other when you open them, its usually forbidden. 
+### GM_xmlhttpRequest
+This built-in feature of userscript should be the matter of choice if you need cross-site-requests. This means you want to access pages with a different domain. As this is a security-issue, allowing websites to contact each other when you open them, its usually forbidden. 
 
 GM_xmlhttpRequest however, is able to do cross-site-requests. On the downside, not all script-handler are supporting it fully. Currently, Greasemonkey, Tampermonkey and Violentmonkey are supporting this feature.
 
@@ -25,7 +25,7 @@ Example:
     	}
     });
 
-###JQUERY
+### jQuery
 Jquery requires an additional library which can be loaded using @request or using @grant unsafeWindow, which allows accessing a site's own global variables. 
 
 This is also an asynchronous call but without cross-site-access. But you can use it within a website if you load the library.
@@ -40,7 +40,7 @@ Example:
     	console.log(data.DiFi.response.calls[0].response.content[0].result.hits);
     });
 
-###xmlHTTP
+### xmlHTTP
 The native Javascript-call would be using xmlHTTP. It doesn't require an external library and it a synchronous call, so your script will wait until it's finished. You can avoid this by calling it using `setTimeout(request,0);`. It also doesn't support cross-site-requests.
 
 Example:
@@ -52,11 +52,11 @@ Example:
     var data = JSON.parse("(" + xmlHttp.responseText + ")");
     console.log(data.DiFi.response.calls[0].response.content[0].result.hits);
 
-##POST
-In principal all those calls above also can do POST-requests. However, as stated in [[Protocol]] deviantart makes sure post-requests, which usually are doing things like watching, favouring, giving Llamas or deleting an account, are done only using their page.
+## POST
+In principle all those calls above also can do POST-requests. However, as stated in [[Protocol]] deviantart makes sure post-requests, which usually are doing things like watching, favouring, giving Llamas or deleting an account, are done only using their page.
 This problem can be circumvented using Userscripts to inject auto-executing code.
 
-###Injecting
+### Injecting
 For example the following function takes another function, injects it, calls it afterwards and removed it from the page again (taken from the AMALL userscript):
 
     var contentEval = function(source) {
@@ -70,18 +70,20 @@ For example the following function takes another function, injects it, calls it 
         document.body.removeChild(script);
     }
 
-A different option is again to use @grant unsafeWindow to get access to the inbuild deviantart-functions.
+A different option is again to use @grant unsafeWindow to get access to the built-in deviantart-functions.
 
-Whatever we do, at the end, we need to access to the `DIFI`-Object
+Whatever we do, at the end, we need to access to the `DiFi` object
 
-###DIFI-Object
-We can do a lot of funny stuff using the DIFI-object, mostly you only need two functions, though: PushPost and Send.
+### `DiFi` object
+We can do a lot of useful stuff using the `DiFi` object.  You'll mostly only need two methods: `pushPost` and `Send`.
 
-With pushpost you can send one post-url into a buffer. This works multiple times and it will be worked on in the order you pushed it in. To start processing your requests, you need the Send-command.
+With `pushPost` you can send one post-url into a buffer. This works multiple times and it will be worked on in the order you pushed it in. To start processing your requests, you need the `Send` method.
+
+More information is available on the [[DiFi object]] article.
 
 Example (from dAHub Contest Widget)
 
-    var DiFi=unsafeWindow.DiFi;
+    var DiFi = unsafeWindow.DiFi;
     DiFi.pushPost("Comments","preview_v2",["zwiicon","1","1","426223868"],function(success, data){
         var imgrex=/<a (?:[^>]*?)><img (?:[^>]*?)><\/a>/gi;
         var iconlist=data.response.content.match(imgrex);
@@ -89,3 +91,5 @@ Example (from dAHub Contest Widget)
         $("#dAhub_CM_Tab.selected").click();
     });
     DiFi.send();
+
+Many more examples can be found [here](https://web.archive.org/web/20181215222806/https://s.deviantart.net/css/deviant3.js) by studying the **`deviant3.js`** file.
