@@ -39,4 +39,4 @@ More about sending Requests is available in [JS Access](../JS_Access).
 ## DiFi object
 The `DiFi` object is responsible to handle DiFi calls in the DeviantArt website, and can be used by either native calls or user-script calls to perform actions on the site.
 
-More information is [here](../DiFi_object).
+More information is [here](../DiFi-object).
