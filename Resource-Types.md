@@ -1,0 +1,41 @@
+## Description
+There are several types of resources that each has their own `typeid` in DeviantArt.  This pages attempts to document them.
+
+## Methods Of Discovery
+* You can find more `typeids` by entering the following query ([example link](https://www.google.com/search?q=inurl%3Acomments.deviantart.com%2F6%2F)) into Google:
+    ```
+    inurl:comments.deviantart.com/<id>/
+    ```
+* Some of these resource types are not visible to public, e.g. item **49** (correspondence) can only be accessed if you're logged-in (thus inaccessible to Google).
+
+## Usage
+* The [[Gallections]] and [[Aggregations]] page use **20** for the _Gallery_ and **21** for the _Favourites_ folder.
+* The [[Comments]] can be made on most of the following resources, e.g.: **4** for the _Profile_ page, **1** for the _Deviations_ page.
+
+## List of resources
+_This list may be incomplete.  You can help by expanding it._
+
+| `id`  | Name                   | Remarks                 |
+| ----: | :--------------------- | ----------------------: |
+| 1     | deviations, journals   |                         |
+| 2     | profile page ???       | may be outdated         |
+| 4     | profile page           |                         |
+| 5     | journal entries ???    | may be outdated         |
+| 6     | site polls             |                         |
+| 14    | user polls             |                         |
+| 18    | forum                  |                         |
+| 19    | forum ???              | may be outdated         |
+| 20    | gallery folder         |                         |
+| 21    | favourites folder      |                         |
+| 30    | critiques              |                         |
+| 38    | deviantMEET            |                         |
+| 39    | group admin notes      |                         |
+| 46    | group admin topics     |                         |
+| 49    | correspondence         |                         |
+| 53    | cakes badge            |                         |
+| 61    | _unknown_ ???          | some kind of deviation? |
+| 62    | status messages        |                         |
+
+## Additional Notes
+* The _user polls_ differ from _site polls_.
+* Resource **61** is unknown and needs more investigation.
