@@ -24,18 +24,20 @@ _This list may be incomplete.  You can help by expanding it._
 | 6     | site polls             |                         |
 | 14    | user polls             |                         |
 | 18    | forum                  |                         |
-| 19    | forum ???              | may be outdated         |
+| 19    | forum related ???      | may be outdated         |
 | 20    | gallery folder         |                         |
 | 21    | favourites folder      |                         |
 | 30    | critiques              |                         |
 | 38    | deviantMEET            |                         |
 | 39    | group admin notes      |                         |
 | 46    | group admin topics     |                         |
+| 47    | group admin bulletins  |                         |
 | 49    | correspondence         |                         |
 | 53    | cakes badge            |                         |
-| 61    | _unknown_ ???          | some kind of deviation? |
+| 61    | _unknown_ ???          | deviation related??     |
 | 62    | status messages        |                         |
 
 ## Additional Notes
 * The _user polls_ differ from _site polls_.
 * Resource **61** is unknown and needs more investigation.
+* There are a lot of hidden resource types that need to be discovered, although some of them may be removed.
