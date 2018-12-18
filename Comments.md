@@ -15,7 +15,7 @@ When replying to a comment, the `typeid`/`itemid` params still refer to the root
 * `moodid`: number, 0 if no mood
 
 ### Types
-An extensive list of `typeids` is available in the [[Resources]] page.
+An extensive list of `typeids` is available in the [[Resource Types]] page.
 
 ### Response
 The response includes an HTML version of the comment (with and without all the dA trash) and some info about it. Basically has enough info to display the stock HTML representation or stick it in your own view.
