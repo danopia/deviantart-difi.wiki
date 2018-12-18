@@ -4,15 +4,18 @@ Posts a comment to anything that can be commented on.
 When replying to a comment, the `typeid`/`itemid` params still refer to the root object.
 
 ### Usage
-* When commenting on anything.
-* When replying to a comment
+* When submitting a new comment on anything, i.e. journals, deviations, profile pages, etc.
+* When replying to an existing comment.
 
 ### Params
 * `comment`: string (i.e. "Hey, what's up? :P")
 * `itemid`: string, id of the object you're commenting on (i.e. "38345086")
 * `parentid`: number, 0 if no parent comment
-* `typeid`: string, type of the object you're commenting on (i.e. "1" for deviations, "2" for profiles, "4" was also seen for profiles (!!!) (after deep nesting though?), "5" for journal entries) (TODO: add more values, on a different page perhaps?)
+* `typeid`: string, type of the object you're commenting on (i.e. 4 for the profile page)
 * `moodid`: number, 0 if no mood
+
+### Types
+An extensive list of `typeids` is available in the [[Resources]] page.
 
 ### Response
 The response includes an HTML version of the comment (with and without all the dA trash) and some info about it. Basically has enough info to display the stock HTML representation or stick it in your own view.
@@ -119,8 +122,10 @@ Grabs thread
 * `typeid`: number
 * `item_id`: number (item id of thread you want)
 * `unknown`: number
+
 ## post_from_messagecenter
 undocumented
+
 ### Params
 * `TextToSave`
 * `itemid`
