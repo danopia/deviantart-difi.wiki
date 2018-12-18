@@ -53,16 +53,44 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
      "deps":[],
      "title":null}
 
-**Note**: `"delete":true` is only present if it is true.
+**NOTE**: `"delete":true` is only present if it is true.
 
-##fetchModuleList 
-###Usage
-When editing a user's profile page
+## fetchModuleList 
+
+### Usage
+This is called to retrieve a list of profile widgets when editing a user's profile page or a group's page
 
 ### Params
 * `owner_id`: integer
 * `module_id`: integer
 
+## Response
+Returns an array of possible modules as object.
+**e.g.:**
+
+```json
+{
+    "typeid": "4",
+    "name": "featured_deviation",
+    "title": "Featured Deviation",
+    "status": null,
+    "resource_typeid": 29,
+    "limit": 10,
+    "pagename": null,
+    "allowed_zones": ["top_left"],
+    "is_destroyable": false,
+    "zone": null,
+    "position": null,
+    "description": "Display your best deviations",
+    "icon": 5,
+    "icon_image": null,
+    "preview_image": null,
+    "owner_name": "gallery",
+    "tags": ["General"],
+    "removable": true,
+    "count": 0
+},
+```
 
 ## findAndDisplayModule
 
@@ -75,7 +103,6 @@ When editing a user's profile page
 
 ### Response
 Returns a [[Dialog]] with a *LOT* of HTML.
-
 
 ## positionModule
 Saves a module config.
@@ -134,14 +161,13 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * not yet documented
 
 ### Params
-* `module_id`:string,
-* `page_id`:string,
-* `module_name`:string,
-* `unknown`:string, e.g. 'mid-left'
-* `position`:integer, = 1
-* `viewname`:string,  = 'generic'
-* `boolean`:bool = true
-
+* `module_id`: string
+* `page_id`: string
+* `module_name`: string
+* `zone`: string (e.g. "mid_left")
+* `position` integer (e.g. 1)
+* `viewname`: string (e.g. "generic")
+* `boolean`: bool (e.g. true)
 
 ## addPreviewModule
 
@@ -157,18 +183,19 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * responds contains the HTML code that is display for the groups in your message Center.
 
 ### Example
-    //var DiFi=unsafeWindow.DiFi; // needed for userscripts
+    // var DiFi=unsafeWindow.DiFi; // needed for userscripts
     DiFi.pushPost("GrusersModules","addPreviewModule",["3396247","6010785","group_list"],function(success, data){
-        console.log(data.response.content.html); //conteins the response HTML
+        console.log(data.response.content.html); // contains the response HTML
     });
     DiFi.send();
 
 ## removeModule
+undocumented
 
 ### Params
-* `id`
-* `id`
-* `id`
+* `ownerid`: string (i.e. "27200967")
+* `pageid`: string (i.e. "16020530")
+* `widgetid`: string (i.e. "1005752640")
 
 ## fetchPageList
 
@@ -176,7 +203,7 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * not yet documented
 
 ### Params
-* `userid`:string
+* `userid`: string
 
 ## fetchLayoutList
 
@@ -184,20 +211,18 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * not yet documented
 
 ### Params
-* `group_id`:string,
-* `layout_type`:string e.g. 'group.' + the page_name 
-
+* `group_id`: string
+* `layout_type`: string (e.g. 'group.' + the page_name)
 
 ## setPageLayout
 
 ### Usage
 * not yet documented
 
-###Params
-* `group_id`:string,
-* `page_name`:string,
-* `layout_to_changes_value `:string
-
+### Params
+* `group_id`: string
+* `page_name`: string
+* `layout_to_changes_value `: string
 
 ## renamePage
 
@@ -205,9 +230,8 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * not yet documented
 
 ### Params
-* `group_id`:string,
-* `page_id`:string
-
+* `group_id`: string
+* `page_id`: string
 
 ## addPage
 
@@ -227,8 +251,79 @@ When clicking on "Cancel" when previewing a module on "Edit Page".
 ## addModule
 undocumented
 
+### Usage
+* Called when adding a new profile widget
+
+### Params
+* `ownerid`: string (i.e. "27200967")
+* `pageid`: string (i.e. "16020530")
+* `widget_name`: string (i.e. "watchers")
+* `zone`: string (i.e. "mid_left", list in Response section)
+* `position`: number (i.e. "13")
+
 ## moduleCallback
 undocumented
 
+### Usage
+
+### Response
+
 ## preview
 undocumented
+
+### Usage
+
+### Response
+
+<br>
+
+<hr>
+
+## List of profile page widget modules
+| `typeid`      | `name`                | `title`                   | `description`                                     |
+| ------------: | :-------------------- | :------------------------ | :-------------------------------------------------|
+|   1            | info                  | Group Info               | Share information about the Group                 |
+|   3            | members               | Admins                   | Display your Group's admins                       |
+|   4            | featured_deviation    | Featured Deviation       | Display your best deviations                      |
+|   7            | watchers              | Watchers                 | Display deviants who watch you                    |
+|  12            | faves                 | Favourites               | Share art you like                                |
+|  13            | newest                | Newest Deviations        | Share your latest deviations                      |
+|  15            | polls                 | Polls                    | Ask a question to members and visitors            |
+|  17            | visitors              | Visitors                 | Display who's visited your profile                |
+|  23            | journal               | Journal                  | Display your latest journal entry                 |
+|  25            | customtext            | Custom                   | Display custom text and art                       |
+|  27            | friends               | Friends                  | Showcase deviants you are friends with            |
+|  30            | wishlist              | Wishlist                 | Display items from your wishlist                  |
+|  34            | recent_journals       | Journal History          | Display a list of recent Journal entries          |
+|  35            | twitter               | Twitter                  | Display your latest tweets                        |
+|  38            | shoutbox              | Shoutbox                 | A chatroom for your profile                       |
+|  39            | forum                 | Forum                    | A forum on your Profile                           |
+|  48            | gallery_folders       | Gallery Folder           | Highlight a specific folder in your Gallery       |
+|  49            | collections           | Collection               | Share art from a Collection                       |
+|  59            | critique              | Critiques                | Share Critiques you've left on others' deviations |
+|  65            | recruitment           | Send Invitation          | Recruit members                                   |
+|  69            | social                | Deviant Display          | Display Group members, watchers, and recent visitors |
+|  74            | countdown             | Countdown                | Set a countdown for Group events                  |
+|  76            | group_welcome         | Welcome to the Group     | Welcome Group admins to the backroom              |
+|  80            | aggregation_list      | Gallery List             | Show a list of the Group's Gallery folders        |
+|  81            | collections_list      | Collection List          | Show a list of the Group's Collections            |
+|  88            | shop_prints           | Prints                   | Showcase the Prints you have for sale             |
+|  89            | featured_prints       | Featured Print           | Feature one of your Prints                        |
+|  90            | ijustsold_prints      | I Just Sold...           | Showcase your most recently sold Print            |
+|  97            | groupstats_monthly    | Monthly Stats            | Display the Group's activity statistics for the past month |
+| 106            | featured_bulletin     | Announcement             | Feature a single announcement                     |
+| 107            | recent_bulletins      | Recent Announcements     | List recently posted announcements                |
+| 109            | skin_manager          | Skin Manager             | Edit installed DeviantArt skins and create custom skins |
+| 110            | activity              | Visitors                 | Display who has recently visited the Group        |
+| 114            | groupstats_weekly     | Weekly Stats             | Display the Group's activity statistics for the past week |
+| 117            | active_members        | Active Members           | Show Group members who have been most active      |
+| 118            | newest_members        | Newest Members           | Feature your Group's newest members               |
+| 119            | group_list            | Groups                   | Display your Groups                               |
+| 122            | recent_notes          | Recent Notes             | Recently received Group Notes                     |
+| 123            | faves_contributors    | Latest Favourite Artists | Feature artists whose work frequents the Group's Favourites |
+| 134            | affiliates            | Affiliates               | Feature your Group's affiliates                   |
+| 143            | donations             | Donate Points            | Request donations for a cause                     |
+| 147            | aboutme               | deviantID                | Introduce yourself!                               |
+| 153            | commissions           | Commissions              | Make money with custom art Commissions            |
+| 154            | feed                  | Activity                 | A feed of your recent activity                    |
+| 157            | pride                 | Pride                    | Show your pride!                                  |
