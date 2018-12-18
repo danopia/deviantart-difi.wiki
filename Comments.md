@@ -39,7 +39,6 @@ The response includes an HTML version of the comment (with and without all the d
              gmi-commentid=\"1865963218\" gmi-itemid=\"38345086\" gmi-typeid=\"5\" gmi-private=\"0\" gmi-hidemoods=\"1\" 
              gmi-allowdrawings=\"1\" gmi-splitid=\"16076817\"> . . . <\/div>"}
 
-
 ## preview
 Previews a comment, parsing all formatting into HTML.
 
@@ -48,7 +47,7 @@ Previews a comment, parsing all formatting into HTML.
 
 ### Params
 * `TextToSave`: string (i.e. "Hey, what's up? :P")
-* `previewHasThumbs`: bool
+* `previewHasThumbs`: string (i.e. "1")
 
 ### Response
 Returns a simple string with the HTML version of the comment. Example:
