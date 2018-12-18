@@ -175,9 +175,9 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 * used to display the little left bar in your message center with your groups icons.
 
 ### Params
-* `module_id`:string,
-* `page_id`:string, 
-* `module_name`:string
+* `module_id`: string
+* `page_id`: string,
+* `module_name`: string
 
 ### Response
 * responds contains the HTML code that is display for the groups in your message Center.
