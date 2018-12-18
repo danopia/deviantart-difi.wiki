@@ -108,7 +108,7 @@ The easiest way to divide the docs up is by objects:
 ## General information
 * [[Protocol]]: Describes the mechanism of the DiFi protocol
 * [[JS Access]: Provides examples and snippets to interact with the DiFi protocol with javascript (e.g. userscripts)
-* [[DiFi object]]: Explains how the website uses DiFi communcations natively
+* [[DiFi object]]: Explains how the website uses DiFi communications natively
 * [[Interesting URLs]]: List of some links on the website worth checking out
 
 ## Other Snippets
