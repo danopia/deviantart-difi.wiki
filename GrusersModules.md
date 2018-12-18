@@ -29,12 +29,13 @@ Fetches the HTML to display a module.
 
 ### Usage
 * Used when a module is loaded after the page, i.e. when a module is only shown when expanded from a menubar item.
+* Used to generate an HTML preview in some cases (e.g. Cakes Badge page, Group Admin Staff page, Forum page, etc)
 
 ### Params
 * `pageid`: string (i.e. "16020530")
 * `moduleid`: string (i.e. "324398324")
-* `module` (?): string (i.e. "stats_pageviews", "config_bar", "config" or "generic")
-* `arguments`: array (i.e. {offset: "10"}, {"badgeid":"4588722"} or [])
+* `module` (?): string (i.e. "index", "stats_pageviews", "config_bar", "config" or "generic")
+* `arguments`: array (i.e. `{offset: "10"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
 
 ### Response
 Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "has_errors". Basic framework:
@@ -115,8 +116,14 @@ Saves a module config.
 ### Params
 * `userid`: string (i.e. "160530")
 * `gallery_id`: string (i.e. "322741")
-* `module` (?): string (i.e. "config", "generic", "config_bar", "bpp_config")
-* `config`: object (i.e. `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`, `{"tab":"why_bar","version":"49","validate_token":"2cd9f44a12c40413589c","validate_key":"1477554338","tagline":"super interesting tagline","really_realname":"this is my real name","gender":"m","gender_display":"1","dob_public_display":"1","countryid":"81"}` or `{"roleid":"2351847","message_text":""}`)
+* `module` (?): string (i.e. "config_bar", "bpp_config", "note_preview", "submit", "config" or "generic")
+* `config`: object 
+    **e.g.:**
+    - `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`
+    - `{"tab":"why_bar","version":"49","validate_token":"2cd9f44a12c40413589c","validate_key":"1477554338","tagline":"super interesting tagline","really_realname":"this is my real name","gender":"m","gender_display":"1","dob_public_display":"1","countryid":"81"}`
+    - `{"version":"6","returnview":"index","topicid":"0","subject":"This is the text in title!","topic_text":"rere","icon":"0","header":"","css":"","footer":""}`
+    - `{"badgeid":"13043542","note_title":"This is a title","note_body":"This is a body"}`
+    - `{"roleid":"2351847","message_text":""}`
 
 ### Returns
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
