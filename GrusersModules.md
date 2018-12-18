@@ -1,13 +1,13 @@
 ## General Information:
 * Most calls inside the GrusersModules require Post Messages
-* the userid can be fetched by dA's html code 
+* the `userid` can be fetched by the page's html code
     * using code-injection: `var id=deviantART.deviant.id`
     * using userscript's unsafeWindow: `var id=unsafeWindow.deviantART.deviant.id`
     * parsing dA's html code matching: `if (!window.deviantART) deviantART = {};deviantART.deviant ={"loggedIn":true,"browseShadows":true,"username":"Dediggefedde","symbol":"=","usericon":35,"id":3396247,"`
-* the pageid has to be fetched on the page that is targeted (in this case mostly profile pages). This works similar like the userid, however as it is a key, not a value, the first two ways need to look more like 
-    var pageid=0;
-    for(pageid in deviantART.pageData.user_page_permissions) break;
-* a lot of those functions were fetched from the gist paste at https://gist.github.com/ConnorA/1033594 and are undocumented and untested
+    * parsing the userprofile's html code and looking for the `.devwatch` element, which has `data-userid="37591934"` attached to it
+* the `pageid` has to be fetched on the page that is targeted (in this case mostly profile pages).  This works similar like the `userid`, however as it is a key, not a value, the first two ways need to look more like:
+    var pageid = 0;
+    for (pageid in deviantART.pageData.user_page_permissions) break;
 * Further information can be acquired by studying the [`v6gruser.js`](https://web.archive.org/web/20181205134108/https://st.deviantart.net/css/v6gruser.js) file.
 
 ## addModuleCommit
