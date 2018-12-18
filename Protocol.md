@@ -34,7 +34,7 @@ It is also possible to access DiFi via "http://www.deviantart.com/global/difi.ph
 ## POST
 Post-requests require not only the post-transmitting-method and the browser's cookies as identification but are often also checked for their source of call. This means most POST-requests will fail if you don't start them from a deviantart-page.
 
-More about sending Requests is available in [JS Access](../JS_Access).
+More about sending Requests is available in [[JS Access]].
 
 ## DiFi object
 The `DiFi` object is responsible to handle DiFi calls in the DeviantArt website, and can be used by either native calls or user-script calls to perform actions on the site.
