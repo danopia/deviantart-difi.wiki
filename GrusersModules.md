@@ -30,12 +30,13 @@ Fetches the HTML to display a module.
 ### Usage
 * Used when a module is loaded after the page, i.e. when a module is only shown when expanded from a menubar item.
 * Used to generate an HTML preview in some cases (e.g. Cakes Badge page, Group Admin Staff page, Forum page, etc)
+* Used to navigate to other pages of a module (e.g. list of announcements)
 
 ### Params
 * `pageid`: string (i.e. "16020530")
 * `moduleid`: string (i.e. "324398324")
 * `module` (?): string (i.e. "index", "stats_pageviews", "config_bar", "config" or "generic")
-* `arguments`: array (i.e. `{offset: "10"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
+* `arguments`: array (i.e. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
 
 ### Response
 Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "has_errors". Basic framework:
