@@ -1,14 +1,15 @@
 # DiFi Documentation Home
-The goal with this wiki is to document DeviantART's DiFi protocol as much as we can. DiFi stands for "deviantART interactive fragmented interface", meaning that it is the API that deviantART pages use to load parts of the site into a browser window. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. 
+The goal with this wiki is to document DeviantART's DiFi protocol as much as we can.  DiFi stands for _deviantART interactive fragmented interface_, meaning that it is the API that deviantART pages use to load parts of the site into a browser window. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. 
 
-Virtually all of the included calls were obtained by entering the following filter into Wireshark and surfing dA:
-
-    http.request.uri contains "/difi/" or (data-text-lines contains "DiFi" and data-text-lines contains "status")
-
-Other calls were found by looking through the javascript files on deviantART either using grep to find DiFi calls or by looking by hand.
+Virtually all of the classes and included calls were discovered by a combination of methods, such as:
+* looking through the javascript files on deviantART, either using grep to find DiFi calls or by looking by hand.
+* entering the following filters into Wireshark and surfing dA:
+    - `http.request.uri contains "/difi/"`
+    - `data-text-lines contains "DiFi" and data-text-lines contains "status"`
+* using the Chrome Developer Menu (<kbd>F12</kbd> → _Network_ tab), and either entering `difi/` or filtering **XHR** requests
 
 ## Protocol Basics
-DiFi calls are sent to `/global/difi/`. HTTP request verbs are either `GET` or `POST`, based on the type of action requested (auth-dependent actions always use POST). A list of DiFi call requests are sent in the `c[]` param; more than one call may be performed per HTTP request. Each call names an object to perform the call on, a method to call on the object, and a list of params.
+DiFi calls are sent to `/global/difi/`. HTTP request verbs are either `GET` or `POST`, based on the type of action requested (auth-dependent actions always use POST).  A list of DiFi call requests are sent in the `c[]` param; more than one call may be performed per HTTP request. Each call names an object to perform the call on, a method to call on the object, and a list of params.
 
 For more info on the basic protocol, see [[Protocol]].
 
@@ -20,7 +21,7 @@ The easiest third-party opportunity is to use userscripts which are basically ja
 * Chrome's [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or 
 * Safari's [Ninjakit](https://web.archive.org/web/20160408234254if_/http://ss-o.net/safari/extension/NinjaKit.safariextz).
 
-[[JS_Access]] shows you how to use DiFi-requests in GET and POST using javascript, especially within userscripts.    
+[[JS Access]] shows you how to use DiFi-requests in GET and POST using javascript, especially within userscripts.
 
 ## Browsing the Docs
 The easiest way to divide the docs up is by objects:
@@ -104,9 +105,15 @@ The easiest way to divide the docs up is by objects:
 * [[Wishlist]]: Add/remove items from your wishlist.
 * [[Writer]]: unknown use
 
+## General information
+* [[Protocol]]: Describes the mechanism of the DiFi protocol
+* [[JS Access]: Provides examples and snippets to interact with the DiFi protocol with javascript (e.g. userscripts)
+* [[DiFi object]]: Explains how the website uses DiFi communcations natively
+* [[Interesting URLs]]: List of some links on the website worth checking out
+
 ## Other Snippets
 * [[Admin Privs]]: List of Admin Privs and associated ids.
-* [[Interesting URLs]]: List of interesting URLs on dA.
+* [[Resource Types]]: List of resource types on dA, used to identify folder types and comment's `typeid`s
 * [[Deleted Classes]]: List of now inaccessible classes
 
 ### Disclaimer
