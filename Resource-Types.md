@@ -42,4 +42,5 @@ _This list may be incomplete.  You can help by expanding it._
 * The _user polls_ differ from _site polls_.
 * Resource **61** is unknown and needs more investigation.
 * Resource **29** refers to the "Private Discussion" which is seen on the group invitation requests, and is only visible to "Privileged Members".
+* Resource **49** refers to group invitation requests and group submissions (either favourite or gallery) requests.
 * There are a lot of hidden resource types that need to be discovered, although some of them may be removed.
