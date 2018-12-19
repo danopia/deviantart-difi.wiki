@@ -9,6 +9,7 @@ More information about this class can be obtained by studying the [`group_privs.
 * `gruserid`: numbers
 
 ## fetchRoles
+### Params
 * `gruser_id`
 
 ## fetchTree
@@ -25,6 +26,7 @@ undocumented
 
 ## saveTree
 undocumented
+
 ### Params
 * `gruser_id`
 * `owner_type`
@@ -73,3 +75,16 @@ undocumented
 * `gruser_id`
 * `owner_type` : string
 * `owner_id`
+
+## updateRole
+
+### Usage
+* When renaming a privileged member category of a group.
+
+### Params
+* `gruser_id`: string (i.e. "19041998")
+* `roleid`: string (i.e. "1690251")
+* `new_data`: object (named array)
+    - `label`: string (i.e. "new name")
+    - `name`: string (i.e. "new name")
+    - `roleid`: string (i.e. "1690251")
