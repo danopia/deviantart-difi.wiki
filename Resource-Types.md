@@ -27,6 +27,7 @@ _This list may be incomplete.  You can help by expanding it._
 | 19    | forum related ???      | may be outdated         |
 | 20    | gallery folder         |                         |
 | 21    | favourites folder      |                         |
+| 29    | private discussion     |                         |
 | 30    | critiques              |                         |
 | 38    | deviantMEET            |                         |
 | 39    | group admin notes      |                         |
@@ -40,4 +41,5 @@ _This list may be incomplete.  You can help by expanding it._
 ## Additional Notes
 * The _user polls_ differ from _site polls_.
 * Resource **61** is unknown and needs more investigation.
+* Resource **29** refers to the "Private Discussion" which is seen on the group invitation requests, and is only visible to "Privileged Members".
 * There are a lot of hidden resource types that need to be discovered, although some of them may be removed.
