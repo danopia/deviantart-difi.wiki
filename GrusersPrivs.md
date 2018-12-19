@@ -1,3 +1,5 @@
+More information about this class can be obtained by studying the [`group_privs.js`](https://web.archive.org/web/20181219060250/https://s.deviantart.net/css/group_privs.js) file.
+
 ## fetchRoot
 ### Params
 * `gruserid`: numbers
@@ -17,6 +19,7 @@
 
 ## removeAction
 undocumented
+
 ### Params
 * `gruser_id`
 
@@ -30,12 +33,14 @@ undocumented
 
 ## createAction
 undocumented
+
 ### Params
 * `gruser_id`
 * `role actions`?
 
 ## reset
 undocumented
+
 ### Params
 * `gruser_id`
 * `type`
@@ -50,15 +55,20 @@ undocumented
 
 ## fetchChildren
 undocumented
+
+### Usage
+* This call was used when clicking on "Show Exceptions" when editing group member privileges
+
 ### Params
-* id
-* id
+* `gruser_id`: number (i.e. "19041998")
+* `subject_id`: number (i.e. "480571950")
 
 ## resetGroup
 undocumented
 
 ## fetchPrivileges
 undocumented
+
 ### Params
 * `gruser_id`
 * `owner_type` : string
