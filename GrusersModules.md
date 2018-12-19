@@ -95,6 +95,12 @@ Returns an array of possible modules as object.
 
 ## findAndDisplayModule
 
+### Usage
+This call is often used with features such as:
+* Submit art to group
+* Sending group invitation to users
+* Asking a group to join
+
 ### Params
 * `pageid` or `userid`: number (i.e. 16020530, 27200967)
 * `???`: string (i.e. "hidden", "frontroom", "backroom")
