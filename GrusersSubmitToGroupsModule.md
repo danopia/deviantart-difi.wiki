@@ -1,5 +1,10 @@
+More information regarding the mechanism of this class can be obtained by studying the [`submit_to_groups.js`](https://web.archive.org/web/20181219055615/https://s.deviantart.net/css/submit_to_groups.js) file.
+
 ## check_permissions
-Checks whether or not the user to submit to a certain group, by username.
+Checks whether or not the user is allowed to submit art to a certain group, by username.
+
+### Usage
+* To get a list of group folders that the user is allowed to submit to.
 
 ### Params
 * `groupname`: string
