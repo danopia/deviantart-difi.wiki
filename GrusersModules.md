@@ -197,12 +197,17 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
     DiFi.send();
 
 ## removeModule
-undocumented
+
+### Usage
+* Called when removing a profile widget from the profile.
 
 ### Params
 * `ownerid`: string (i.e. "27200967")
 * `pageid`: string (i.e. "16020530")
 * `widgetid`: string (i.e. "1005752640")
+
+### Response
+Always returns null. Check for success with the response's `status` field.
 
 ## fetchPageList
 
