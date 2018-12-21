@@ -1,22 +1,12 @@
 ## getGiveMenu
-Loads the dynamic Give menu on Deviant's pages.
+Loads the dynamic **Give Menu** on a user's page.
 
 ### Usage
-* When loading the Give menu.
-* replicate it as POST request in userscripts.
-
-This API can be used to determine whether if a target page is eligble to receive a llama badge from the current logged-in user. For example, the [One-click Llama Button](https://github.com/KishanBagaria/OCLB/blob/master/OCLB.user.js) script uses this behaviour.
+* When loading the Give menu on any page.
+* To see whether a user can be given certain badges (e.g. Llamas, Cakes, etc).
 
 ### Params
-* `deviant`: string, names the target page (i.e. "BrenTayB")
-
-### Javascript example (from AMALL):
-
-    DiFi.pushPost("User","getGiveMenu",[u],function (success, data) {
-        if (success&&data.response.content.html.indexOf("Give a <span>Llama Badge")===-1)
-            $(".amall-give[pruf="+u+"]").addClass('amall-already').removeClass('amall-working');
-    });
-    DiFi.send();
+* `username`: string, the target profile (e.g. "BrenTayB")
 
 ### Response
 Returns a [[Dialog]] object, which resembles:
@@ -34,22 +24,37 @@ Returns a [[Dialog]] object, which resembles:
      "html":"    <div class=\"pager2\" style=\"display:none\"> . . . <\/div>\n    "}
 
 
+### Userscripts
+This API can be used to determine whether if a target user is eligible to receive a llama badge from the current logged-in user, since llama badges can be given to a target user _only once_. You can replicate this behaviour with a POST request in userscripts.
+
+For example, the [One-click Llama Button](https://github.com/KishanBagaria/OCLB/blob/master/OCLB.user.js) script uses its own mechanism to check if the user has been already given a llama.
+
+Another script called [Amall](https://github.com/NuckChorris/AMALL/blob/master/Amall.user.js) uses the native [DiFi object] calls to achieve the same results.
+
+#### Example
+
+```javascript
+    DiFi.pushPost("User","getGiveMenu",[u],function (success, data) {
+        if (success&&data.response.content.html.indexOf("Give a <span>Llama Badge")===-1)
+            $(".amall-give[pruf="+u+"]").addClass('amall-already').removeClass('amall-working');
+    });
+    DiFi.send();
+```
+
 ## usernameAvailable
-Checks if a certain username does not exist on the site.
+Checks if a certain username does not already exist on the site.
 
 ### Usage
-* At the new deviant registeration page.
-* replicate it as POST request in userscripts.
+* At the new account registration page.
 
 ### Params
-* `deviant`: string, names the target username (i.e. "spyed")
+* `username`: string, the target username (e.g.. "spyed")
 
 ### Response
-Returns `content` with a boolean value, true if the username does not exist, false if the username is already taken.
-
+Returns `content` with a boolean value: `true` if the username does not exist, `false` if the username is already taken.
 
 ## grantNoAdsOffer
-Removes ads from the site for 24 hours. Limited-time thing, added here on June 18th 2011 and probably won't work anymore within a few days.
+Removes ads from the site for 24 hours. Limited-time thing, was discovered on June 18th, 2011 and probably won't work anymore within a few days.
 
 No params; returns null.
 
@@ -141,36 +146,46 @@ undocumented
 undocumented
 
 ## getDetailsByUsername
+
 ### Usage
 Returns formatted user name and a link to the avatar.
+
 ### Params
 * string/array
 
 ## getSymbolsModal
+
 ### Usage
 Returns HTML with a list and explanation of all membership levels, with your own membership level at the end
+
 ### Params
 None
 
 ## setBrowseSidebarState
+
 ### Usage
 Hides/shows left sidebar on http://www.deviantart.com/browse/all/
+
 ### Params
 * boolean
 
 ## verifyMe
+
 ### Usage
 Returned 1 on success. Login check, maybe?
+
 ### Params
 None
 
 ## getVerifyModal
 undocumented
+
 ### Params
 None
 
 ## openAgeGate
 Age validation when viewing a mature Deviation as an unregistered user.
+
 ### Params
 * year?
 * month?
@@ -178,32 +193,39 @@ Age validation when viewing a mature Deviation as an unregistered user.
 
 ## closeAgeGate
 undocumented
+
 ### Params
 None
 
 ## getAgeGateModal
 undocumented
+
 ### Params
 None
 
 ## getMentorSuggestion
 undocumented
+
 ### Params
 * `newbie_username`
 
 ## recordMentoringAction
 undocumented
+
 ### Params
 * `newbie_username`
 
 ## whoami
+
 ### Usage
 For the commission widget? Returns very basic user information (username, symbol, usericon, usericonurl, is_test_group)
+
 ### Params
 None
 
 ## price
 For the commission widget?
+
 ### Params
 * float
 * boolean
@@ -212,21 +234,25 @@ For the commission widget?
 
 ## setDefaultUnits
 undocumented
+
 ### Params
 * `unitid`
 
 ## setDefaultCurrency
 undocumented
+
 ### Params
 * `currency`
 
 ## email_is_current
 undocumented
+
 ### Params
 None
 
 ## adCatch
 Doesn't seem to work any more.
+
 ### Params
 * `type`
 * `content`
@@ -236,20 +262,24 @@ Doesn't seem to work any more.
 ## damntoken
 undocumented
 
-##getAvatarByUsername
+## getAvatarByUsername
 Returns address to the user icon.
-###Usage
+
+### Usage
 Encountered when trying to find a Deviant for the "Give one, get one" action in the Notifications.
-###Params
+
+### Params
 * `username`:string 
 
 ## joinModalCanceled
 undocumented
+
 ### Params
 None
 
 ## openAgeGate2
 undocumented
+
 ### Params
 * `year value`
 * `month value`
