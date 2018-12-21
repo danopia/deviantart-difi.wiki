@@ -110,12 +110,54 @@ Resets avatar?
 ## setAvatar
 Sets avatar?
 
+### Usage
+* When adding a new avatar.
+
 ### Params
-* `user_id`: number
-* `deck_id`: number (unknown)
-* `position_x`: number
-* `position_y`: number
-* `position_dx`: number
+* `user_id`: number (e.g.: "37591934")
+* `deck_id`: number (i.e. 572832117)
+* `position_x`: number (e.g.: "0")
+* `position_y`: number (e.g.: "0")
+* `position_dx`: number (e.g.: "50")
+
+### Response
+* `avatar_url`: string, a link to the new user avatart image.
+    e.g.: `https://a.deviantart.net/avatars/d/a/dadroid-bot.gif?2`
+
+### What is `deckId`?
+This number could be acquired by uploading the file as `deck_file` field to this URL:
+
+    https://www.deviantart.com/global/deckpost.php?nowrap=1
+
+After uploading the file, you'll get a reponse like this:
+```json
+{
+    "deckId": "572832117",
+    "status": "1",
+    "name_long": "my_avatar.gif",
+    "is_displayable": true,
+    "is_video": false,
+    "is_printable": false,
+    "is_text": false,
+    "file_type_str": "gif",
+    "file_size_str": "13 KB",
+    "width": "50",
+    "height": "50",
+    "preview_url": "https:\/\/tmp00.deviantart.net\/d03f\/t\/2018\/355\/0\/2\/022fda7b923d2ddbda129dfd1fcd7a40.gif",
+    "thumb_url": "https:\/\/tmp00.deviantart.net\/d03f\/t\/2018\/355\/0\/2\/022fda7b923d2ddbda129dfd1fcd7a40.gif",
+    "name_short": "my_avatar.gif",
+    "suggested_size": 0,
+    "text_preview": null,
+    "sizeArray": ["Original Size (50 &times; 50 pixels)"],
+    "frames": [],
+    "attributes": "516",
+    "attributes2": "0",
+    "validate_token": "39e6e6b892571677d905",
+    "validate_key": "1545385039"
+}
+```
+
+You can then use `deckId` (e.g. "572832117") to set your avatar.
 
 ## avatarChangeStatus
 Unknown 
