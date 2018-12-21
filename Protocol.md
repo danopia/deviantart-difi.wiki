@@ -126,6 +126,15 @@ As you see, _each call_ will contain exactly **two** properties:
 * The `status` for each call _differs_ from the root `status` property, and it denotes whether the execution of this particular call was successful.  (`DiFi_result.response.calls[0].response.status`)
 * On some calls, the content response will always return NULL.  Check for the `status` field to see if the operation was successful.
 
+#### `NOEXEC_HALT` Example
+```json
+    "status": "NOEXEC_HALT",
+    "content": {
+        "error": "DiFi method is non-const in const execution state",
+        "details": "User::usernameAvailable"
+    }
+```
+
 # Scripting
 
 ## DiFi object
