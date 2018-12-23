@@ -59,7 +59,7 @@ Removes ads from the site for 24 hours. Limited-time thing, was discovered on Ju
 No params; returns null.
 
 ## setStatus
-Sets your user status.
+Sets your user online status.
 
 ### Usage
 * Called when you change your status in the UI, i.e. to online or offline.
