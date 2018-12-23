@@ -30,7 +30,10 @@ undocumented
 * Called when accessing skins. Returns list of installed Skins for a any user.
 
 ### Params
-* `username` : string
+* `username`: string (e.g. "hq")
+
+### Response
+An array containing arrays.
 
 ## get_pager_html
 undocumented
