@@ -33,7 +33,7 @@ undocumented
 undocumented
 
 ### Params
-* unknown:string, for example "Drafts"
+* unknown: string, for example "Drafts"
 
 ## remove_from_named_stack
 undocumented
@@ -102,6 +102,3 @@ undocumented
 
 ### Params
 * `stashid`
-
-
-
