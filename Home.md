@@ -32,18 +32,18 @@ The easiest way to divide the docs up is by objects:
 * [[Apps]]: Browse the channels at the bottom of certain pages.
 * [[Badges]]: Sending badges to others.
 * [[BPPMsgModules]]: Voting on group stuff?
-* [[Cart]]: Shopping cart
-* [[CategoriesContests]]: Access information for the contest categories
-* [[CommentAttributes]]: Managing comments
+* [[Cart]]: Shopping cart.
+* [[CategoriesContests]]: Access information for the contest categories.
+* [[CommentAttributes]]: Managing comments.
 * [[Comments]]: Previewing and posting comments.
-* [[Critique]]: Critique box
+* [[Critique]]: Critique box.
 * [[CSS]]: Managing skins.
 * [[DAChat]]: Provides chat information.
-* [[DailyDeviation]]: Calling (and administrating?) Daily Deviations
+* [[DailyDeviation]]: Calling (and administrating?) Daily Deviations.
 * [[DASubmitDeviation]]: Categorize and submit deviations.
 * [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
 * [[Deck]]: So far, just views category info.
-* [[DeveloperConsole]]: Managing some of the functions of the console on the developers page
+* [[DeveloperConsole]]: Managing some of the functions of the console on the developers page.
 * [[Deviation]]: Managing and favoriting deviations.
   * [[DeviationView]]: Navigating deviations.
   * [[DeviationWidget]]: dA announcement options?
@@ -54,17 +54,18 @@ The easiest way to divide the docs up is by objects:
   * [[DrawPlzModals]]: Muro-related modals
 * <strike>[[DREAlerts]]: DRE alerting of objects</strike>
 * [[Emoticons]]: dA Emoticons. =)
+* [[Explore]]: Undocumented.
 * [[Film]]: Get film metadata. Undocumented.
-* [[Forum]]: Manage forums
+* [[Forum]]: Manage forums.
 * [[Friends]]: Manage friends.
 * [[Gallections]]: Manage collections, folders, galleries.
-* [[GeoLog]]: deviantArt World map
+* [[GeoLog]]: deviantArt World map.
 * [[Grusers]]: Manage users.
   * [[GrusersAffiliationIncomingModule]]: Affiliate with other Groups.
   * [[GrusersModules]]: Manage modules on your profile page.
   * [[GrusersPages]]: Edit the profile?
   * [[GrusersPrivs]]: Group admin functions?
-  * [[GrusersShoutboxModule]]: Shoutbox Widget
+  * [[GrusersShoutboxModule]]: Shoutbox Widget.
   * [[GrusersSubmitToGroupsModule]]: Submit art to groups.
   * [[GrusersUserpageinfoModule]]: Manage certain modules. Undocumented.
 * [[Journal]]: Unknown use
@@ -75,46 +76,50 @@ The easiest way to divide the docs up is by objects:
   * <strike>[[MobileMessageCenter]]</strike>
 * [[Moderation]]: Report deviations.
 * <strike>[[Mood]]: Mood information</strike>
-* [[MultiSubmit]]: Upload and submit multiple files at once
-* <strike>[[News]]: Managing News</strike>
+* [[MultiSubmit]]: Upload and submit multiple files at once.
+* <strike>[[News]]: Managing News.</strike>
 * [[Notes]]: Browse and create notes. Mostly undocumented.
 * [[Order]]: Unknown use
 * [[Points]]: Give points
   * [[PointsDownload]]: Premium Content or Commission Widgets?
 * [[Poll]]: Vote in polls.
 * [[PortalCore]]: Browsing Deviations?
-* [[Portfolio]]: Managing Portfolios
-* [[Prints]]: Managing Prints
+* [[Portfolio]]: Managing Portfolios.
+* [[Prints]]: Managing Prints.
   * [[PrintShop]]: Add prints to the cart.
-* [[ProductTabs]]: Prints sidebar on Deviations
+* [[ProductTabs]]: Prints sidebar on Deviations.
 * [[Ratings]]: Submit/revoke ratings on stuff.
 * [[rebilling]]: Rebilling for Core?
 * [[Resources]]: Load HTML for pages.
 * [[Settings]]: Change site-wide settings.
 * <strike>[[ShopModules]]: Shop Modules, Undocumented</strike>
-* [[Stash]]: Stash Uploader
-* [[Stashes]]: Stash folder managing
+* [[Spam]]: Undocumented.
+* [[Stash]]: Stash Uploader.
+  * [[Stashes]]: Stash folder managing.
 * [[Stats]]: Unknown use
 * [[SubmitFeatures]]: Functions on the Submit page
 * [[Test]]: Unknown use
 * [[Today]]: Fetching (and administrating?) the Today page
-* [[User]]: Check yourself out. ;D
+* [[User]]: Profile page management and user activity.
 * [[Util]]: Unknown use
 * [[Valentine]]: Information for the most romantical of categories
 * <strike>[[vms]]: Related to VMS Features</strike>
 * [[Wishlist]]: Add/remove items from your wishlist.
-* [[Writer]]: unknown use
+* [[Writer]]: Unknown use
 
 ## General information
 * [[Protocol]]: Describes the mechanism of the DiFi protocol
-* [[JS Access]: Provides examples and snippets to interact with the DiFi protocol with javascript (e.g. userscripts)
+* [[JS Access]]: Provides examples and snippets to interact with the DiFi protocol with javascript (e.g. userscripts)
 * [[DiFi object]]: Explains how the website uses DiFi communications natively
-* [[Interesting URLs]]: List of some links on the website worth checking out
 
 ## Other Snippets
-* [[Admin Privs]]: List of Admin Privs and associated ids.
+* [[Admin Privs]]: List of Admin Privs and associated ids
 * [[Resource Types]]: List of resource types on dA, used to identify folder types and comment's `typeid`s
 * [[Deleted Classes]]: List of now inaccessible classes
+* [[Interesting URLs]]: List of some links on the website worth checking out
+
+## Userscript resources
+* [[Fetching Favourite status]]
 
 ### Disclaimer
 _DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
