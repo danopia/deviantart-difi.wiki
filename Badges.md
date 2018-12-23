@@ -2,14 +2,13 @@
 Seems to check user privs?
 
 ### Usage
-Check user privs to pop sign up if needed
+* Check user privs to pop sign up if needed
 
 ### Params
 None
 
 ### Response
 Returned null in the wild
-
 
 ## getModal
 Returns a modal [[Dialog]] that would give a badge.
@@ -22,9 +21,7 @@ Returns a modal [[Dialog]] that would give a badge.
 * `deviantid`: number (Deviant to give badge to, i.e. 181319)
 
 ### Response
-Returns a typical [[Dialog]] object. Example:
-
-    
+Returns a typical [[Dialog]] object.
 
 ## giveBadge
 Actually gives a badge to a user.
@@ -71,32 +68,93 @@ Returns some info on the target, their badge, and a notification.
      "url":"http:\/\/snowmask.deviantart.com\/badges\/361\/"}
 
 ## setBadgeDisplay
+DeviantArt allows a user to "lock" a Llama Badge in a certain level.  To do so, you need to open the Llama Badge page in your badges page, and _click_ on a Llama level.
+
 ### Usage
-When switching Llama levels
+* When switching Llama levels
+
 ### Params
-* `???`: numbers
-* `???`: numbers
-* `???`: numbers
+* `user_id`: string (e.g. "27200967")
+* `badge_id`: string (e.g. "10622930")
+* `threshold`: is the number of Llama level (e.g. "1000" for Fancy Llama, or "0" to unlock.)
+
+**NOTE:** The number of Llama level is accessible via the `rel=""` attribute on the level link.
+
+## buyAccessory
+Buys the bowtie and sunglasses accessory for Llama Badges?
+
+### Params
+* `user_id`: string (e.g. "27200967")
+* `badge_id`: string (e.g. "6905452")
+* `aid`: ???
+* `userpass`: ???
+* `tosagree`: integer (e.g. 0 or 1)
+
+### Response
+TODO
+
+## toggleAccessory
+Toggles the bowtie and sunglasses accessory for Llama Badges?
+
+### Params
+* `user_id`: string (e.g. "27200967")
+* `badge_id`: string (e.g. "6905452")
+* `aid`: ???
+
+### Response
+TODO
+
+### Response
+The same as the `featureBadge` response.
 
 ## unfeatureBadge
+
 ### Usage
-When removing one Badge from Featured Badges
+* When removing one Badge from Featured Badges
+
 ### Params
-* `gruser_id`
-* `badgeid?`
+* `user_id`: string (e.g. "27200967")
+* `badge_id`: string (e.g. "10622930")
+
+### Response
+The same as `featureBadge` response.
 
 ## unfeatureAllBadges
+
 ### Usage
-When clicking "Clear all featured badges"
+* When clicking "Clear all featured badges"
+
 ### Params
-* `gruser_id`
+* `user_id`: string (e.g. "27200967")
+
+### Response
+null.
 
 ## removeTrade
+
 ### Params
 * `trade_id`
 
 ## featureBadge
+
+### Usage
+* When featuring a badge in the badges page of a user
+
 ### Params
-* id
-* id
-* id
+* `user_id`: string (e.g. "27200967")
+* `badge_id`: string (e.g. "6905452")
+* `newpos`: string (e.g. "1")
+
+### Response
+* `id`: number (e.g. 6905452 or 13043542)
+* `typeid`: number (e.g. 1 or 17)
+* `name`: string (e.g. "Llama" or "cake")
+* `title`: string (e.g. "King Llama" or "Delicious Cake")
+* `description`: string (e.g. "Llamas are awesome!" or "Delicious Cake")
+* `html`: string , e.g.:
+```html
+<div class="badge-stack badge-variant-normal badge-llama" title="King Llama: Llamas are awesome! (4638)"  name="gmi-GBadge" id="gmi-GBadge" data-gmiclass="GBadge" gmi-id="6905452" gmi-badgetypeid="1" gmi-position="3" gmi-owner="27200967"><img src="https://st.deviantart.net/badges/llama_king.gif" alt=""  /></div>
+```
+* `rules`: array (e.g.: ["This badge can be given by you only once to each person."] or ["This badge is delicious!"])
+* `position`: string (e.g. "3" or "2")
+* `url`: string (e.g. "https://www.deviantart.com/drsdavidsoft/badges/6905452/")
