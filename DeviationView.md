@@ -1,14 +1,17 @@
+More information about this class can be obtained by studying the [`deviantart-network.js`](https://web.archive.org/web/20181222073451/https://s.deviantart.net/css/deviantart-network.js) file.
+
 ## getExtrasHTML
 Used to load a deviation's page, including comments and descriptions. Probably also includes the deviation itself for literature (TODO).
 
 ### Usage
 * When loading a deviation with a hashtag on the URL.
 * Clicking a deviation on a browse page.
+* Viewing a draft on sta.sh.
 
 ### Params
 * `deviationid`: number
 * `???`: string (""), doesn't appear to do anything
-* `???`: array ([], may contain `"offset":"100"`)
+* `extras_parameters`: array ([], may contain `"offset":"100"`)
 * `extras`: object (below entries are OPTIONAL, but this hash needs to exist)
   * `is_referred`: boolean (i.e. 0)
   * `origin`: string (i.e. "dynamic_first_click","dynamic_nav_click")
@@ -61,7 +64,7 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
        "pimp_deviation_artist":"Coz-man",
        "deviationid":190209552}}
 
-##getAllGroups
+## getAllGroups
 
 ### Usage
 * Get a list of groups a deviation is submitted to
@@ -70,7 +73,7 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
 ### Params
 * `deviationid`: number
 
-###JS example
+### JS example
 
     var duser=$("div.dev-title-container h1 a.u").html().toLowerCase(); //author's name toLower
     var devid=$("div.dev-title-container h1 a").first().attr("href").match(/\d+$/i); //deviation-id
@@ -84,8 +87,7 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
 ## getInlineEditor
 
 ### Usage
-
-When you click the Edit button for Deviations you own?
+* When you click the Edit button for Deviations you own?
 
 ### Params
 * `deviationid`: number
