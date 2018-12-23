@@ -148,7 +148,38 @@ Possible `reasonid`s are:
 Called when accessing the Deviation's description in the "Edit Skin" box.
 
 ### Params
-* `id` : int
+* `deviation_id`: int (e.g. "777859200")
+
+### Response
+```json
+"id": 777859200,
+"text": "This is an example text",
+"title": "Devious Journal Draft",
+"version": "0",
+"stash": true,
+"privateid": "8926736330769491",
+"url": "https:\/\/sta.sh\/02fw9i21u6ab",
+"short_url": "https:\/\/sta.sh\/02fw9i21u6ab",
+"metadata": {
+    "skinid": "11780738",
+    "flip": 0,
+    "song": "",
+    "book": "",
+    "movie": "",
+    "food": "",
+    "drink": "",
+    "game": "",
+    "fullview": false
+},
+"skin": {
+    "userid": "27200967",
+    "itemid": "11780738",
+    "itemtype": "2",
+    "deviationid": "245948517",
+    "attributes": "8",
+    "label": "Rainbow Journal Skin v.1.3"
+}
+```
 
 ## UpdateTags
 
