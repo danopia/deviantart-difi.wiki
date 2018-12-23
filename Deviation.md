@@ -1,3 +1,8 @@
+More information about this class can be obtained by studying the following files:
+
+* [`stash.js`](https://web.archive.org/web/20181222074017/https://s.deviantart.net/css/stash.js)
+* [`stashwriter.js`](https://web.archive.org/web/20181222075100/https://s.deviantart.net/css/stashwriter.js)
+
 ## Favourite
 Adds the indicated deviation to the user's favorites, or removes it if already favorited.
 
@@ -138,39 +143,51 @@ Possible `reasonid`s are:
     5: Leaving DeviantArt
 
 ## GetOriginalText
+
 ### Usage
-Called when accessing the Deviation's description in the "Edit Skin" box .
+Called when accessing the Deviation's description in the "Edit Skin" box.
+
 ### Params
 * `id` : int
 
 ## UpdateTags
+
 ### Params
 Undocumented, but there are some
 
 Example: `["629604259","[]"]`
 
 ## UpdateCategoryId
+
 ### Params
 Undocumented, but there are some
 
 Example: `["629604259","1123"]
 
 ## UpdateDescription
+
+### Usage
+* When editing the description field of a deviation.
+
 ### Params
-* id
-* string (new description)
+* `deviationid`: string (e.g. "571742073")
+* `new_content`: string (e.g. "new description")
 
 ## UpdateTitle
-undocumented
+
+### Usage
+* When editing the title field of a deviation.
+
 ### Params
-* unknown
-* `defaultTitle`
+* `deviationid`: string (e.g. "571742073")
+* `name`: string (e.g. "My really nice art")
 
 ## deviationids_from_stashids
 undocumented
 
 ## delete_attachment
 undocumented
+
 ### Params
 * `deviationid`
 * `assetid`
@@ -195,11 +212,13 @@ undocumented
 
 ## get_madefire_pages
 undocumented
+
 ### Params
 * `deviationid`
 
 ## wantsComment
 undocumented
+
 ### Params
 * id?
 
@@ -229,6 +248,7 @@ undocumented
 
 ## UpdateOauth2ClientType
 Somewhere in the process of publishing/submitting an Application.
+
 ### Params
 * `submission id?` (i.e. "643564432")
 * `???` (i.e. "1")
@@ -280,6 +300,7 @@ unocumented
 
 ## oembed
 undocumented
+
 ### Params
 * string
 * id
@@ -288,11 +309,13 @@ undocumented
 
 ## get_paid_download_link
 undocumented
+
 ### Params
 * `deviationid`
 
 ## rate_assets
 undocumented
+
 ### Params
 * `deviationid`
 * `rating?`
