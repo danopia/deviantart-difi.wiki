@@ -1,5 +1,4 @@
-## DiFi documentation
-### [Home](Home)
+## [Home](Home)
 
 ## Classes
 - [[ActivityFeed]]
