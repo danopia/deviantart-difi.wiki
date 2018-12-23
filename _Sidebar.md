@@ -1,11 +1,6 @@
 ## DiFi documentation
 ### [Home](Home)
 
-## Mechanism
-- [[Protocol]]
-- [[JS Access]]
-- [[DiFi object]]
-
 ## Classes
 - [[ActivityFeed]]
 - [[AdminToolbar]]
@@ -87,6 +82,11 @@
 - <strike>[[vms]]</strike>
 - [[Wishlist]]
 - [[Writer]]
+
+## Mechanism
+- [[Protocol]]
+- [[JS Access]]
+- [[DiFi object]]
 
 ## Snippets
 - [[Admin Privs]]
