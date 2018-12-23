@@ -8,15 +8,17 @@ Called when installing an Installable Journal Skin with the Install button on th
 * int (i.e. "402818542")
 
 ## allowed
+### Usage
+undocumented
 ### Params
-* `id` : int (i.e. "15722926")
+* `user_id`: int (i.e. "15722926")
 
 ## needsAgree
 ### Usage
 Called when agreeing to the terms of using a newly installed skin.
 ### Params
-* int
-* int
+* `type`: int (i.e. 2 for "journal")
+* `skinid: int
 
 ## acceptTerms
 ### Usage
