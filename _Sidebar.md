@@ -1,4 +1,6 @@
-## Classes
+## [[Home]]
+
+### Classes
 - [[ActivityFeed]]
 - [[AdminToolbar]]
 - <strike>[[Aggregations]]</strike>
