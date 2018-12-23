@@ -1,7 +1,7 @@
 # DiFi Documentation Home
 The goal with this wiki is to document DeviantART's DiFi protocol as much as we can.  DiFi stands for _deviantART interactive fragmented interface_, meaning that it is the API that deviantART pages use to load parts of the site into a browser window. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. 
 
-Virtually all of the classes and included calls were discovered by a combination of methods, such as:
+Virtually all of the classes and included calls were discovered by the following combination of methods:
 * looking through the javascript files on deviantART, either using grep to find DiFi calls or by looking by hand.
 * entering the following filters into Wireshark and surfing dA:
     - `http.request.uri contains "/difi/"`
