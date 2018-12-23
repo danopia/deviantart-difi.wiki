@@ -102,7 +102,7 @@ The easiest way to divide the docs up is by objects:
 * [[Today]]: Fetching (and administrating?) the Today page
 * [[User]]: Profile page management and user activity.
 * [[Util]]: Unknown use
-* [[Valentine]]: Information for the most romantical of categories
+* [[Valentine]]: Information for the most romantical of categories.
 * <strike>[[vms]]: Related to VMS Features</strike>
 * [[Wishlist]]: Add/remove items from your wishlist.
 * [[Writer]]: Unknown use
@@ -120,6 +120,3 @@ The easiest way to divide the docs up is by objects:
 
 ## Userscript resources
 * [[Fetching Favourite status]]
-
-### Disclaimer
-_DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
