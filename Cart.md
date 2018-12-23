@@ -3,17 +3,17 @@
 Used to empty shopping cart on dA.
 
 ### Params
-* `checkout_type` ???
+* `checkout_type`: ???
 
 ### Response
 Unknown, need to check
 
 ## addCoupon
 ### Usage
-Adds coupon for discount
+Adds a coupon for discount
 
 ### Params
-* `checkout:type`
+* `checkout_type`: ???
 * `promo_code`: string
 
 ### Response
@@ -55,14 +55,15 @@ Cart details including if promo code used.
 
 ## cartQuantities
 ### Usage
-Update quantities of item in cart
+* Update quantities of item in cart
+* Removing an item from cart
 
 ### Params
-* `checkout_type`
-* `quantity`: number
-* `product_id`: number
+* `checkout_type`: number (e.g. "1")
+* `quantity`: number (e.g. "5" for five items, "0" to remove the item)
+* `product_id`: number (e.g. "89927439")
 * `frame_id`: Unknown as to what this is
-* `user_id`: number
+* `for_userid`: number ("0" if for yourself)
 
 ## removeAddress
 ### Usage
@@ -86,7 +87,7 @@ Add address either shipping or billing
 * `Zip`: number
 * `Country`: string
 * `Phone`: number?
-* `type_id`: number (2 = ship |3 = bill)
+* `type_id`: number (2 = ship, 3 = bill)
 
 ## removeAddress
 ### Usage
