@@ -1,5 +1,3 @@
-## [Home](Home)
-
 ## Classes
 - [[ActivityFeed]]
 - [[AdminToolbar]]
@@ -83,6 +81,7 @@
 - [[Writer]]
 
 ## Mechanism
+- [[Home]]
 - [[Protocol]]
 - [[JS Access]]
 - [[DiFi object]]
