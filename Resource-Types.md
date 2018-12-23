@@ -31,6 +31,7 @@ _This list may be incomplete.  You can help by expanding it._
 | 30    | critiques              |                         |
 | 38    | deviantMEET            |                         |
 | 39    | group admin notes      |                         |
+| 39    | make group application |                         |
 | 46    | group admin topics     |                         |
 | 47    | group admin bulletins  |                         |
 | 49    | correspondence         |                         |
