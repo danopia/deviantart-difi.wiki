@@ -1,12 +1,12 @@
 ## DiFi documentation
 ### [Home](Home)
 
-#### Mechanism
+## Mechanism
 - [[Protocol]]
 - [[JS Access]]
 - [[DiFi object]]
 
-#### Classes
+## Classes
 - [[ActivityFeed]]
 - [[AdminToolbar]]
 - <strike>[[Aggregations]]</strike>
@@ -88,11 +88,11 @@
 - [[Wishlist]]
 - [[Writer]]
 
-#### Snippets
+## Snippets
 - [[Admin Privs]]
 - [[Resource Types]]
 - [[Deleted Classes]]
 - [[Interesting URLs]]
 
-### Userscript resources
+## Userscript resources
 - [[Fetching Favourite status]]
