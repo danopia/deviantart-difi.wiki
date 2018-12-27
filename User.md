@@ -23,7 +23,6 @@ Returns a [[Dialog]] object, which resembles:
      "title":null,
      "html":"    <div class=\"pager2\" style=\"display:none\"> . . . <\/div>\n    "}
 
-
 ### Userscripts
 This API can be used to determine whether if a target user is eligible to receive a llama badge from the current logged-in user, since llama badges can be given to a target user _only once_. You can replicate this behaviour with a POST request in userscripts.
 
@@ -39,6 +38,34 @@ Another script called [Amall](https://github.com/NuckChorris/AMALL/blob/master/A
             $(".amall-give[pruf="+u+"]").addClass('amall-already').removeClass('amall-working');
     });
     DiFi.send();
+```
+
+## getFriendsMenu
+Gets a list of your friends.
+
+### Usage
+Whenever clicking on the "Friends" icon, either on:
+* The profile page
+* Composing a new Note
+* Sending group invitation to a Friend
+
+### Params
+* ???: number (e.g. `1`)
+* `page`: number (e.g. `1`)
+
+### Response
+Returns an array containing an object for each friend. e.g.:
+```json
+{
+    "groupid": "0",
+    "username": "dADroid",
+    "realname": "The dADroid-bot account",
+    "symbol": "~",
+    "usericon": 6,
+    "groupname": "",
+    "lastvisit": "Online",
+    "avatar": "https:\/\/a.deviantart.net\/avatars\/d\/a\/dadroid-bot.png?3"
+}
 ```
 
 ## usernameAvailable
