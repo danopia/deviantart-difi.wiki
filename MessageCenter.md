@@ -84,6 +84,7 @@ Saves settings for the Message Center.
 
 ### Usage
 * Called when message lists are reordered.
+* Called when the "Stack" option is turned ON or OFF.
 
 ### Params
 * `settingpath`: string
@@ -101,9 +102,8 @@ Returns `null` on success.
 Removes messages from the notification system.
 
 ### Usage
-* Called when clicking the red X on a message,
-* Or when using Delete All.
-* Replicate using POST-requests in Javascript
+* Called when clicking the red X on a message.
+* Called when using Delete All.
 
 ### Params
 * `userid`: number (i.e. 17054129)
@@ -156,7 +156,7 @@ Moves messages to a folder?
 * `message_id`: messages id
 
 ## trash_message
-Trash messages
+Removes messages from the notifications.
 
 ### Params
 * `path`: string (folder?) ???
@@ -217,8 +217,8 @@ undocumented
 ### Params
 * `deviationid`
 
-##placebo_call
+## placebo_call
 See [[Notes#placebo_call]].
 
-###Params
+### Params
 None
