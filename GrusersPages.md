@@ -34,3 +34,15 @@ undocumented
 
 ## setPageLayout
 undocumented
+
+### Usage
+* When changing a group's layout
+
+### Params
+* `group_id`: number (e.g. "19041998")
+* `page_name`: string (e.g. "frontroom")
+* `selected_layout`: number (e.g. "0")
+* ???: unknown
+
+### Response
+undocumented
