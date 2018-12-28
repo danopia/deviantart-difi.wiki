@@ -143,6 +143,8 @@ As you see, _each call_ will contain exactly **two** properties:
     - When calling non-existent methods (e.g. removed calls)
 - **DiFi argument count mismatch**
     - When calling a method with less or more arguments than needed
+- **DiFi argument validation error**
+    - When the passed arguments to a method are not in a valid form
 
 # Scripting
 
