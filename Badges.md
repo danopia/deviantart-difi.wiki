@@ -137,10 +137,26 @@ Removes a trade?
 * Seen on the [llamatrade](https://llamatrade.deviantart.com/) page.  Not sure what does it do.
 
 ### Params
-* `trade_id`
+* `trade_id`: number (e.g. "206072")
 
 ### Response
+
+#### Success
 TODO
+
+#### Error
+```json
+{
+    "status": "FAIL",
+    "content":
+    {
+        "error": {
+            "code": "ERR_TRADE",
+            "human": "Can not delete that trade."
+        }
+    }
+}
+```
 
 ## featureBadge
 
