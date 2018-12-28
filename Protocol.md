@@ -12,7 +12,7 @@ Rule of thumb is, if you can access the call _without being logged-in_ you proba
 POST requests are used to either perform actions or acquire private information.
 These requests require not only the `POST` transmitting method and the browser's cookies as identification but are often also checked for their source of call (e.g. the "Referer" header).  This means that most POST requests will fail if you don't start them from a deviantart page.
 
-POST requests are often the DiFi object's method of choice to either receive or transmit data, even when a GET request could be used instead.
+POST requests are often the DiFi object's method of choice to either receive or transmit data, even when a GET request could be used instead. This may be due to the length limitations of GET requests.
 
 ## URL
 The url consists of the request-parameters and a transmission-parameter.
