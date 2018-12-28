@@ -163,7 +163,7 @@ Removes messages from the notifications.
 * `message_id`: messages id
 
 ## get_folders
-Get a list of all folderids in the Notifications for a logged-in user. This includes (as could be found out so far, in this order):
+Get a list of all `folderid`s in the Notifications for a logged-in user. This includes (as could be found out so far, in this order):
 * custom folders
 * the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
 * Groups
