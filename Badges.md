@@ -11,6 +11,7 @@ None
 Returned null in the wild
 
 ## getModal
+`REMOVED` – This call seems to have been removed and not used anymore.
 Returns a modal [[Dialog]] that would give a badge.
 
 ### Usage
@@ -24,6 +25,8 @@ Returns a modal [[Dialog]] that would give a badge.
 Returns a typical [[Dialog]] object.
 
 ## giveBadge
+`REMOVED` – This call seems to have been removed and not used anymore.
+
 Actually gives a badge to a user.
 
 *NOTE*: Request includes the user's password!
@@ -102,9 +105,6 @@ Toggles the bowtie and sunglasses accessory for Llama Badges?
 * `aid`: ???
 
 ### Response
-TODO
-
-### Response
 The same as the `featureBadge` response.
 
 ## unfeatureBadge
@@ -134,6 +134,9 @@ null.
 
 ### Params
 * `trade_id`
+
+### Response
+TODO
 
 ## featureBadge
 
