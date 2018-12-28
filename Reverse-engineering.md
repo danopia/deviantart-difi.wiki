@@ -24,4 +24,4 @@ Both versions of javascript files can be accessed via the following URLs:
 * `https://s.deviantart.net/css/<filename>.js`
 * `https://st.deviantart.net/css/<filename>.js`
 
-At the time of writing this document, the untouched files remain accessible to the public, but DeviantArt may remove the files or cut-off the access in the future.  Therefore it is encouraged to archive the original `.js` files as much as possible, using the (`web.archive.org`)[https://web.archive.org/] service.
+At the time of writing this document, the untouched files remain accessible to the public, but DeviantArt may remove the files or cut-off the access in the future.  Therefore it is encouraged to archive the original `.js` files as much as possible, using the [`web.archive.org`](https://web.archive.org/) service.
