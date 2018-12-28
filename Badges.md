@@ -131,6 +131,10 @@ The same as `featureBadge` response.
 null.
 
 ## removeTrade
+Removes a trade?
+
+### Usage
+* Seen on the [llamatrade](https://llamatrade.deviantart.com/) page.  Not sure what does it do.
 
 ### Params
 * `trade_id`
