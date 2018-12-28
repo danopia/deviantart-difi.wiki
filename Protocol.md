@@ -136,6 +136,14 @@ As you see, _each call_ will contain exactly **two** properties:
     }
 ```
 
+#### Possible `NOEXEC_HALT` error messages
+- **DiFi method is non-const in const execution state**
+    - When using incorrect HTTP verb for request
+- **DiFi method not registered**
+    - When calling non-existent methods (e.g. removed calls)
+- **DiFi argument count mismatch**
+    - When calling a method with less or more arguments than needed
+
 # Scripting
 
 ## DiFi object
