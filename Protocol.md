@@ -145,6 +145,10 @@ As you see, _each call_ will contain exactly **two** properties:
     - When calling a method with less or more arguments than needed
 - **DiFi argument validation error**
     - When the passed arguments to a method are not in a valid form
+- **DiFi Security Access Error** (`ERR_DIFI_ACCESS_DENIED`)
+    - When making a request without being logged-in
+    - When making a request that you don't have the privilege to do so
+    - **Details:** `access was not granted by any rule`.
 
 # Scripting
 
