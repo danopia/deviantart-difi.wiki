@@ -93,6 +93,7 @@
 - [[Resource Types]]
 - [[Deleted Classes]]
 - [[Interesting URLs]]
+- [[Reverse-engineering]]
 
 ## Userscript resources
 - [[Fetching Favourite status]]
