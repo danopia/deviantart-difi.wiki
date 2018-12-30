@@ -40,7 +40,8 @@ _This list may be incomplete.  You can help by expanding it._
 | 62    | status messages        |                         |
 
 ## Additional Notes
-* The _user polls_ differ from _site polls_.
+* The _user polls_ (**14**) differ from _site polls_ (**6**).
+* Resource **2** historically referred to site news and is now automatically redirected to the new format (**1**) with incompatible `id`s.
 * Resource **61** is unknown and needs more investigation.
 * Resource **29** refers to the "Private Discussion" which is seen on the group invitation requests, and is only visible to "Privileged Members".
 * Resource **49** refers to group invitation requests and group submissions (either favourite or gallery) requests.
