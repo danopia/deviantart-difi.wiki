@@ -9,7 +9,7 @@ Creates a new folder for organizing notes.
 * `folderid`: number, an id that is assigned to the new folder.
 * `foldername`: string, the name of the folder.
 
-##createWarningTemplate
+## createWarningTemplate
 
 ### Params
 * `note_title`: string
