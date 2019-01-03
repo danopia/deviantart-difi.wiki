@@ -1,5 +1,5 @@
 ## <img src="https://s.deviantart.net/emoticons/d/deviantart.png" width="12" height="19" /> DiFi Documentation Home
-The goal with this wiki is to document DeviantART's DiFi protocol as much as we can.  DiFi stands for _deviantART interactive fragmented interface_, meaning that it is the API that deviantART pages use to load parts of the site into a browser window. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping.
+The goal with this wiki is to document DeviantART's DiFi protocol as much as we can.  DiFi stands for _deviantART interactive fragmented interface_, meaning that it is the API that deviantART pages use to load parts of the site into a browser window. Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. &nbsp;[Read more on DiFi...](https://deviantart.wikia.com/wiki/DiFi)
 
 Virtually all of the classes and included calls were discovered by the following combination of methods:
 * looking through the javascript files on deviantART, either using grep to find DiFi calls or by looking by hand.
@@ -125,6 +125,10 @@ The easiest way to divide the docs up is by objects:
 
 ## Userscript resources
 * [[Fetching Favourite status]]
+
+## Links to outside
+* [DiFi on the DeviantArt Wiki](https://deviantart.wikia.com/wiki/DiFi)
+* [DiFi on the Botdom documentation Wiki](https://botdom.com/documentation/DiFi)
 
 ## Disclaimer
 _DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
