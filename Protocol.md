@@ -34,11 +34,11 @@ Or by adding a second `c[]` parameter using any class/method/notation you like:
     "http://www.deviantart.com/global/difi/?c[]="MessageCenter","get_views",["123123","oq:devwatch:0:48:f:tg=deviations"]&c[]="MessageCenter","get_views",["123123","oq:devwatch:48:48:f:tg=deviations"]&t=json"
 
 The second Parameter t is the transmission-parameter. 
-* *json* gives you the response as JSON string
-* *xml* gives you a xml-page
-* *php* gives you a multi-dimensional PHP array
-* *page* gives you a deviantart.com page with an JSON-Object (removed)
-* *default* gives you a table (removed)
+* *json* – gives you the response as JSON string
+* *xml* – gives you a xml-page
+* *php* – gives you a multi-dimensional PHP array
+* *page* – gives you a deviantart.com page with an JSON-Object `REMOVED`
+* *default* – gives you a table `REMOVED`
 
 It is also possible to access DiFi via "http://www.deviantart.com/global/difi.php" with the same results.
 
