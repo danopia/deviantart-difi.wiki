@@ -1,19 +1,28 @@
 # General
+This article tries to cover DiFi usage, both in the DeviantArt website, and in other external uses (such as Userscripts).
 
 ## Usage
 The DiFi is an extensive RPC/AJAX centric service that enables pages to communicate with the DeviantArt servers. 
 
-This includes:
+This includes the following:
 - Getting data (such as Deviation and User information)
 - Performing actions (such as adding a Deviation to Favourites)
 - Populating the pages (such as the Deviation page on browsing different pages)
 
 This API was introduced in deviantART v5 and is used up until DeviantArt v9.
 
+## Rate Limitations
+DeviantArt does not operate a fixed request limit for a client, instead they have adaptive rate limiting, that allow short bursts of activity but preventing clients from making requests at a rate that will affect other users or the websites stability.
+
+If you receive 403 errors that contain an HTML response rather than JSON, please ensure your client is sending a User Agent header and using HTTP compression for the request, as deviantART rejects any requests not meeting this requirement.
+
+You may also receive rate errors if deviantART backend systems are overloaded and cannot accept anymore requests.  When this happens clients should slow down their requests for a period of time.
+
 # Requests
-* The url consists of the request parameters and a transmission parameter. The transmission parameter (**`t`**) controls the format of response.
-* Each call (**`c[]`**) names a class object to perform the call on, a method to call on the object, and a list of params.
-* HTTP request verbs are either **`GET`** or **`POST`**, based on the type of action requested.
+* The url consists of the request parameters and a transmission parameter.
+    - Each call (**`c[]`**) names a class object to perform the call on, a method to call on the object, and a list of params.
+    - The transmission parameter (**`t`**) controls the format of response.
+* HTTP request are either **`GET`** or **`POST`** verbs, based on the type of action requested.
 * A single DiFi request can carry _multiple_ method calls, denoted as `calls` in both requests and responses.
 
 ## Authentication
@@ -43,8 +52,16 @@ DiFi calls are sent to either: `/global/difi/` or `/global/difi.php`
 
 It is also possible to access DiFi via http://www.deviantart.com/global/difi.php with the same results.
 
-### Method Calls
+### Method Calls `c[]`
 A list of DiFi call requests are sent in the `c[]` parameter, thus more than one call may be performed per HTTP request.
+
+The request parameters are:
+* **Class**
+    <br />The DiFi classes are listed on the sidebar of this Wiki.
+* **Method**
+    <br />See each Class for a list of available methods.
+* **Arguments**
+    <br />See a class method for its arguments.
 
 The `c[]` parameter contains the request parameters and is delimited with `,` like this:
 
@@ -54,7 +71,7 @@ To make a call with *more than one set of arguments* to the same class and metho
 
     ?c[]="Class","method",["argument1","argument2"],["argument3","argument4"]
 
-This means that you can put multiple calls that share the same class and method into a single url request, using the first notation and repeating the `[]` part per needed.
+This means that you can put multiple calls that **share the same class and method** into a single URL request, using the first notation and repeating the `[]` part per needed.
 
 You can also put several calls that **don't share** the same class or method in a single request, by adding a second `c[]` parameter using any class/method/notation you like:
 
@@ -70,7 +87,7 @@ DiFi also supports an _older_ format, that has a more simple format, but doesn't
 
     http://www.deviantart.com/global/difi.php?c[]=Class;method;argument1,argument2,argument3,etc
 
-### Transmission Parameter
+### Transmission Parameter `t`
 The second parameter in the url, `t`, is responsible for the response encoding.
 * **json** — gives you the data output in the standard [JSON-formatted](https://www.json.org/) string
 * **xml** — gives you a XML document that can be parsed by XML readers
@@ -78,7 +95,7 @@ The second parameter in the url, `t`, is responsible for the response encoding.
 * **page** — gives you an HTML page with an JSON object encoded in it `REMOVED`
 * **default** — gives you a human-readable table which is only suitable for testing `REMOVED`
 
-### Userinfo Parameter
+### Userinfo Parameter `ui`
 The third parameter, dubbed **`ui`**, is often required for `POST` calls.
 
 Sometimes, in a call this argument should be set in order for your call to work correctly. This is probably used to help prevent XSRF (Cross Site Request Forgery) as this has been a problem on deviantART in the past.
@@ -88,13 +105,13 @@ The value of the `ui` parameter equals the value of `userinfo` cookie.
 ## HTTP Methods
 DiFi requests can be made with either `GET` or `POST` verbs.
 
-### GET requests
-`GET` requests are usually used to gather public or personal information. 
+### `GET` requests
+GET requests are usually used to gather public or personal information. 
 Some actions will require authentication, which usually depend on sending login cookies (e.g. `auth` and `userinfo`) alongside your request.
 Userscripts are usually using the Browser's cookie container automatically, while website javascript or executables need to store the cookies when logged in, so GET-requests work correctly.
 
-## POST requests
-`POST` requests are used to either perform actions or acquire private information.
+## `POST` requests
+POST requests are used to either perform actions or acquire private information.
 These requests require not only the `POST` http method and the browser's cookies as identification, but are often also checked for their source of call (i.e. the "Referer" header).  This means that most POST requests will fail if you don't start them from a deviantart page.
 
 POST requests are often the DiFi object's method of choice to either receive or transmit data, even when a GET request could be used instead. This may be due to the length limitations of GET requests.
