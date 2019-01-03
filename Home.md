@@ -23,7 +23,9 @@ The easiest third-party opportunity is to use userscripts which are basically ja
 * Chrome's [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or 
 * Safari's [Ninjakit](https://web.archive.org/web/20160408234254if_/http://ss-o.net/safari/extension/NinjaKit.safariextz).
 
-[[JS Access]] shows you how to use DiFi-requests in GET and POST using javascript, especially within userscripts.
+[[JS Access]] shows you how to use DiFi requests using javascript and especially within userscripts.
+
+[[DiFi object]] is used natively by DeviantArt to perform DiFi requests.
 
 ## Browsing the Docs
 The easiest way to divide the docs up is by objects:
