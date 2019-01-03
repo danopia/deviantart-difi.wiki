@@ -115,6 +115,7 @@ The easiest way to divide the docs up is by objects:
 * [[Protocol]]: Describes the mechanism of the DiFi protocol
 * [[JS Access]]: Provides examples and snippets to interact with the DiFi protocol with javascript (e.g. userscripts)
 * [[DiFi object]]: Explains how the website uses DiFi communications natively
+* [[Glossary]]: List of DeviantArt technology words
 
 ## Other Snippets
 * [[Admin Privs]]: List of Admin Privs and associated ids
