@@ -87,6 +87,7 @@
 - [[Protocol]]
 - [[JS Access]]
 - [[DiFi object]]
+- [[Glossary]]
 
 ## Snippets
 - [[Admin Privs]]
@@ -95,5 +96,5 @@
 - [[Interesting URLs]]
 - [[Reverse-engineering]]
 
-## Userscript resources
+## Userscript Resources
 - [[Fetching Favourite status]]
