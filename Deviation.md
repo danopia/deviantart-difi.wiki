@@ -142,6 +142,8 @@ Possible `reasonid`s are:
     4: Cleaning up deviation submissions
     5: Leaving DeviantArt
 
+Historically, the "Cleaning up deviation submissions" reason was assigned with id **3** instead of **4**.
+
 ## GetOriginalText
 
 ### Usage
