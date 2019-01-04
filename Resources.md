@@ -1,5 +1,7 @@
+This class appears to return resources which are used in deviantART.
+
 ## htmlFromQuery
-`Removed`: Generates HTML to represent something (a deviation?)
+`REMOVED` Generates HTML to represent something (a deviation?) based on a query given in the parameters.
 
 ### Usage
 * Was called along with [[Aggregations]].`add_resource` and [[Gallections]].`remove_resource`, so it looks like it is used when moving deviations between folders.
@@ -22,6 +24,11 @@
 * `perPage`: number (24, 8 in modals, 16)
 * `imagesize`: string ("thumb150")
 * `flags`: string ("artist:1,title:1", "")
+
+For example, the following returns information for `(username)`'s gallery as noted in `(gallery_id_number)`. The method will return up to `(max_thumbs_to_return)` thumbs if it can. It is currently not known what the other parameters do in this query.
+
+    gallery:(username)/(gallery_id_number),0,(max_thumbs_to_return),thumb150,artist:0
+
 
 ### Response
 Returns some HTML and misc. info:
