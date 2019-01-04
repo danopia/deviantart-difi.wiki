@@ -109,10 +109,14 @@ Set option to show birthday publicly
 * `dob`: date of birth in year-month-day format
 
 ## getStatus
-Get your current status
+Get your current status (Online/Invisible).
 
 ### Params
 None
+
+### Response
+* 0 = Online
+* 1 = Invisible
 
 ## setDetails
 Sets details on welcome page
