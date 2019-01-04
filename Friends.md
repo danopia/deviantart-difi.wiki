@@ -20,7 +20,7 @@ Example content object:
 
 
 ## getFriendsMenu
-Returns a list of everyone you're watching, including what group they're in, their symbol, their avatar type, and their last visit to the site.
+Returns a list of everyone you're watching, including what group they're in, their userid, their symbol, their avatar type, and their last visit to the site (or Online/Invisible).
 
 ### Usage
 * Called when the "Friends" button is clicked in the menu bar.
@@ -28,12 +28,15 @@ Returns a list of everyone you're watching, including what group they're in, the
 ### Params
 * `mode`: number:  `0`: watching, `1` is for friends.
 
+    - **0** for all users you're watching
+    - **1** to exclude anyone you haven't set as a "Friend" on the Deviants page.
+
 ### Response
 Returns an array of friends, containing the username of a friend (`username`), their symbol (`symbol`), their icon type (`usericon`), what group they're in (`groupname`), and their last visit (`lastvisit`).
 
-Icon types are denoted by integers; `0` = none (using default); `1` = GIF; `2` = JPG; `3` = PNG.
 
-Example friend object:
+
+**Example friend object:**
 
     {"username":"Artfanatic4life",
      "symbol":"~",
@@ -44,7 +47,9 @@ Example friend object:
      lastvisit":"3d 20h",
      "avatar":"http:\/\/a.deviantart.net\/avatars\/a\/r\/artfanatic4life.jpg?1"}
 
-`"lastvisit"` can also be "Invisible" instead of a time string.
+- `"lastvisit"` can also be "Invisible" instead of a time string.
+- `"usericon"` types are denoted by integers; `0` = none (using default); `1` = GIF; `2` = JPG; `3` = PNG.
+- An avatar url looks like this: `http://a.deviantart.com/avatars/e/t/etamart.png`<br />when no avatar is set, default is used: `http://a.deviantart.com/avatars/default.gif`
 
 ### JS example
 
@@ -131,6 +136,7 @@ Used to +devWATCH a user from the Deviations page
 
 ### Usage
 * Called when after +faving several deviations
+* It was also used in the modals that appeared after you +faved several Deviations by an artist you weren't yet watching.
 
 ### Params
 * `username`: string (the person you watch)
