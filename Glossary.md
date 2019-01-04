@@ -9,6 +9,7 @@ Here is a list of acronyms used in the DeviantArt ecosystem.
 - **Gallection** – **Gall**ery Coll**ection**s, (e.g. Gallery, Favourites, e.g.)
 - **Llama'ing** – The action of giving the Llama badges to a user
 - **Points** – The internal virtual currency of DeviantArt that worths 1 cent a piece and costs 1.25 cents to purchase
+- **Notes** – The private message system of DeviantArt that kind of acts like emails
 
 ## Technology
 - **DiFi** – deviantART interactive fragmented interface
