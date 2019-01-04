@@ -6,6 +6,7 @@ This class appears to return resources which are used in deviantART.
 ### Usage
 * Was called along with [[Aggregations]].`add_resource` and [[Gallections]].`remove_resource`, so it looks like it is used when moving deviations between folders.
 * When listing deviations in a group in a Modal.
+* Fetching Search Results
 
 ### Params
 * `query`: string
@@ -53,8 +54,11 @@ Returns some HTML and misc. info:
 ## htmlFromRID
 Generates HTML from resource ID?
 
+This method was called by `Lub.requestArt`, which is in turn called by one of Lubble's methods, which passes `this.collection.rids` (`this` being the Lubble instance) as arguments.  However, the instance of Lubble is unknown. If it was accessible, `[rheLubbleInstanceIs].collection.rids` could be iterated through with a for loop to figure out how `RID`s are structured.
+
 ### Usage
-Unknown
+* Apparently used to retrieve a thumbnail of a Deviation.
+* The purpose (and required values) of the rid[#]s are unknown.
 
 ### Params
 * `unknown`: (rid[0])
