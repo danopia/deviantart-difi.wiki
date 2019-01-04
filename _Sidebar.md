@@ -16,6 +16,7 @@
 - [[DAChat]]
 - [[DailyDeviation]]
 - [[DASubmitDeviation]]
+- <strike>[[DAMinish]]</strike>
 - [[DAWebpageHeader]]
 - [[Deck]]
 - [[DeveloperConsole]]
