@@ -1,3 +1,5 @@
+This class appears to manipulate the badge display on a user's page.
+
 ## checkUser
 Seems to check user privs?
 
@@ -108,6 +110,7 @@ Toggles the bowtie and sunglasses accessory for Llama Badges?
 The same as the `featureBadge` response.
 
 ## unfeatureBadge
+This removes a badge to from "featured badges" section on your userpage. This must be sent with the POST method.
 
 ### Usage
 * When removing one Badge from Featured Badges
@@ -115,6 +118,8 @@ The same as the `featureBadge` response.
 ### Params
 * `user_id`: string (e.g. "27200967")
 * `badge_id`: string (e.g. "10622930")
+
+To find the `badge_id`, please refer to the `featureBadge` method's parameters section.
 
 ### Response
 The same as `featureBadge` response.
@@ -159,6 +164,7 @@ TODO
 ```
 
 ## featureBadge
+This adds a badge to your "featured badges" section on your userpage. This must be sent with the POST method.
 
 ### Usage
 * When featuring a badge in the badges page of a user
@@ -167,6 +173,8 @@ TODO
 * `user_id`: string (e.g. "27200967")
 * `badge_id`: string (e.g. "6905452")
 * `newpos`: string (e.g. "1")
+
+The Badge id can be found on the _/badges/_ page of a user's profile. If you click on a badge, then you'll be taken to a page like http://spyed.deviantart.com/badges/1/. The number in the URL is the badge ID.
 
 ### Response
 * `id`: number (e.g. 6905452 or 13043542)
