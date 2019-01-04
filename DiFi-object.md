@@ -55,6 +55,9 @@ DiFi.send();
 
 ### Remarks
 
+#### Arguments
+The DiFi object converts all numbers into strings, because some browsers (e.g. Opera) have had `JSON.stringify()` bugs; as stated in the source-code.
+
 #### Callbacks
 [`Function.call()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) allows you to set what this means to the function. It is as if you are temporarily assigning a value to `this` for the duration of the function. It works like this:
 ```javascript
