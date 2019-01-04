@@ -20,7 +20,8 @@ Used to load subpages in the Messaging system.
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges (maybe llamas are one of many resources).
   * "oq:fb_activity:0:40:f:type=1,resourceid=0" can be used to fetch all activity regarding deviants who have watched this account.
   * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
-* `available classes are`:
+
+  **Available classes are**:
   * `oq:fb_comments:0:0:f`  main comments
   * `oq:fb_replies:0:0:f`   main replies
   * `oq:fb_mentions:0:0:f`  account mentions
@@ -41,6 +42,8 @@ Used to load subpages in the Messaging system.
   * `oq:bulletins:0:0:f` bulletins from groups
   * `oq:zendesk:0:0:f` zendesk replies
   * `oq:devwatch_gallection_summaries:0:0:f` undocumented
+
+**TODO:** WTF does `oq` and `uq` refer to?
 
 ### Response
 Return a list of message objects with some HTML. Example item:
