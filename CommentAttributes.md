@@ -1,3 +1,7 @@
+This class manages interactions with comments, e.g. hide, show, feature, etc.
+
+A list of all available **message type ids** is available in the [[Resource Types]] page.
+
 ## addViolation
 ### Params
 * `admin_id`: number
@@ -29,36 +33,36 @@
 * `type_id`: number (message type ID?)
 
 ## hide
-###Usage
+### Usage
 * Called when choosing "hide" on a comment
-* Replicate using POST-requests in Javascript
-* the date at the top of a comment contains all needed information to hide:
-`http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","hide",["3786087755","3396247","4"]`
 
 ### Params
 <!-- * `admin_id`: number (unsure?) -->
-* `comment_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number 
 * `type_id`: number
 
 ## unhide
 ### Params
 * `admin_id`: number (unsure?)
-* `comment_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number 
 * `type_id`: number (message type ID?)
 
+The date at the top of a comment contains all needed information to hide:
+`http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","hide",["3786087755","3396247","4"]`
+
 ## feature
-###Usage
+### Usage
 * Called when choosing "feature" on a comment
-* Replicate using POST-requests in Javascript
-* the date at the top of a comment contains all needed information to feature:
-`http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","feature",["3786087755","3396247","4"]`
 
 ### Params
 * `comment_id`: number
 * `item_id`: number 
 * `type_id`: number
+
+The date at the top of a comment contains all needed information to feature:
+`http://comments.deviantart.com/4/3396247/3786087755` => `c[]="CommentAttributes","feature",["3786087755","3396247","4"]`
 
 ## unfeature
 ### Params
@@ -86,5 +90,6 @@
 
 ## removeSpamOnUser
 Called after reportSpam? And after `Would you also like to scan for comments by ' + author + ' on your user page, deviations, journals, etc.?` Results in a JS alert `The process of removing spam from your user page, deviations, journals, etc., has started.\nYou will be notified with a note once this is complete.` or `DeviantArt was unable to start the process of removing all spam by this user.\nWe appreciate your effort, and ask you to please try again shortly.`
+
 ### Params
 * `deviant`
