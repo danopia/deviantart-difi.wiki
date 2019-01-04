@@ -62,6 +62,13 @@ The request parameters are:
     <br />See each Class for a list of available methods.
 * **Arguments**
     <br />See a class method for its arguments.
+    <br />**Argument Types:**
+    - boolean: `false` or `true`
+    - string: `Hello world`
+    - integer: 0, 1 or 2
+    - object: i.e. named pairs {"name": "value"}
+    - array: can contain any kind of arguments
+    
 
 The `c[]` parameter contains the request parameters and is delimited with `,` like this:
 
