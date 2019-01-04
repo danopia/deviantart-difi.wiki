@@ -1,14 +1,17 @@
+This class is used to get the markup that populates different aspects of a user's page.
+
 ## getActivityDetails
+This method is used to get the markup that populates a profile's "Recent Activity" section.
 
 ### Usage
-Returns the user activity.  This class is invoked when clicking on the user activity dedtails on the profile page.
+* Invoked when clicking on the user activity details on the profile page.
 
 ### Params
 * `gruser_id`: number
-* `page_id` : number (This is found in various tags in a userpage's markup as gpage_id.)
+* `page_id`: number (This is found in various tags in a userpage's markup as **`gpage_id`**.)
 
 ### Response
-Returns HTML content.
+Returns the user activity as HTML content.
 
 Example:
 
