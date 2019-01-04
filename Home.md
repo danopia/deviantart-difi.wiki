@@ -47,6 +47,7 @@ The easiest way to divide the docs up is by objects:
 * [[DAChat]]: Provides chat information.
 * [[DailyDeviation]]: Calling (and administrating?) Daily Deviations.
 * [[DASubmitDeviation]]: Categorize and submit deviations.
+* <strike>[[DAMinish]]: ???</strike>
 * [[DAWebpageHeader]]: Fetching the main menu bar HTML. (Removed?)
 * [[Deck]]: So far, just views category info.
 * [[DeveloperConsole]]: Managing some of the functions of the console on the developers page.
