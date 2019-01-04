@@ -79,6 +79,8 @@ You can also put several calls that **don't share** the same class or method in 
     &c[]="AnotherClass","other_method",["argument1","argument2"]
     &c[]=...
 
+To that, you can add as many **`c[]=…`** as you need. They must be separated by a **`&`** delimiter.
+
 DiFi also supports an _older_ format, that has a more simple format, but doesn't work with multiple calls.
 
     ?c[]=Class;method;argument1,argument2,argument3,etc
