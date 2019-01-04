@@ -231,6 +231,8 @@ As you see, _each call_ will contain exactly **two** properties:
     - When using incorrect HTTP verb for request
 - **DiFi method not registered**
     - When calling non-existent methods (e.g. removed calls)
+- **DiFi failed to load class**
+    - When calling method that was failed to load due to some reason
 - **DiFi argument count mismatch**
     - When calling a method with less or more arguments than needed
 - **DiFi argument validation error**
