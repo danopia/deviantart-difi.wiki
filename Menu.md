@@ -1,5 +1,7 @@
+This class is used to get information on different menus on deviantART, from the news to the moods.
+
 ## get
-Returns basic info on the current page and the pages below it.
+Returns basic information on the current page and the pages below it.
 
 ### Usage
 * When navigating via DiFi
