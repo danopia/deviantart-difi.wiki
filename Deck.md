@@ -48,11 +48,17 @@ Loads license information
 ### Params
 * `license_type`: string?
 
+### Response
+Given license type in ('by', 'by-sa', 'by-nd', 'by-nc', 'by-nc-sa', 'by-nc-nd'), returns Creative Commons RDF data.
+
 ## loadLicenseHelp
 Loads license help
 
 ### Params
 * `license_type`: string?
+
+### Response
+Given license type (as in `loadLicense()`), returns a html document with a plain-english explanation of the chosen license.
 
 ## categoryHelpPreview
 Similar to categoryPathHelp, but with thumbnail previews
@@ -65,3 +71,6 @@ undocumented
 
 ### Params
 None
+
+## processDeviationCategory
+Given category id, returns an object with boolean attributes 'showismobile', 'catisprintable', and 'isscrap' describing the category.
