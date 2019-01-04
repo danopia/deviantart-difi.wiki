@@ -166,13 +166,21 @@ Removes messages from the notifications.
 * `message_id`: messages id
 
 ## get_folders
-Get a list of all `folderid`s in the Notifications for a logged-in user. This includes (as could be found out so far, in this order):
+Get a list of all custom `folderid`s in the Notifications for a logged-in user. This includes (as could be found out so far, in this order):
 * custom folders
 * the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
 * Groups
 
+This method will _not_ return built-in folders other than **inbox**.
+
 ### Params
 None
+
+### Response
+An array containing the following object for each folder:
+* `folder_id`: number (e.g 71335678)
+* `is_inbox`: bool (e.g. `false`) – this will be true _only_ for the inbox
+* `title`: string (e.g. "My Folder") – will be omitted for the inbox
 
 ## create_folder
 Creates a folder, if name not set, defaults to Devious Folder
