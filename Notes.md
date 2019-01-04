@@ -1,3 +1,5 @@
+This class is used to interact with Notes (e.g. reading Notes and sending a new Note.)
+
 ## create_folder
 Creates a new folder for organizing notes.
 
@@ -24,7 +26,6 @@ Delete some notes.
 ### Response
 Returns null on success.
 
-
 ## delete_folder
 Deletes a custom folder, moving all messages inside to folder `1` (inbox).
 
@@ -35,10 +36,10 @@ Deletes a custom folder, moving all messages inside to folder `1` (inbox).
 Returns an object repeating your `folderid`, and `counts.1` containing the new amount of messages in the inbox, if applicable.
 
 ## deleteWarningTemplate
+undocumented
 
 ### Params
 * `templateid`: number.
-
 
 ## search
 Searches Notes for a certain word or attribute.
@@ -54,7 +55,6 @@ Searches Notes for a certain word or attribute.
 ### Response
 Response is similar to `display_folder`.
 
-
 ## display_folder
 Loads a Notes folder.
 
@@ -63,9 +63,9 @@ Loads a Notes folder.
 * When loading the initial Notes screen.
 
 ### Params
-* `folderid`: number/string, i.e. 0 for spam, 1 for inbox, 2 for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
-* `offset`: number, i.e. 0
-* `deselectnote`: boolean, i.e. true
+* `folderid`: number/string, i.e. `0` for spam, `1` for inbox, `2` for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
+* `offset`: number, e.g. 0
+* `deselectnote`: boolean, e.g. true
 
 ### Response
 Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead of `html`.
@@ -91,7 +91,6 @@ Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead 
     });
     DiFi.send();
 
-
 ## display_note
 Returns the HTML view of a note.
 
@@ -113,7 +112,6 @@ Mark notes as "read".
 ### Response
 Returns the array of note IDs in `noteids` and the new unread count in `count`.
 
-
 ## mark_as_unread
 Mark notes as "unread".
 
@@ -133,7 +131,6 @@ Moves some notes to a new folder. Errors if they're already there, apparently.
 ### Response
 Returns an object with as a key for every folder involved, with the new message counts as the values.
 
-
 ## placebo_call
 No-operation call. Used to make sure the user can send a note before he goes through the trouble of typing it all out.
 
@@ -145,7 +142,6 @@ None.
 
 ### Response
 Returns null on success.
-
 
 ## preview
 Previews a note's formatting, optionally including your signature.
@@ -168,9 +164,6 @@ Returns an HTML string. Example: `"Hey! :iconrickrollplz: :devart:",true` return
      run. Hackers are misconstrued by the media, but in reality, they do not cause damage or steal.
      Hackers keep the Internet safe from those who don't."
 
-(like my sig?)
-
-
 ## rename_folder
 Renames a folder.
 
@@ -180,7 +173,6 @@ Renames a folder.
 
 ### Response
 Returns the `foldername` as well as a `folderid`.
-
 
 ## save_draft
 Saves a note in your drafts for later editing and sending.
@@ -193,7 +185,6 @@ Saves a note in your drafts for later editing and sending.
 ### Response
 Returns the `noteid` and the new `count` of unread notes.
 
-
 ## star
 Mark notes as "starred".
 
@@ -202,7 +193,6 @@ Mark notes as "starred".
 
 ### Response
 Returns the array of note IDs in `noteids` and the new starred count in `count`.
-
 
 ## unstar
 Mark notes as "unstarred".
@@ -298,13 +288,11 @@ undocumented
 It seems that this method is used to send a deviation to someone in a note, but it is not known whether you need to send a cookie with this method or not. It seems logical that you would need to be logged in.
 
 ### Params
-
 * Thumb ID number
 * Recipient
 * Message
 
 Example: `85433934,miksago,check out this flower it has a lol on it`
-
 
 ## valentine
 Used when sending Valentines Deviations to other Deviants. Results in a "You've Received a Valentine!" Note for the recipient
