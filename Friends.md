@@ -1,3 +1,5 @@
+This class is used to handle many devWATCH-related functions.
+
 ## getFriendAttributesAndGroup
 Returns a friendship's attributes.
 
@@ -6,7 +8,7 @@ Returns a friendship's attributes.
 * Called when opening the dialog to modify a DeviantWATCH friendship.
 
 ### Params
-* `deviant id`: integer
+* `deviant_id`: integer
 
 ### Response
 Example content object:
@@ -18,16 +20,20 @@ Example content object:
 
 
 ## getFriendsMenu
+Returns a list of everyone you're watching, including what group they're in, their symbol, their avatar type, and their last visit to the site.
 
 ### Usage
 * Called when the "Friends" button is clicked in the menu bar.
-* to replicate this you can use a GET-request
 
 ### Params
 * `mode`: number:  `0`: watching, `1` is for friends.
 
 ### Response
-Returns an array of friends. Example friend object:
+Returns an array of friends, containing the username of a friend (`username`), their symbol (`symbol`), their icon type (`usericon`), what group they're in (`groupname`), and their last visit (`lastvisit`).
+
+Icon types are denoted by integers; `0` = none (using default); `1` = GIF; `2` = JPG; `3` = PNG.
+
+Example friend object:
 
     {"username":"Artfanatic4life",
      "symbol":"~",
@@ -118,17 +124,26 @@ Removes all messages by a user?
 * None
 
 ### Response
-
 Count of friends
+
+## addFriend
+Used to +devWATCH a user from the Deviations page
+
+### Usage
+* Called when after +faving several deviations
+
+### Params
+* `username`: string (the person you watch)
+* `???`: integer (e.g. 0)
 
 ## addFriendGetAttributes
 
 ### Usage
-Called when editing the watch settings on a user's page or watching a user using the one-click button
+* Called when editing the watch settings on a user's page or watching a user using the one-click button
 
 ### Params
-* `username` : string (the person you watch)
-* `???` : string (i.e. "devwatch-editor" for one-click button)
+* `username`: string (the person you watch)
+* `???`: string (e.g. "devwatch-editor" for one-click button)
 
 ## removeFriend
 
@@ -140,7 +155,7 @@ Called when editing the watch settings on a user's page or watching a user using
 ## getFriendsList
 
 ### Usage
-Returns list of 100 watched Deviants and Groups
+* Returns list of 100 watched Deviants and Groups
 
 ### Params
 * `grouped`: boolean (i.e. true or false, true seems to expand `groupname`)
@@ -149,7 +164,7 @@ Returns list of 100 watched Deviants and Groups
 ## getFriendsForLetter
 
 ### Usage
-When mentioning a Deviant with @, this is called to autocomplete. It seems like only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
+* When mentioning a Deviant with @, this is called to autocomplete. It seems like only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
 
 ### Params
 * `initial_letter`:string
@@ -158,7 +173,7 @@ When mentioning a Deviant with @, this is called to autocomplete. It seems like 
 ## unsuggest
 
 ### Usage
-Delete watch suggestion? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
+* Delete watch suggestion? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
 
 ### Params
 * id
@@ -169,7 +184,7 @@ Delete watch suggestion? Most likely when clicking the "x" in the "Discover More
 Get new suggestion(s) in the "Discover More Deviants To Watch!" widget in the Watch feed.
 
 ### Params
-*object 
+* object 
 
 Example: `[{"offset":"6","length":"6","mature_filter":true,"paging_mode":"infinite","result_type":"artists","thumb_mode":"wall","view_mode":"row","suggestion_type":"home","suggestions_cursor":[{"source":"1","offset":"1","alive":true},{"source":"2","offset":"0","alive":true},{"source":"4","offset":"5","alive":true},{"source":"5","offset":"7","alive":true}]}]`
 
