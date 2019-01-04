@@ -1,5 +1,7 @@
+This is used to edit various aspects of a profile page and sometimes is used to show information on it.
+
 ## General Information:
-* Most calls inside the GrusersModules require Post Messages
+* Most calls inside the GrusersModules require `POST` method
 * the `userid` can be fetched by the page's html code
     * using code-injection: `var id=deviantART.deviant.id`
     * using userscript's unsafeWindow: `var id=unsafeWindow.deviantART.deviant.id`
@@ -27,6 +29,8 @@ Returns `null` on success.
 ## displayModule
 Fetches the HTML to display a module.
 
+This gives the HTML markup to display a profile page module. Sometimes, it solely shows the information displayed in a widget. Other times, it shows the markup displaying the form to edit the module.
+
 ### Usage
 * Used when a module is loaded after the page, i.e. when a module is only shown when expanded from a menubar item.
 * Used to generate an HTML preview in some cases (e.g. Cakes Badge page, Group Admin Staff page, Forum page, etc)
@@ -35,8 +39,18 @@ Fetches the HTML to display a module.
 ### Params
 * `pageid`: string (i.e. "16020530")
 * `moduleid`: string (i.e. "324398324")
-* `module` (?): string (i.e. "index", "stats_pageviews", "config_bar", "config" or "generic")
+* `target` (?): string (i.e. "index", "stats_pageviews", "config_bar", "config" or "generic")
 * `arguments`: array (i.e. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
+
+The `moduleid` is some sort of ID that appears to identify what module is being manipulated. It's usually visible in the class of a `div` tag containing it as **`modframe-<number>`**, the number being the ID used. Other times, like when calling this with the `stats_pageviews` argument, it's the ID of the user whose information is being pulled up.
+
+The `target` is the property being manipulated. The currently known values for this are as follows:
+
+| name              | description                            |
+| :---------------- | -------------------------------------- |
+| `config`          | the markup for configuring a module    |
+| `generic`         | used to do generic functions like change the offset of what information a module is displaying or simply refresh it |
+| `stats_pageviews` | the markup showing the stats and pageviews of a person in the "Statistics" drop-down menu |
 
 ### Response
 Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "has_errors". Basic framework:
@@ -59,7 +73,7 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
 ## fetchModuleList 
 
 ### Usage
-This is called to retrieve a list of profile widgets when editing a user's profile page or a group's page
+This is called to retrieve a list of profile widgets when editing a user's profile page or a group's page.
 
 ### Params
 * `owner_id`: integer
@@ -142,15 +156,15 @@ Returns an object describing the complete page layout, in order to refresh the U
 
 
 ## save
-Saves a module config.
+This saves options you change when editing a profile page module.
 
 ### Usage
 * Called when exiting a module's settings screen.
 
 ### Params
 * `userid`: string (i.e. "160530")
-* `gallery_id`: string (i.e. "322741")
-* `module` (?): string (i.e. "config_bar", "bpp_config", "note_preview", "submit", "config" or "generic")
+* `gallery_id`: string (i.e. "322741") is the ID to identify what widget is being edited.
+* `target` (?): string (i.e. "config_bar", "bpp_config", "note_preview", "submit", "config" or "generic")
 * `config`: object 
     **e.g.:**
     - `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`
