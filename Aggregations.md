@@ -1,3 +1,8 @@
+This class is used in the collections feature of deviantART.
+
+## create_featured
+undocumented
+
 ## add_resource
 Adds a deviation to a gallery.
 
@@ -26,7 +31,9 @@ The following DiFi request is called when a user adds a deviation to a gallectio
     "Gallections","add_resource",["`userid`","`foldertype`","`gallectionid`","1","`deviationid`","0"]
 
 ## get_galleries_initial
-Returns an array of galleries that belong to a user. Assumed to work for any user, but only tested on the current user. Also tells you what you can do to each gallery and a list of a few deviations in the gallery, for the purpose of showing the gallery to the user.
+Returns an array of galleries that belong to a user.
+
+This method usually returns the first gallery page of a user's gallery on deviantART.  Assumed to work for any user, but only tested on the current user. Also tells you what you can do to each gallery and a list of a few deviations in the gallery, for the purpose of showing the gallery to the user.
 
 ### Usage
 * "Collect" menu
