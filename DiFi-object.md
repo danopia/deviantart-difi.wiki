@@ -1,5 +1,11 @@
 ## DiFi object
-The `DiFi` object is a globally defined javascript end-point that is responsible to handle the DiFi calls in the DeviantArt website.  The object is defined in the [`deviantart-network.js`](https://web.archive.org/web/20181215223503/https://s.deviantart.net/css/deviantart-network.js) file and communicated with the DiFi backend which is written in PHP.
+The `DiFi` object is a globally defined javascript end-point that is responsible to handle the DiFi calls in the DeviantArt website.
+
+It is basically a system that allows the JavaScript on the page to communicate with the server -- and vice versa -- by using asynchronous ajax calls.  The object appears to be defined in the [`deviantart-network.js`](https://web.archive.org/web/20181215223503/https://s.deviantart.net/css/deviantart-network.js) files, and communicates with the DiFi classes backend on deviantART servers (which is written in PHP).
+
+When the JavaScript executes `DiFi.push()` or `DiFi.pushPost()`, it is basically loading the request mentioned in the arguments into a queue. Whenever `DiFi.send()` is called, the page scripts traverse through that queue, parsing the request into a DiFi-style URL and sending them with the specified verb (either `GET` or `POST`).
+
+Callback is the function called when the DiFi request finishes; it takes two arguments: `success` and `data` (the response from server).
 
 More examples is available in the [[JS Access]] page.
 
@@ -8,11 +14,14 @@ More examples is available in the [[JS Access]] page.
 ## Methods
 * **push** (_`type`_, _`api`_, _`method`_, _`args`_, _`callback`_, _`callback_obj`_)
 * **pushPost** is an alias of **`push`**`('post', ...)`
-* **send**
-
-### Additional methods
 * **pushPrivateGet** is an alias of **`push`**`('private', ...)`
 * **pushPublicGet** is an alias of **`push`**`('public', ...)`
+* **send**
+
+## Mechanism
+1. **`push()`** adds each called DiFi request to a queue buffer
+1. **`send()`** then executes the requests by creating a DiFi URL and gets the result
+3. The **callback** for each call on the queue is called with the results passed to it
 
 ## Examples
 
@@ -42,4 +51,17 @@ DiFi.pushPost("Friends", "getFriendAttributesAndGroup", [ options.friendid ], cb
 
 // Now send our request
 DiFi.send();
+```
+
+### Remarks
+
+#### Callbacks
+[`Function.call()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) allows you to set what this means to the function. It is as if you are temporarily assigning a value to `this` for the duration of the function. It works like this:
+```javascript
+myFunction.call(document.getElementById("myLink"), [arguments]);
+````
+
+So the DiFi calls your callback like this:
+```javascript
+callback.call(callback_obj, success, data);
 ```
