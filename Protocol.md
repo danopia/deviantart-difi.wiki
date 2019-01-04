@@ -100,9 +100,11 @@ DiFi also supports an _older_ format, that has a more simple format, but doesn't
 The second parameter in the url, `t`, is responsible for the response encoding.
 * **json** — gives you the data output in the standard [JSON-formatted](https://www.json.org/) string
 * **xml** — gives you a XML document that can be parsed by XML readers
-* **php** — gives you a multi-dimensional PHP array that can be deserialized in PHP scripts
+* **php** — gives you a multi-dimensional PHP array that can be deserialized in PHP scripts using `unserialize()`
 * **page** — gives you an HTML page with an JSON object encoded in it `REMOVED`
 * **default** — gives you a human-readable table which is only suitable for testing `REMOVED`
+
+The `jssi` which is also `REMOVED` would output wrapped in a call to `DiFi._callbackSI()`.
 
 ### Userinfo Parameter `ui`
 The third parameter, dubbed **`ui`**, is often required for `POST` calls.
