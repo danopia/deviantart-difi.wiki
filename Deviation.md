@@ -4,20 +4,19 @@ More information about this class can be obtained by studying the following file
 * [`stashwriter.js`](https://web.archive.org/web/20181222075100/https://s.deviantart.net/css/stashwriter.js)
 
 ## Favourite
-Adds the indicated deviation to the user's favorites, or removes it if already favorited.
+Adds the indicated deviation to the user's favorites, or removes it if already favorited. Toggles; if the Deviation is already faved, it unfaves it.
 
 ### Usage
 * Used when favoriting or unfavoriting deviations using the deviation's page.
 
 ### Params
-* `deviationid`: number
+* `deviationid`: id of the deviation to be (+/-)faved.
 
 ### Response
 Returns a string that can be shown to the user.
 
     "Favourite added"
     "Favourite removed"
-
 
 ## add_favourite
 Similar to 'Favourite', but is used exclusively to add the indicated deviation to the user's favorites.
@@ -80,6 +79,14 @@ If successful, returns a string that can be shown to the user.
 ### Response
 Returns "1" if favorited, "0" otherwise.
 
+## CheckCrosswatch
+`REMOVED` Used to check if you have +faved several deviations from an artist. If you had, it was used to create a modal asking you if you would like to watch that artist.
+
+### Params
+* `username`: string (e.g. `spyed`)
+
+### Response
+undocumented
 
 ## Store
 Stores a deviation, temporarily hiding it from the public.
@@ -130,9 +137,11 @@ Returns null on success.
 
 
 ## DeleteSingle
+Used to delete a deviation.
+
 ### Params
-* `deviationid`: number
-* `reasonid`: number (i.e. 0)
+* `deviationid`: id of the deviation to be deleted
+* `reasonid`: an integer corresponding to a reason for deleting the Deviation (e.g. 0)
 
 Possible `reasonid`s are:
 
@@ -143,6 +152,9 @@ Possible `reasonid`s are:
     5: Leaving DeviantArt
 
 Historically, the "Cleaning up deviation submissions" reason was assigned with id **3** instead of **4**.
+
+### Response
+undocumented
 
 ## GetOriginalText
 
@@ -250,7 +262,7 @@ undocumented
 * `deviationid`
 
 ## wantsComment
-undocumented
+`REMOVED`
 
 ### Params
 * id?
@@ -353,8 +365,14 @@ undocumented
 * `deviationid`
 * `rating?`
 
-# Deleted methods
-* RequestPrint
-  * `id`
-* reload_meta_pane
-  * `deviationid`
+## RequestPrint
+`REMOVED` Used to send a request to the artist asking that they make the Deviation available for purchase as a print.
+
+### Params
+* `deviationid`
+
+## reload_meta_pane
+`REMOVED`
+
+### Params
+* `deviationid`
