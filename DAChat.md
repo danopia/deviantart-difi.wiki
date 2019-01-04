@@ -1,3 +1,5 @@
+This class is apparently used to create the AJAX style chatroom list menu. Could be useful in a third party bot or client.
+
 ## chatrooms
 Returns a listing of chatrooms with 2+ occupants?? Unsure about the filter on the rooms.
 
