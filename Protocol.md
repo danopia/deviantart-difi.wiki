@@ -68,7 +68,7 @@ The request parameters are:
     - integer: 0, 1 or 2
     - object: i.e. named pairs {"name": "value"}
     - array: can contain any kind of arguments
-    
+    <br />(_Often integers are sent as a string due to [this](../DiFi-object#arguments)._)
 
 The `c[]` parameter contains the request parameters and is delimited with `,` like this:
 
