@@ -1,5 +1,5 @@
 ## post
-Posts a comment to anything that can be commented on.
+Posts a comment on anything that can be commented on.
 
 When replying to a comment, the `typeid`/`itemid` params still refer to the root object.
 
@@ -14,7 +14,6 @@ When replying to a comment, the `typeid`/`itemid` params still refer to the root
 * `typeid`: string, type of the object you're commenting on (i.e. 4 for the profile page)
 * `moodid`: number, 0 if no mood
 
-### Types
 An extensive list of `typeids` is available in the [[Resource Types]] page.
 
 ### Response
@@ -40,7 +39,7 @@ The response includes an HTML version of the comment (with and without all the d
              gmi-allowdrawings=\"1\" gmi-splitid=\"16076817\"> . . . <\/div>"}
 
 ## preview
-Previews a comment, parsing all formatting into HTML.
+Previews a comment while typing them, parses all formatting into HTML.
 
 ### Usage
 * When previewing a comment.
@@ -54,8 +53,8 @@ Returns a simple string with the HTML version of the comment. Example:
 
     "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
 
-##preview_v2
-Previews a comment, parsing all formatting into HTML, new dA-call.
+## preview_v2
+Previews a comment, parsing all formatting into HTML, new dA call.
 
 ### Usage
 * When previewing a comment.
@@ -69,7 +68,7 @@ Previews a comment, parsing all formatting into HTML, new dA-call.
 ### Response
 Returns a simple string with the HTML version of the comment.
 
-###JS Example (from dAhub Contest widget):
+### JS Example (from dAhub Contest widget):
 
     DiFi.pushPost("Comments","preview_v2",[zwiicon,"1","1","426223868"],function(success, data){
         var imgrex=/<a (?:[^>]*?)><img (?:[^>]*?)><\/a>/gi;
@@ -81,7 +80,7 @@ Returns a simple string with the HTML version of the comment.
 
 
 ## getBodies
-Returns a comment in HTML
+Returns HTML text and signature of the specified comment
 
 ### Usage
 * When viewing a comment?
@@ -94,6 +93,9 @@ Returns a comment in HTML
 
 ### Response
 Returns the comment in HTML
+
+* **text:** the comment body
+* **signature:** the user's signature (defaults to `null`)
 
 ## getParent
 Returns parent?
@@ -145,6 +147,7 @@ undocumented
 
 ## filmPost
 undocumented, almost definitely for posts on films, especially when commenting while the film is playing
+
 ### Params
 * `TextToSave`
 * `itemid`
@@ -153,8 +156,12 @@ undocumented, almost definitely for posts on films, especially when commenting w
 * `ownerid` or 0
 * `time_index` or 0
 
+## getTemplates
+undocumented
+
 ## getEditBody
 undocumented
+
 ### Params
 * `itemid`
 * `commentid`
