@@ -29,7 +29,7 @@ The easiest third-party opportunity is to use userscripts which are basically ja
 
 [[DiFi object]] is used natively by DeviantArt to perform DiFi requests.
 
-## Browsing the Docs
+## Browsing the Classes
 The easiest way to divide the docs up is by objects:
 
 * [[ActivityFeed]]: Watch Feed and Statuses.
