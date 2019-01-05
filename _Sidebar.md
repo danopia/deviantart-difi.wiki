@@ -75,7 +75,7 @@
 - [[Stats]]
 - [[SubmitFeatures]]
 - [[Test]]
-- [[Today]]
+- <strike>[[Today]]</strike>
 - [[User]]
 - [[Util]]
 - [[Valentine]]
