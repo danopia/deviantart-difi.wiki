@@ -1,10 +1,9 @@
-This class is used to handle many devWATCH-related functions.
+This class is used to handle various devWATCH-related functions.
 
 ## getFriendAttributesAndGroup
 Returns a friendship's attributes.
 
 ### Usage
-* Requires POST request
 * Called when opening the dialog to modify a DeviantWATCH friendship.
 
 ### Params
@@ -33,8 +32,6 @@ Returns a list of everyone you're watching, including what group they're in, the
 
 ### Response
 Returns an array of friends, containing the username of a friend (`username`), their symbol (`symbol`), their icon type (`usericon`), what group they're in (`groupname`), and their last visit (`lastvisit`).
-
-
 
 **Example friend object:**
 
@@ -66,7 +63,7 @@ Returns an array of friends, containing the username of a friend (`username`), t
     });
 
 ## setAttributes
-Updates a [[DeviantWATCH]] friendship's flags.
+Updates a DeviantWATCH friendship's flags.
 
 ### Usage
 * Called when submitting the DeviantWATCH friendship status window.
@@ -101,14 +98,14 @@ The `flags` parameter is calculated by applying the bitwise OR operator to the `
 * Checking _Friend_, _Scraps_, _Critiques_ and _Forum Threads_ will result in `1` + `4` + `32` + `128` **= `165`**
 
 ## removeWatch
-Removes friend from watch
+Removes a friend from the watch list.
 
 ### Params
 * `username`: string
-* `unwatch_bit`: string (what to unwatch e.g. devwatch&tg=polls)
+* `unwatch_bit`: string (what to unwatch e.g. `devwatch&tg=polls`)
 
 ## removeWatchKeepMessages
-Removes friend from watch but keeps messages in center?
+Removes a friend from watch but keeps messages in center?
 
 ### Params
 * `username`: string
@@ -135,8 +132,8 @@ Count of friends
 Used to +devWATCH a user from the Deviations page
 
 ### Usage
-* Called when after +faving several deviations
-* It was also used in the modals that appeared after you +faved several Deviations by an artist you weren't yet watching.
+* Called after +faving several deviations
+* It used to appear in the modals that appeared after you +faved several Deviations by an artist you weren't yet watching yet
 
 ### Params
 * `username`: string (the person you watch)
@@ -173,13 +170,13 @@ Used to +devWATCH a user from the Deviations page
 * When mentioning a Deviant with @, this is called to autocomplete. It seems like only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
 
 ### Params
-* `initial_letter`:string
-* `letters_fetched`:int (or 0)
+* `initial_letter`: string
+* `letters_fetched`: int (or 0)
 
 ## unsuggest
 
 ### Usage
-* Delete watch suggestion? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
+* Deletes watch suggestion? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
 
 ### Params
 * id
@@ -197,11 +194,12 @@ Example: `[{"offset":"6","length":"6","mature_filter":true,"paging_mode":"infini
 ## update_settings
 
 ### Usage
-Probably when editing and saving what to show in the Watch feed.
+* Probably when editing and saving what to show in the Watch feed.
 
 ### Params
-Undocumented, but there are some
-Example: `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0","256":"1"}]`
+undocumented
+
+**Example:** `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0","256":"1"}]`
 
 ## addWatchPopulateMessages
 undocumented
@@ -239,7 +237,7 @@ Getting friends in a group of friends?
 ## getFriendsCount
 
 ### Usage
-Returns number of watches/friends. Very useful!
+Returns number of watches/friends.  Very useful!
 
 ### Params
 None
@@ -248,10 +246,10 @@ None
 undocumented
 
 ### Params
-* `character` : string
+* `character`: string
 
 ## setFriendAttributes
 undocumented
 
 ### Params
-* `unsaved`?
+* `unsaved` ?
