@@ -193,7 +193,7 @@ undocumented
 * id
 * string
 
-## ## oembed
+## oembed
 undocumented
 
 ### Params
