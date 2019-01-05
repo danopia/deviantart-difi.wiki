@@ -106,7 +106,7 @@ The easiest way to divide the docs up is by objects:
 * [[Stats]]: Unknown use
 * [[SubmitFeatures]]: Functions on the Submit page
 * [[Test]]: Unknown use
-* [[Today]]: Fetching (and administrating?) the Today page
+* <strike>[[Today]]</strike>: Fetching (and administrating?) the Today page
 * [[User]]: Profile page management and user activity.
 * [[Util]]: Unknown use
 * [[Valentine]]: Information for the most romantical of categories.
