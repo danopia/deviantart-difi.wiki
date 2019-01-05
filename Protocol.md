@@ -215,7 +215,7 @@ As you see, _each call_ will contain exactly **two** properties:
 | -------- | ------------- | ------------------------------------------------------- |
 | `status` | `SUCCESS`     | The operation was executed successfully.                |
 | `status` | `NOEXEC_HALT` | Something prevented the operation from being executed.  |
-| `status` | `FAIL`        | The request was execute but it was failed.              |
+| `status` | `FAIL`        | The request was executed, but it failed.                |
 
 #### Notes
 * The `SUCCESS` and `FAIL` denote that the call was _executed_, irregardless of being successful or not.  However, `NOEXEC_HALT` denotes that the call was not even attempted to be executed at all.
