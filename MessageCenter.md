@@ -208,15 +208,19 @@ Renames a folder
 ## get_inbox
 
 ### Usage
-Returns folderid of the main inbox. Very useful!
+Returns the `folderid` of the main inbox.  Very useful!
 
 ### Params
 None
 
+### Response
+* `folderid`: number (e.g. 67753623)
+* `is_inbox`: boolean (e.g. `true`) – this should never be `false`.
+
 ## get_counts
 
 ### Usage
-Returns only the number (for the type) of messages. Very useful!
+Returns only the number (for the type) of messages.  Very useful!
 
 ### Params
 * `folderid`
