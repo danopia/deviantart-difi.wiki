@@ -121,7 +121,7 @@ GET requests are usually used to gather public or personal information.
 Some actions will require authentication, which usually depend on sending login cookies (e.g. `auth` and `userinfo`) alongside your request.
 Userscripts are usually using the Browser's cookie container automatically, while website javascript or executables need to store the cookies when logged in, so GET-requests work correctly.
 
-## `POST` requests
+### `POST` requests
 POST requests are used to either perform actions or acquire private information.
 These requests require not only the `POST` http method and the browser's cookies as identification, but are often also checked for their source of call (i.e. the "Referer" header).  This means that most POST requests will fail if you don't start them from a deviantart page.
 
