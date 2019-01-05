@@ -236,7 +236,7 @@ As you see, _each call_ will contain exactly **two** properties:
 - **DiFi method is non-const in const execution state**
     - When using incorrect HTTP verb for request
 - **DiFi method not registered**
-    - When calling non-existent methods (e.g. removed calls)
+    - When calling non-existent methods on valid classes (e.g. removed calls)
 - **DiFi failed to load class**
     - When calling method that was failed to load due to some reason (e.g. invalid classname)
 - **DiFi argument count mismatch**
