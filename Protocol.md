@@ -70,16 +70,21 @@ The request parameters are:
     - array: can contain any kind of arguments
     <br />(_Often integers are sent as a string due to [this](../DiFi-object#arguments)._)
 
+#### Basic single request format
 The `c[]` parameter contains the request parameters and is delimited with `,` like this:
 
     ?c[]="Class","method",["argument1","argument2","argument3","etc"]
 
+This is the simple and easy format to perform a DiFi request.
+
+#### Multiple requests to same method
 To make a call with *more than one set of arguments* to the same class and method, you can append the arguments array like this:
 
     ?c[]="Class","method",["argument1","argument2"],["argument3","argument4"]
 
 This means that you can put multiple calls that **share the same class and method** into a single URL request, using the first notation and repeating the `[]` part per needed.
 
+#### Multiple requests to different methods
 You can also put several calls that **don't share** the same class or method in a single request, by adding a second `c[]` parameter using any class/method/notation you like:
 
     ?c[]="Class","method",["argument1","argument2"]
@@ -88,6 +93,7 @@ You can also put several calls that **don't share** the same class or method in 
 
 To that, you can add as many **`c[]=…`** as you need. They must be separated by a **`&`** delimiter.
 
+#### Legacy format
 DiFi also supports an _older_ format, that has a more simple format, but doesn't work with multiple calls.
 
     ?c[]=Class;method;argument1,argument2,argument3,etc
