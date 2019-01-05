@@ -238,9 +238,9 @@ As you see, _each call_ will contain exactly **two** properties:
 - **DiFi method not registered**
     - When calling non-existent methods (e.g. removed calls)
 - **DiFi failed to load class**
-    - When calling method that was failed to load due to some reason
+    - When calling method that was failed to load due to some reason (e.g. invalid classname)
 - **DiFi argument count mismatch**
-    - When calling a method with less or more arguments than needed
+    - When calling a method with less or more arguments than required
 - **DiFi argument validation error**
     - When the passed arguments to a method are not in a valid form
 - **DiFi Security Access Error** (`ERR_DIFI_ACCESS_DENIED`)
