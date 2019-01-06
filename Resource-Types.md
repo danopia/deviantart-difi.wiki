@@ -22,6 +22,7 @@ _This list may be incomplete.  You can help by expanding it._
 | 4     | profile page           |                         |
 | 5     | journal entries ???    | may be outdated         |
 | 6     | site polls             |                         |
+| 9     | _unknown_ ???          | admin related??         |
 | 14    | user polls             |                         |
 | 18    | forum                  |                         |
 | 19    | forum related ???      | may be outdated         |
@@ -31,17 +32,19 @@ _This list may be incomplete.  You can help by expanding it._
 | 30    | critiques              |                         |
 | 38    | deviantMEET            |                         |
 | 39    | group admin notes      |                         |
-| 39    | make group application |                         |
+| 42    | make group application |                         |
+| 44    | _unknown_ ???          | group related??         |
 | 46    | group admin topics     |                         |
 | 47    | group admin bulletins  |                         |
 | 49    | correspondence         |                         |
 | 53    | cakes badge            |                         |
-| 61    | _unknown_ ???          | deviation related??     |
+| 61    | sta.sh submissions     |                         |
 | 62    | status messages        |                         |
 
 ## Additional Notes
 * The _user polls_ (**14**) differ from _site polls_ (**6**).
 * Resource **2** historically referred to site news and is now automatically redirected to the new format (**1**) with incompatible `id`s.
+* Resource **5** referred to journals but is now redirected to the **1** type.
 * Resource **61** is unknown and needs more investigation.
 * Resource **29** refers to the "Private Discussion" which is seen on the group invitation requests, and is only visible to "Privileged Members".
 * Resource **49** refers to group invitation requests and group submissions (either favourite or gallery) requests.
