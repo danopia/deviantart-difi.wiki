@@ -34,10 +34,10 @@ This gives the HTML markup to display a profile page module. Sometimes, it solel
 ### Usage
 * Used when a module is loaded after the page, i.e. when a module is only shown when expanded from a menubar item.
 * Used to generate an HTML preview in some cases (e.g. Cakes Badge page, Group Admin Staff page, Forum page, etc)
-* Used to navigate to other pages of a module (e.g. list of announcements)
+* Used to navigate to other pages of a module (e.g. list of announcements, badge activity, etc)
 
 ### Params
-* `pageid`: string (i.e. "16020530")
+* `pageid` or `userid`: string (i.e. "16020530")
 * `moduleid`: string (i.e. "324398324")
 * `target` (?): string (i.e. "index", "stats_pageviews", "config_bar", "config" or "generic")
 * `arguments`: array (i.e. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
