@@ -91,6 +91,7 @@
 - [[Glossary]]
 
 ## Snippets
+- [[Dialog]]
 - [[Admin Privs]]
 - [[Resource Types]]
 - [[Deleted Classes]]
