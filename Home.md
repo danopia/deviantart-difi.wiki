@@ -121,7 +121,7 @@ The easiest way to divide the docs up is by objects:
 * [[Glossary]]: List of DeviantArt technology words
 
 ## Other Snippets
-- [[Dialog]]
+* [[Dialog]]: A common DiFi response format that contains a lot of HTML/CSS data.
 * [[Admin Privs]]: List of Admin Privs and associated ids
 * [[Resource Types]]: List of resource types on dA, used to identify folder types and comment's `typeid`s
 * [[Deleted Classes]]: List of now inaccessible classes
