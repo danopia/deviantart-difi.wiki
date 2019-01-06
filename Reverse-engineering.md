@@ -2,9 +2,9 @@
 Virtually all of the classes and included calls were discovered by the following combination of methods:
 * looking through the javascript files on deviantART, either using grep to find DiFi calls or by looking by hand.
 * entering the following filters into Wireshark and surfing dA:
-    - `http.request.uri contains "/difi/"`
+    - `http.request.uri contains "/difi"`
     - `data-text-lines contains "DiFi" and data-text-lines contains "status"`
-* using the Chrome Developer Menu (<kbd>F12</kbd> → _Network_ tab), and either entering `difi/` or filtering **XHR** requests
+* using the Chrome Developer Menu (<kbd>F12</kbd> → _Network_ tab), and either entering `/difi` or filtering **XHR** requests
 
 ### Reading the unmodified javascript source code
 Certain methods described here can be reverse-engineered by the analyzing the source-code presented in various javascript files found throughout the DeviantArt website.
