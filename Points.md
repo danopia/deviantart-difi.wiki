@@ -1,3 +1,5 @@
+This class is used to provide Modals for points and interact with points (e.g. transferring points)
+
 More information about this class can be acquired by studying the [`points.js`](https://web.archive.org/web/20181222174650/https://s.deviantart.net/css/points.js) file.
 
 ## modal
