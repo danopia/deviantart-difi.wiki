@@ -24,7 +24,7 @@
   - [[DeviationView]]
   - [[DeviationWidget]]
 - [[DiscoveryTags]]
-- <strike>[[DomainMap]]</strike>
+- [[DomainMap]]
 - [[DrawPlz]]
   - [[DrawPlzDrafts]]
   - [[DrawPlzModals]]
