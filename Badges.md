@@ -16,6 +16,7 @@ Returned null in the wild
 
 ## getModal
 `REMOVED` – This call seems to have been removed and not used anymore.
+
 Returns a modal [[Dialog]] that would give a badge.
 
 ### Usage
