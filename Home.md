@@ -79,7 +79,7 @@ The easiest way to divide the docs up is by objects:
 * [[Logr]]: Unknown use
 * [[Logs]]: Unknown use
 * [[Menu]]: Load a hierarchy menu for certain page.
-* [[MessageCenter]]: Manage messages.
+* [[MessageCenter]]: Manage notifications (i.e. messages).
   * <strike>[[MobileMessageCenter]]</strike>
 * [[Moderation]]: Report deviations.
 * <strike>[[Mood]]: Mood information</strike>
