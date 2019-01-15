@@ -13,6 +13,7 @@ Returns an array of portfolios of user or null if there are none
 
 ## isAvailable
 undocumented
+
 ### Params
 * `domain`
 
