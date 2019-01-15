@@ -1,21 +1,69 @@
+More information about this class can be acquired by studying the [`points.js`](https://web.archive.org/web/20181222174650/https://s.deviantart.net/css/points.js) file.
+
 ## modal
 Loads the modal to give points to someone
 
 ### Params
 * `username`: string
 
+### Response
+[[Dialog]]-like object.
+
 ## morePointsModal
-Unknown, more research needed
+Provides a modal to buy more points when you are low on points
+
 ### Params
 None
+
+### Response
+[[Dialog]]-like object.
 
 ## dd2Modal
-Unknown, more research needed
+`REMOVED` more research needed
+
+### Params
+unknown
+
+### Response
+unknown
 
 ## tos
-Unknown, most likely returns terms of service for points
+Returns terms of service for points
+
 ### Params
 None
 
+### Response
+* status: `SUCCESS`
+* content: `<div id="policy-points" class="policy-page"> . . . </div>`
+
 ## transferModal
-undocumented
+This method is used to transfer points to another user
+
+### Params
+* `toName`: string (i.e. the recipient)
+* `numPoints`: string (i.e. the amount of points to transfer)
+* `memo`: string (i.e. a message for transfer description)
+* `userpass`: string (i.e. current user password)
+* `tos`: uint (e.g. 0 for decline and 1 for agree)
+
+### Response
+* On success, [[Dialog]]-like object
+    - `html` with the following content:
+    ```html
+    <div class="modal-dialog pointsModal" id="pointsModalReceipt" style="display:none;">
+        <div class="modal-dialog-header">
+            <h2><img class="pointsheart" src="https://st.deviantart.net/minish/points/point_hearts.gif?2"/> Points Transferred</h2>
+        </div>
+        <div id="receiptBody">You have given [amount] points to [Username]</div>
+        <div class="modal-dialog-footer c">
+            <a class="smbutton smbutton-green pointModalOK" href="#" onclick="Modals.pop('OK'); return false;"><span>OK</span></a>
+        </div>
+    </div>
+    ```
+* On argument validation error:
+    - `code` e.g. `ERR_VALIDATION`
+    - `human` e.g. `Invalid amount of Points` or `Invalid Password`
+* On amount error error:
+    - `code` e.g. `ERR_INVALID_DEBIT_AMOUNT`
+    - `human` e.g. `You may transfer a maximum of 3,500 Points per transaction`
