@@ -1,5 +1,7 @@
 This class appears to manipulate the badge display on a user's page.
 
+More information about this class can be acquired by studying the [`badges.js`](https://web.archive.org/web/20181222174650/https://s.deviantart.net/css/badges.js) file.
+
 ## checkUser
 Seems to check user privs?
 
