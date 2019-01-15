@@ -51,7 +51,7 @@ The easiest way to divide the docs up is by objects:
 * [[DAWebpageHeader]]: Fetching the main menu bar HTML.
 * [[Deck]]: So far, just views category info.
 * [[DeveloperConsole]]: Managing some of the functions of the console on the developers page.
-* [[Deviation]]: Managing and favoriting deviations.
+* [[Deviation]]: Managing and favouriting deviations.
   * [[DeviationView]]: Navigating deviations.
   * [[DeviationWidget]]: dA announcement options?
 * [[DiscoveryTags]]: Interactive #tags.
