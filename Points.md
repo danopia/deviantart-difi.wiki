@@ -75,3 +75,7 @@ Unknown
 * On amount error error:
     - `code` e.g. `ERR_INVALID_DEBIT_AMOUNT`
     - `human` e.g. `You may transfer a maximum of 3,500 Points per transaction`
+
+* Sometimes an account might be banned from the shop (not from the actual website itself), in this case you will get the following error message:
+    - `code` e.g. `ERR_VALIDATION`
+    - `human` e.g. `Sender's account is banned from shop, and cannot transfer Points`
