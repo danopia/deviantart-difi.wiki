@@ -85,7 +85,7 @@ The easiest way to divide the docs up is by objects:
 * <strike>[[Mood]]: Mood information</strike>
 * [[MultiSubmit]]: Upload and submit multiple files at once.
 * <strike>[[News]]: Managing News.</strike>
-* [[Notes]]: Browse and create notes. Mostly undocumented.
+* [[Notes]]: View and send notes.
 * [[Order]]: Unknown use
 * [[Points]]: Give points
   * [[PointsDownload]]: Premium Content or Commission Widgets?
