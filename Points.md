@@ -6,6 +6,9 @@ Loads the modal to give points to someone
 ### Params
 * `username`: string
 
+### Usage
+Unknown
+
 ### Response
 [[Dialog]]-like object.
 
@@ -15,17 +18,14 @@ Provides a modal to buy more points when you are low on points
 ### Params
 None
 
+### Usage
+Unknown
+
 ### Response
 [[Dialog]]-like object.
 
 ## dd2Modal
 `REMOVED` more research needed
-
-### Params
-unknown
-
-### Response
-unknown
 
 ## tos
 Returns terms of service for points
@@ -42,6 +42,11 @@ None
 
 ## transferModal
 This method is used to transfer points to another user
+
+_NOTE:_ Request includes the user's password!
+
+### Usage
+Unknown
 
 ### Params
 * `toName`: string (i.e. the recipient)
