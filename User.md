@@ -81,9 +81,17 @@ Checks if a certain username does not already exist on the site.
 Returns `content` with a boolean value: `true` if the username does not exist, `false` if the username is already taken.
 
 ## grantNoAdsOffer
-Removes ads from the site for 24 hours. Limited-time thing, was discovered on June 18th, 2011 and probably won't work anymore within a few days.
+Removes ads from the site for a limited time (e.g. 24 hours).
 
-No params; returns null.
+This was discovered on June 18th, 2011 and last tested on January 15th, 2019. This method probably won't work anymore in the future.
+
+### Params
+None
+
+### Response
+* On success, `null`
+* On error:
+    - `error`: User already has no ads
 
 ## setStatus
 Sets your user online status.
