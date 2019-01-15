@@ -30,6 +30,9 @@ unknown
 ## tos
 Returns terms of service for points
 
+### Usage
+* When clicking on `Terms and Conditions for Points` in the [points](https://about.deviantart.com/points/) page
+
 ### Params
 None
 
