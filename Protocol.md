@@ -35,6 +35,18 @@ On the other hand, any type of requests that require authorization (e.g. `POST` 
 
 Auth-dependent actions use the **userinfo** (**`ui`**) parameter.
 
+## Naming Conventions
+DiFi appears to use mixed conventions that are rarely consistent even within a class and/or per method-basis.
+
+Furthermore, _all_ class and method names are **case-sensitive**.
+
+* Class names are always **StudlyCaps** or **PascalCase**.
+* Here's a list of known used method name conventions:
+    - **Class::DoSomething** – i.e. UpperCamelCase
+    - **Class::doSomethingElse** – i.e. lowerCamelCase
+    - **Class::do_another_thing** – i.e. underscore_delimited_lowercase
+    - **Class::makesomechanges** – i.e. lowercase entirely, without any delimiters
+
 ## Format
 Each request is broken down into the following sections:
 
