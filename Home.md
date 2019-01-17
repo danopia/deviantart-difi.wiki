@@ -1,7 +1,7 @@
 ## <img src="https://s.deviantart.net/emoticons/d/deviantart.png" width="12" height="19" /> DiFi Documentation Home
 The goal with this wiki is to document DeviantART's DiFi protocol as much as we can.
 
-DiFi stands for **deviantART interactive fragmented interface** and is by used by deviantART to populate parts of the site into the browser, as well as sending commands to the deviantART server.  Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. &nbsp;[Read more…](../Protocol)
+DiFi stands for **deviantART interactive fragmented interface** and is by used by deviantART to populate parts of the site into the browser, as well as sending commands to the deviantART server.  Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. &nbsp;[Read more…](Protocol)
 
 Virtually all of the classes and included calls were discovered by the following combination of methods:
 * looking through the javascript files on deviantART, either using grep to find DiFi calls or by looking by hand.
