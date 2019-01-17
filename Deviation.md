@@ -45,13 +45,19 @@ Known values with probable causes are:
     -7: deviation is already in a favourite list.
 
 ## add_favourite_to_folder
+Adds a deviation to an existing collection
+
+### Usage
+* When adding a deviation to a favourite folder
 
 ### Params
-* `????`: number
-* `????`: number
+* `deviationid`: number
+* `galleryid`: number
 
 ### Response
-If successful, _undocumented_
+If successful, returns a string that can be shown to the user.
+
+    "Favourite added"
 
 If the request is a failure, returns an error message similar to:
 
@@ -73,7 +79,8 @@ If successful, returns a string that can be shown to the user.
 
 
 ## IsFavourite
-`REMOVED` – This call seems to have been removed and not used anymore.
+`REMOVED` – This call seems to have been removed and not used anymore.  
+For alternative methods to fetch the favourite status, visit [this page](../Fetching-Favourite-status).
 
 Determines whether or not a deviation is favorited.
 
