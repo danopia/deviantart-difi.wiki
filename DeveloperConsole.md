@@ -1,4 +1,4 @@
-This calls are used on the Developer Console page at http://www.deviantart.com/developers/console/
+This calls are used to execute examples on the Developer Console page at http://www.deviantart.com/developers/console/
 
 ## do_api_request
 This method can be used by logged-in users to test out different official API calls in the Console page.
