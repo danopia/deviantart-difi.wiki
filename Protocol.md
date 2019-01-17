@@ -8,6 +8,7 @@ This includes the following:
 - Getting data (such as Deviation and User information)
 - Performing actions (such as adding a Deviation to Favourites)
 - Populating the pages (such as the Deviation page on browsing different pages)
+- Changing settings (User info, navigation, blocked users, etc)
 
 This API was introduced in deviantART v5 and is used up until DeviantArt v9.
 
