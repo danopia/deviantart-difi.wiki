@@ -73,11 +73,15 @@ Returns the sidebar Header of the group's icon for your message center.
                     <downloads />
                     <rollups />
 ## fetchGroupListForSubmitTheSecond
+Purpose unknown
+
+### Usage
+* Called when loading the In-line editor?
 
 ### Params
-* id
-* boolean
-* boolean
+* `deviationid`: id
+* `maybeblog`: boolean (i.e. can_be_blog)
+* `blogonly`: boolean (i.e. blog_groups_only)
 
 ## fetchMembersPaged
 ### Params
