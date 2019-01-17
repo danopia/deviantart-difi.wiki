@@ -1,6 +1,7 @@
 ## installskin
+Loads Skin into "get_skins" of the Stash class, but it needs to be confirmed with `needsAgree`.
 ### Usage
-Called when installing an Installable Journal Skin with the Install button on the Deviation page. Loads Skin into "get_skins" of the Stash class, but it needs to be confirmed with needsAgree.
+* Called when installing an Installable Journal Skin with the Install button on the Deviation page.
 ### Params
 * int (i.e. "0")
 * string (i.e. "journal")
@@ -8,17 +9,28 @@ Called when installing an Installable Journal Skin with the Install button on th
 * int (i.e. "402818542")
 
 ## allowed
+Checks if the user is allowed to use journal skins (i.e. core members)
 ### Usage
-undocumented
+* When opening the journal skins on either new journal or edit journal pages
 ### Params
-* `user_id`: int (i.e. "15722926")
+* `userid`: int (i.e. "15722926")
+### Response
+If successful, returns the `user_id`.
+
+If not allowed, fails with the following error:
+- `error`: `[user_id]`
 
 ## needsAgree
 ### Usage
 Called when agreeing to the terms of using a newly installed skin.
 ### Params
-* `type`: int (i.e. 2 for "journal")
+* `type`: int (e.g. 2 for "journal")
 * `skinid: int
+### Response
+On success, _undocumented_
+
+On fail:
+    - `error`: "does not need agreement"
 
 ## acceptTerms
 ### Usage
@@ -33,17 +45,32 @@ Example: `["2","10152478"]`
 ### Usage
 Deletes a skin from the installed skins.
 ### Params
-* `userid` : int (i.e. "15722926")
-* `gruser_page` : string (i.e. "")
-* `deviationid` : string (i.e. "13115528")
+* `userid`: int (i.e. "15722926")
+* `gruser_page`: string (i.e. "")
+* `deviationid`: string (i.e. "13115528")
 
 ## loadskin
+Returns an installed journal skin CSS + Footer + Header
 ### Usage
-When loading a skin. Returns skin CSS + Footer + Header
+* When loading a skin into the journal skins editor
 ### Params
-* `userid`: int
-* `skinClass` : string (i.e. "journal")
+* `userid`: int (i.e. "15722926")
+* `skinClass`: string (i.e. "journal")
 * `skinid`: int
+### Response
+* `css`: contains the journal skin CSS
+* `head`: the journal header
+* `foot`: the journal footer
+* `label`: the skin name (e.g. "Awesome Cool Skin")
+* `itemid`: ???
+* `authorid`: the `userid` of the skin designer
+* `deviationid`: ??? (e.g. 0)
+* `modified`: ??? (e.g. true)
+* `meta`: 
+    - 'SKIN_META_ATTRIBUTION': e.g. false
+    - 'SKIN_META_MODIFIED': e.g. true
+    - 'SKIN_META_FEATURED': e.g. false
+    - 'SKIN_META_AGREED': e.g. true
 
 ## saveskin
 ### Params
