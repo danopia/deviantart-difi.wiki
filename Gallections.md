@@ -134,8 +134,11 @@ undocumented
 ## get_collections_for_lub
 Returns the list of gallections for a user.
 
+### Usage
+* When drag-n-dropping a deviation into a favourite folder in the slide menu
+
 ### Params
-* `userid`
+* `userid`: number
 
 ### Response
 An array containing user gallections, e.g.: `[ {...}, {...}, {...} ]`.
