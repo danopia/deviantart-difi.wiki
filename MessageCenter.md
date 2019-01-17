@@ -132,8 +132,8 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
 
 The third parameter (marked as **`???`**) could be:
 - 1 for ???
-- 3 for pending correspondence
-- 5 for accepted correspondence
+- 3 for pending correspondence or group join request
+- 5 for either accepted or expired correspondence
 - 17 for accepted votes in group folder
 
 **NOTE:** Further discussion about this mysterious number is available [here](http://fav.me/d6bs1y6).
