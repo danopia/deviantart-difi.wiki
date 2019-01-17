@@ -139,6 +139,9 @@ Returns null on success.
 ## DeleteSingle
 Used to delete a deviation.
 
+### Usage
+* When clicking on the Delete button on a user's deviation
+
 ### Params
 * `deviationid`: id of the deviation to be deleted
 * `reasonid`: an integer corresponding to a reason for deleting the Deviation (e.g. 0)
@@ -154,7 +157,9 @@ Possible `reasonid`s are:
 Historically, the "Cleaning up deviation submissions" reason was assigned with id **3** instead of **4**.
 
 ### Response
-undocumented
+* On success, _null_.
+* On fail:
+    - `error`: "You must be the deviation owner to DeleteSingle"
 
 ## GetOriginalText
 
