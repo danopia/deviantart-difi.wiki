@@ -5,13 +5,17 @@ undocumented
 * When adding a deviation to a new collection with the +favourite drop-down button
 
 ### Params
-undocumented
+* `userid`: number
+* `gallerytype`: number (e.g. 20 for Gallery and 21 for Favourites)
+* `name`: string
 
 ### Response
 undocumented
 
 ## create_featured
-Appears to create a "Featured" gallery for the current user if he doesn't have one already? The actual purpose is kinda unknown. It seems to take the current user as a param, but you wouldn't be able to create galleries for other users. The second param appears to indicate a Favorites gallery.
+Appears to create a "Featured" gallery for the current user if he doesn't have one already?
+
+The actual purpose is kinda unknown. It seems to take the current user as a param, but you wouldn't be able to create galleries for other users. The second param appears to indicate a Favorites gallery.
 
 See also [[Aggregations]].`get_galleries_initial` (both methods are typically called together)
 
@@ -37,6 +41,19 @@ Returns an array of `id`s for each item in a users gallery
 
 ## remove_resource
 Removes a deviation from a gallery.
+
+### Usage
+* When removing a certain deviation for a favourite collection
+
+### Params
+* `userid`: number
+* `gallerytype`: number (e.g. 20 for Gallery and 21 for Favourites)
+* `galleryid`: number
+* _unknown_: 1
+* `deviationid`: number
+
+### Response
+undocumented
 
 ## add_resource
 
