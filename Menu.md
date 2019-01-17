@@ -11,7 +11,12 @@ Returns basic information on the current page and the pages below it.
 * Getting categories
 
 ### Params
-* `path`: string, path to the current page (i.e. "gallections/danopia/20", "friends/danopia", "mood", "art", "art/digitalart/3d/characters" ...)
+* `path`: string, path to the current page
+    - "gallections/danopia/20"
+    - "friends/danopia"
+    - "mood"
+    - "art"
+    - "art/digitalart/3d/characters"
 * `depth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
 
 ### Response
