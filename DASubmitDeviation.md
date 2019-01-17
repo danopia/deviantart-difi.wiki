@@ -2,7 +2,7 @@
 Lists the deviation categories in one large, text-formatted list.
 
 ### Usage
-* Loaded when loading the "Submit Deviation" page.
+* Called when loading the "Submit Deviation" page.
 
 ### Params
 None.
