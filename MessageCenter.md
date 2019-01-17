@@ -115,9 +115,9 @@ Removes messages from the notification system.
 ### Paths
 The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe offset?
 
-* "id:[msgclass]:..."
+* "folderid:[msgclass]:**???**:messageid"
   * "id:correspondence:**3**:[id]" points to an individual correspondence [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
-    * "id:correspondence:**5**:[id]" TODO: WTF is 5?
+    * "id:correspondence:**5**:[id]" (TODO: WTF is 5?)
   * "id:devwatch:**3**:[id]" points to an individual new deviation [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
   * "id:bulletins:**1**:[id]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
   * "id:fb_replies:[msgid]" points to an individual reply [msgid].
@@ -129,6 +129,14 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
 * "uq:[msgclass]:[subset]"
   * "uq:devwatch:tg=[msgtype],sender=[whoid]" points to every [msgtype] which belongs to (is sent by) [whoid]. Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
   * "uq:fb_comments:typeid=4,itemid=16020530" points to every comment on a certain profile (or any object, the 4 is object type, see [[Comments]] for more)
+
+The third parameter (marked as **`???`**) could be:
+- 1 for ???
+- 3 for pending correspondence
+- 5 for accepted correspondence
+- 17 for accepted votes in group folder
+
+**NOTE:** Further discussion about this mysterious number is available [here](http://fav.me/d6bs1y6).
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
