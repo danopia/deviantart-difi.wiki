@@ -114,4 +114,6 @@ undocumented
 ### Usage
 Returns HTML for additional options on the Submit page
 ### Params
-* `deviationid`
+* `deviationid`: number
+### Response
+undocumented
