@@ -366,3 +366,27 @@ undocumented
 * `month value`
 * `day value`
 * unknown
+
+## pauseMobileAdhesionAd
+Purpose unknown
+
+### Usage
+undocumented
+
+### Params
+None
+
+### Response
+undocumented
+
+## join_overlay_event
+Seems to be related to the overhead in the mobile
+
+### Usage
+undocumented
+
+### Params
+* `???`: string (e.g. `show` or `cancel`)
+
+### Response
+undocumented
