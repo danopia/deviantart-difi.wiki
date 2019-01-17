@@ -1,4 +1,4 @@
-Undocumented
+This class appears to be used in order to report client errors back to DeviantArt.
 
 ## logr
 ### Params
