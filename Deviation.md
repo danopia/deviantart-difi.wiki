@@ -4,6 +4,8 @@ More information about this class can be obtained by studying the following file
 * [`stashwriter.js`](https://web.archive.org/web/20181222075100/https://s.deviantart.net/css/stashwriter.js)
 
 ## Favourite
+`REMOVED` – This call seems to have been removed and not used anymore.
+
 Adds the indicated deviation to the user's favorites, or removes it if already favorited. Toggles; if the Deviation is already faved, it unfaves it.
 
 ### Usage
@@ -71,7 +73,9 @@ If successful, returns a string that can be shown to the user.
 
 
 ## IsFavourite
-`REMOVED` Determines whether or not a deviation is favorited.
+`REMOVED` – This call seems to have been removed and not used anymore.
+
+Determines whether or not a deviation is favorited.
 
 ### Params
 * `deviationid`: number
