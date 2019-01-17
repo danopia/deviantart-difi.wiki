@@ -1,5 +1,5 @@
 ## fetchGroupListForLub
-Unknown purpose.
+Returns possible group folders that you can drop a deviation into.
 
 ### Usage
 * Seen called along with [[Aggregations]].`get_galleries_initial` and [[Gallections]].`create_featured` when initiating a Drag-and-Drop action.
@@ -72,6 +72,7 @@ Returns the sidebar Header of the group's icon for your message center.
                     <title />
                     <downloads />
                     <rollups />
+
 ## fetchGroupListForSubmitTheSecond
 Purpose unknown
 
