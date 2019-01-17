@@ -115,7 +115,7 @@ Removes messages from the notification system.
 ### Paths
 The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe offset?
 
-* "folderid:[msgclass]:**???**:messageid"
+* "id:[msgclass]:**???**:[messageid]"
   * "id:correspondence:**3**:[id]" points to an individual correspondence [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
     * "id:correspondence:**5**:[id]" (TODO: WTF is 5?)
   * "id:devwatch:**3**:[id]" points to an individual new deviation [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
@@ -131,10 +131,10 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
   * "uq:fb_comments:typeid=4,itemid=16020530" points to every comment on a certain profile (or any object, the 4 is object type, see [[Comments]] for more)
 
 The third parameter (marked as **`???`**) could be:
-- 1 for ???
-- 3 for pending correspondence or group join request
-- 5 for either accepted or expired correspondence
-- 17 for accepted votes in group folder
+- **1** for ???
+- **3** for pending correspondence or group join request
+- **5** for either accepted or expired correspondence
+- **17** for accepted votes in group folder
 
 **NOTE:** Further discussion about this mysterious number is available [here](http://fav.me/d6bs1y6).
 
@@ -143,15 +143,15 @@ Returns a simple string, i.e. `"trashed"` on success.
 
 ### Javascript Example
 
-    var userid= /{"(\d+),oq:/.exec(document.body.innerHTML)[1];
-    var lastakt=hintlist[$(this).attr("hintlistid")].msgid;
-    unsafeWindow.DiFi.pushPost("MessageCenter", "trash_messages", [userid, "id:fb_activity:"+lastakt],function(a,s){
+    var userid  = /{"(\d+),oq:/.exec(document.body.innerHTML)[1];
+    var lastakt = hintlist[$(this).attr("hintlistid")].msgid;
+    unsafeWindow.DiFi.pushPost( "MessageCenter", "trash_messages", [userid, "id:fb_activity:"+lastakt], function(a,s) {
         console.log(a,s);
     });
 				
 
 ## move_messages
-`TODO:` Moves messages to a folder?
+Moves messages to a folder?
 
 ### Params
 * `path`: string (folder?)
@@ -174,7 +174,8 @@ Removes messages from the notifications.
 * `message_id`: messages id
 
 ## get_folders
-Get a list of all custom `folderid`s in the Notifications for a logged-in user. This includes (as could be found out so far, in this order):
+Get a list of all custom `folderid`s in the Notifications for a logged-in user.
+This includes (as could be found out so far, in this order):
 * custom folders
 * the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
 * Groups
@@ -232,7 +233,7 @@ Returns only the number (for the type) of messages.  Very useful!
 
 ### Params
 * `folderid`
-* `query` (i.e. "uq:devwatch:tg=deviations", see above)
+* `query` (e.g. "uq:devwatch:tg=deviations", see above)
 
 ## ignore_deviation_mention
 undocumented
