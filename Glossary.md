@@ -20,8 +20,10 @@ Here is a list of acronyms used in the DeviantArt ecosystem.
     <br />System to cache requests to 'referentially transparent' functions and modules. This lets bits of code make their data dependencies explicit and not have to worry about the potential performance penalties of such a notation.
 - **DRE** – Developers Runtime Environment
     <br />Debugger system for deviantART developers.
-- **ddt** – Devious Debugging Tool
+- **DDT** – Devious Debugging Tool
     <br />DDT is a way to add debugging to your Javascript code that can be monitored at will by any developer. It acts as a proxy for the standard browser console. The library is open-source.
+- **ILE** – In-line editor
+    <br/> 
 
 ## Chat
 - **dAmn** – deviantART messaging network
