@@ -1,5 +1,22 @@
+This method is used to create, remove and otherwise manipulate the user gallections (i.e. "gallery collections")
+
+#### List of Collection types
+Here's a list of known folder types:
+
+| Name                               | Value | Constant                 |
+| ---------------------------------- | ----: | :----------------------- |
+| _undefined_                        |   `0` | MYSTERY                  |
+| Deviation Page                     |   `1` | RESOURCE_DEVIATION       |
+| User Gallery                       |  `20` | RESOURCE_GALLERIES       |
+| Favourite Collections              |  `21` | RESOURCE_FAVCOLLECTIONS  |
+
+For more resource types, refer to [[Resource Types]].
+
+
 ## create
-undocumented
+Creates a new gallection folder.
+
+**NOTE:** If a folder with the same name already exists, a number (e.g. **2**) is appended to the end of new folder name.
 
 ### Usage
 * When adding a deviation to a new collection with the +favourite drop-down button
@@ -7,10 +24,17 @@ undocumented
 ### Params
 * `userid`: number
 * `gallerytype`: number (e.g. 20 for Gallery and 21 for Favourites)
-* `name`: string
+* `name`: string (e.g. "test dir")
 
 ### Response
-undocumented
+On success, returns the new collection data, e.g.:
+- `gallectionid`: number (e.g. 78397318)
+- `name`: string (e.g. "test dir")
+- `url`: string (e.g. `https://username.deviantart.com/favourites/78397318/test-dir`)
+
+On error:
+- `error`: "No gallections of the supplied resource type (<id>) are supported."
+- `error`: "Not authorized"
 
 ## create_featured
 Appears to create a "Featured" gallery for the current user if he doesn't have one already?
@@ -190,6 +214,9 @@ undocumented
 * `userid`: string
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
 * `folderid`: string
+
+### Response
+Returns null.
 
 ## reposition
 undocumented
