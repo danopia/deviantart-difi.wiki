@@ -12,14 +12,14 @@ More information about this class can be obtained by studying the [`stash.js`](h
 Returns null.
 
 ## get_root_stream
-undocumented
+Returns list of draft deviations in Sta.sh?
 
 ### Params
-* `offset`: string (e.g. "0")
-* `limit`: string (e.g. "15")
+* `offset`: string (e.g. "0" or "5")
+* `limit`: string (e.g. "15" or "360")
 * `filter`: string (e.g. "writer_sidebar", "" or null)
 
-Examples: `["0","0",null]`, `["0","15","writer_sidebar"]`
+Examples: `["0","0",null]`, `["0","15","writer_sidebar"]`, ["5","360",""]
 
 ## get_folder_as_stack_thumbs
 undocumented
@@ -86,19 +86,19 @@ undocumented
 * `position`
 
 ## get_folder_stream
-undocumented
+Returns list of draft deviations in a Sta.sh folder?
 
 ### Params
 * `current_folderid`: string (e.g. "7371145541314968")
-* _unknown_: string (e.g. "0")
 * `offset`: string (e.g. "0")
+* `limit`: string (e.g. "0")
 * `filter`: string (e.g. "")
-* `limit`: string (e.g. "120")
+* `browselimit`: string (e.g. "120")
 
 ### Response
 * `datex`: string (contains long html string)
 * `id`: number (e.g. 7371145541314968)
-* `name`: string (e.g. "Drafts")
+* `name`: string (e.g. "Drafts" or "Folder Name")
 * `offset`: number (e.g. "0")
 * `owner_avatar`: string (e.g. "https://a.deviantart.net/avatars/d/a/dadroid-bot.png?2")
 * `ownerid`: string (e.g. "37591934")
