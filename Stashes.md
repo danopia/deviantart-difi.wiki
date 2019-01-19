@@ -16,7 +16,7 @@ Returns list of draft deviations in Sta.sh?
 
 ### Params
 * `offset`: string (e.g. "0" or "5")
-* `limit`: string (e.g. "15" or "360")
+* `limit`: string (e.g. "15", "120" or "360")
 * `filter`: string (e.g. "writer_sidebar", "" or null)
 
 Examples: `["0","0",null]`, `["0","15","writer_sidebar"]`, ["5","360",""]
@@ -26,7 +26,7 @@ undocumented
 
 ### Params
 * `stashid`: string (e.g. "6566674588052091")
-* `traversal_offset`: string (e.g. "")
+* `traversal_offset`: string (e.g. "" or "25")
 
 ## move_into
 undocumented
