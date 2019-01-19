@@ -34,13 +34,16 @@ A list of all available **message type ids** is available in the [[Resource Type
 
 ## hide
 ### Usage
-* Called when choosing "hide" on a comment
+* Called when performing a "hide" action on a comment
 
 ### Params
-<!-- * `admin_id`: number (unsure?) -->
 * `comment_id`: number – This is the id to the comment to perform the action on.
-* `item_id`: number 
-* `type_id`: number
+* `item_id`: number (e.g. **1** for deviations)
+* `type_id`: number (e.g. deviation id)
+
+### Response
+* ga_role: string (e.g. "owner")
+* ga_type: string (e.g. "deviation")
 
 ## unhide
 ### Params
