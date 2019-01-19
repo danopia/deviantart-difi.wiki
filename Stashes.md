@@ -5,6 +5,9 @@ More information about this class can be obtained by studying the [`stash.js`](h
 ### Params
 * `deviationid`: string (e.g. "640985910")
 
+### Response
+Returns null.
+
 ## get_root_stream
 undocumented
 
@@ -84,7 +87,7 @@ undocumented
 
 ### Params
 * `current_folderid`: string (e.g. "7371145541314968")
-* unknown: string (e.g. "0")
+* _unknown_: string (e.g. "0")
 * `offset`: string (e.g. "0")
 * `filter`: string (e.g. "")
 * `limit`: string (e.g. "120")
