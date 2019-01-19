@@ -79,10 +79,10 @@ undocumented
 none
 
 ## get_skins
-undocumented
+Returns list of installed Skins for a any user.
 
 ### Usage
-* Called when accessing skins. Returns list of installed Skins for a any user.
+* Called when accessing skins.
 
 ### Params
 * `username`: string (e.g. "hq")
