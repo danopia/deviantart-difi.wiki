@@ -112,6 +112,9 @@ Returns null on success.
 ## ToggleComments
 Enables or disables comments for a deviation.
 
+### Usage
+* When editing a Deviation using the inline editor
+
 ### Params
 * `deviationid`: number
 * `enablecomments`: boolean
@@ -119,11 +122,23 @@ Enables or disables comments for a deviation.
 ### Response
 Returns null on success.
 
-## TogglePrints
-### Params
-Undocumented, but there are some
+On error:
+    - `error`: "You must be the deviation owner to toggle the comment preference"
 
-Example: `["629604259",false]`
+## TogglePrints
+Enables or disables the "Sell Prints" option in a Deviation
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number (e.g. 629604259)
+* `enableprints`: boolean (e.g. false)
+
+### Response
+* On success, _null_.
+* On fail:
+    - `error`: "You must be the deviation owner to toggle the prints preference"
 
 ## Unstore
 Unstores a deviation, restoring public view.
@@ -138,9 +153,12 @@ Returns null on success.
 ## UpdateShareMode
 Updates a deviation's share settings.
 
+### Usage
+* When editing a Deviation using the inline editor
+
 ### Params
 * `deviationid`: number
-* `sharemode`: number (TODO: 0, 1, 2)
+* `sharemode`: number (**0**: _TODO_, **1**: Show share buttons, **2**: Hide share buttons, **3**: Hide & require login to view)
 
 ### Response
 Returns null on success.
@@ -212,18 +230,43 @@ Called when accessing the Deviation's description in the "Edit Skin" box.
 ```
 
 ## UpdateTags
+Changes a Deviation's tags - more research needed
+
+### Usage
+* When saving a Deviation in the edit page
 
 ### Params
-Undocumented, but there are some
+* `deviation_id`: int (e.g. 629604259)
+* `tags`: string containing json-encoded array
+```json
+[
+    ["tag1", "typed"],
+    ["tag2", "typed"],
+    ["etc", "typed"],
+]
+```
 
-Example: `["629604259","[]"]`
+## UpdateContestId
+Changes a Deviation's Contest Id?
+
+### Usage
+* When saving a Deviation in the edit page
+
+### Params
+* `deviation_id`: int (e.g. 629604259)
+* `contest_id`: number (e.g. "0" for no contest?)
 
 ## UpdateCategoryId
+Assigns a Deviation with a category
+
+### Usage
+* When saving a Deviation in the edit page
 
 ### Params
-Undocumented, but there are some
+* `deviation_id`: int (e.g. 629604259)
+* `cat_id`: number (e.g. "1123")
 
-Example: `["629604259","1123"]
+**TODO:** How is cat_id calculated?
 
 ## UpdateDescription
 
@@ -232,7 +275,14 @@ Example: `["629604259","1123"]
 
 ### Params
 * `deviationid`: string (e.g. "571742073")
-* `new_content`: string (e.g. "new description")
+* `new_content`: string, accepts html (e.g. "new description")
+
+### Response
+* On success:
+    - `original`: string, contains the new description
+    - `description`: string, contains the new description
+* On error:
+    - `error`: You must be the Deviation owner to update the description
 
 ## UpdateTitle
 
@@ -250,26 +300,66 @@ undocumented
 undocumented
 
 ### Params
-* `deviationid`
+* `deviationid`: int
 * `assetid`
 
 ## add_attachment
 undocumented
 
+### Params
+* `deviationid`: int
+* `attachment_id`: int
+
 ## Resize
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviation_id`: number
+* `value`: ???
 
 ## save_gallery_destination
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## unsave_gallery_destination
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## save_group_destination
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviation_id`: number
+* `group_id`: number (e.g. "0")
+* `gallery_id`: ???
+
 ## unsave_group_destination
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## get_madefire_pages
 undocumented
@@ -286,29 +376,91 @@ undocumented
 ## UpdateKeywords
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## UpdateDownloadURL
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## UpdateLicenseType
-undocumented
+Changes a Deviation's license
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviation_id`: int
+* `license_type`: string (e.g. "by", "by-sa", "by-nd", "by-nc", "by-nc-sa", "by-nc-nd")
+    - **Creative Commons** enables `by`
+    - **Allow modifications** controls `sa` (share-alike) and `nd`
+    - **Allow commercial uses** disabled will result in `nc`
 
 ## UpdateRedrawDisplayAs
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## UpdatePremiumContentPrice
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## UpdatePremiumContentTerms
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## UpdateOauth2OriginalURLWhitelist
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## UpdateOauth2RedirectURIWhitelist
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## UpdateOauth2ClientType
 Somewhere in the process of publishing/submitting an Application.
+
+### Usage
+* When editing a Deviation using the inline editor
 
 ### Params
 * `submission id?` (i.e. "643564432")
@@ -317,38 +469,171 @@ Somewhere in the process of publishing/submitting an Application.
 ## UpdateOauth2UserAgreementURL
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## UpdateOauth2UserAgreementTitle
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
+## ToggleScraps
+undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## TogglePremiumContent
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## ToggleDownloadable
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## ToggleWatermark
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## ToggleCritique
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## ToggleMature
+Marks a Deviation as "Mature Content".
+
+### Usage
+* When selecting "Yes" or "No" on the Deviation edit page
+
+### Params
+* `deviationid`: int (e.g. 780240862)
+* `is_mature`: boolean (e.g. `true` for mature content)
+
+### Response
+* On success, returns null.
+* On error:
+    - `error`: "You must be the deviation owner to update the mature preferences"
+
+## ToggleMatureLocked
+Marks a Deviation as "Mature Content" permanently?
+
+**TODO:** What's the difference?
+
+### Usage
+Purpose unknown
+
+### Params
+* `deviationid`: int (e.g. 780240862)
+* `is_mature`: boolean (e.g. `true` for mature content)
+
+### Response
+* On success, returns null.
+* On error:
+    - `error`: "You must be the deviation owner to update the mature preferences"
+
+## save_subject_tags
+undocumented
+
+### Params
+* `deviationid`: int (e.g. 780240862)
+* `value`: string (e.g. `[]`)
+* `uses_autosave`: boolean (e.g. true)
+
+### Response
 undocumented
 
 ## ToggleJournalFeatured
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
+
 ## toggle_excluded_from_scrapbook
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## DeleteFullview
 undocumented
 
+## Usage
+Purpose unknown
+
+### Params
+* `deviationid`: number
+
 ## RenotifyDevwatch
-undocumented
+When this method is called, the owner's watchers will be notified of the Deviation update.
+
+The message center (i.e. notifications) of the watchers will display the Deviation with an "(updated)" message beneath the title.
+
+### Usage
+* On the Deviation edit page when "Notify your watchers" is checked
+
+### Params
+* `deviation_id`: number (e.g. 780240862)
+
+### Response
+* On success, returns _null_
+* On error:
+    - `error`: "You must be the deviation owner to update the original file"
 
 ## ToggleMatureOption
 undocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviation_id`: number
+* `option`: ???
+* `toggle`: ???
 
 ## UpdatePrints
 undocumented
@@ -358,6 +643,13 @@ undocumented
 
 ## UpdateOriginalText
 unocumented
+
+### Usage
+* When editing a Deviation using the inline editor
+
+### Params
+* `deviationid`: number
+* `value`: ???
 
 ## oembed
 undocumented
