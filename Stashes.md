@@ -2,6 +2,9 @@ More information about this class can be obtained by studying the [`stash.js`](h
 
 ## delete_deviation_from_stashes
 
+### Usage
+* When clicking "Delete" on a deviation in the Sta.sh
+
 ### Params
 * `deviationid`: string (e.g. "640985910")
 
