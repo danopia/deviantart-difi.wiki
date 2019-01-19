@@ -161,8 +161,30 @@ None
 undocumented
 
 ### Params
-* `deviationid`
-* `options`
+* `deviationid`: int (e.g. 780240862)
+* `options`: object
+```json
+{
+    "groups": {},
+    "generate_track_id": true,
+    "generate_track_type": "ga_submit_new",
+    "notify_devwatch": true,
+    "authoronly": false,
+    "image_size": "0",
+    "more_options": false,
+    "more_pubmods": false,
+    "remember_settings": false,
+    "agreements": {
+        "accept-submission-policy": true,
+        "accept-tos": true
+    },
+    "gallery": {},
+    "print": false,
+    "auto_print": true,
+    "application": false,
+    "contestid": "0"
+}
+```
 
 ## update_schedule
 undocumented
