@@ -54,6 +54,9 @@ Given license type in ('by', 'by-sa', 'by-nd', 'by-nc', 'by-nc-sa', 'by-nc-nd'),
 ## loadLicenseHelp
 Loads license help
 
+### Usage
+* When selecting a license in the Deviation edit page
+
 ### Params
 * `license_type`: string?
 
