@@ -16,12 +16,29 @@ More examples is available in the [[JS Access]] page.
 * **pushPost** is an alias of **`push`**`('post', ...)`
 * **pushPrivateGet** is an alias of **`push`**`('private', ...)`
 * **pushPublicGet** is an alias of **`push`**`('public', ...)`
+* **pushPublicStaticGet** is an alias of **`push`**`('static', ...)`
+* **setAnalogPayload** (_`key`_, _`value`_)
 * **send**
 
 ## Mechanism
 1. **`push()`** adds each called DiFi request to a queue buffer
 1. **`send()`** then executes the requests by creating a DiFi URL and gets the result
 3. The **callback** for each call on the queue is called with the results passed to it
+
+**NOTE:** The native DiFi object will _always_ use either `json` or `jsonp` to retrieve data.
+
+### POST
+`POST` is the most common method of DiFi communication, which is often used to perform actions, or to retrieve large requests.
+
+### Private GET
+This method is used to retrieve user-specific information via HTTP GET.
+
+### Public GET
+This method is used to retrieve public information that can be accessed without being logged-in via HTTP GET.
+
+### Static GET
+The `static` GET is the only DiFi method that uses `jsonp` format for data transmission.
+Unlike `private` and `public` GET methods, the `static` method will not use XMLHttpRequest (i.e. Ajax) to perform actions, instead it attaches a new `<script>` element to the document, which in turn will execute the internal `DiFi._callbackSI` callback.
 
 ## Examples
 
