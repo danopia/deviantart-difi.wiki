@@ -65,6 +65,8 @@ DiFi calls are sent to either: `/global/difi/` or `/global/difi.php`
 
 It is also possible to access DiFi via http://www.deviantart.com/global/difi.php with the same results.
 
+**NOTE:** The `jsonp` format only works on the `https://backend.deviantart.com/global/difi/` url.
+
 ### Method Calls `c[]`
 A list of DiFi call requests are sent in the `c[]` parameter, thus more than one call may be performed per HTTP request.
 
@@ -123,7 +125,25 @@ The second parameter in the url, `t`, is responsible for the response encoding.
 * **page** — gives you an HTML page with an JSON object encoded in it `REMOVED`
 * **default** — gives you a human-readable table which is only suitable for testing `REMOVED`
 
-The `jssi` which is also `REMOVED` would output wrapped in a call to `DiFi._callbackSI()`.
+The `jsonp` would output json wrapped in a call to `DiFi._callbackSI()` javascript.  
+(This historically used to be called `jssi`.)
+
+#### Callbacks with `jsonp`
+DiFi can also transmit data using the obscure JSON-P (i.e. JSON with padding) format, and it's mainly used in combination with the DiFi object's static method.
+
+The content returned with this format is Javascript code that's meant to be executed.  
+(As a security measure, you can only access "public" data using this format).
+
+To use the `jsonp` method, you need to further supply the following query parameters:
+- `callback`: e.g. `DiFi._callbackSI`
+- `extraarg`: e.g. `lookup`
+
+**Response:**
+```javascript
+DiFi._callbackSI( {"DiFi":{ . . . }, "<request_url_queries>" );
+```
+
+This format solely exists for historical purposes; and it is _not_ recommended to use it in order to retrieve data in modern applications.
 
 ### Userinfo Parameter `ui`
 The third parameter, dubbed **`ui`**, is often required for `POST` calls.
@@ -131,6 +151,27 @@ The third parameter, dubbed **`ui`**, is often required for `POST` calls.
 Sometimes, in a call this argument should be set in order for your call to work correctly. This is probably used to help prevent XSRF (Cross Site Request Forgery) as this has been a problem on deviantART in the past.
 
 The value of the `ui` parameter equals the value of `userinfo` cookie.
+
+### Optional Additional Parameters 
+DiFi calls can include two additional parameters that appear to be intended for debugging purposes.  
+You can safely omit these (in fact we recommend you to do so).
+
+#### `iid` i.e. LAVA clientside instanceid / last log id
+This value is equal to the `DaPx.last_logid`, which defined in any HTML page.  
+
+#### `mp` i.e. Prefix for returned Roses metadata
+This value seems to be an incremental number, that doesn't seem to control anything besides client-side caching.  
+
+#### `ap` i.e. AnalogPayload
+This value seems to be an additional static json-encoded parameter that is occasionally used.  
+The [native DiFi object](../DiFi-object) uses the `setAnalogPayload()` method to set a new payload.  
+
+This seems to be a legacy property, and it's unknown whether DeviantArt still uses this parameter.
+
+A list of all whitelisted keys is mentioned to be available in the following property:  
+```php
+Lib_DiFi_Common_Http_Request::$analog_keys_whitelist
+```
 
 ## HTTP Methods
 DiFi requests can be made with either `GET` or `POST` verbs.
