@@ -285,6 +285,7 @@ Assigns a Deviation with a category
     - `error`: You must be the Deviation owner to update the description
 
 ## UpdateTitle
+Changes a Deviation's title
 
 ### Usage
 * When editing the title field of a deviation.
@@ -368,7 +369,7 @@ undocumented
 * `deviationid`
 
 ## wantsComment
-`REMOVED`
+Purpose unknown
 
 ### Params
 * id?
