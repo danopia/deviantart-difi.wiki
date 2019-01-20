@@ -23,7 +23,7 @@ Here is a list of acronyms used in the DeviantArt ecosystem.
 - **DDT** – Devious Debugging Tool
     <br />DDT is a way to add debugging to your Javascript code that can be monitored at will by any developer. It acts as a proxy for the standard browser console. The library is open-source.
 - **ILE** – In-line editor
-    <br/> 
+    <br/>Also known as the Deviation submission page
 
 ## Chat
 - **dAmn** – deviantART messaging network
