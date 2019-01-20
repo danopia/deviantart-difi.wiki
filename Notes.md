@@ -63,7 +63,7 @@ Loads a Notes folder.
 * When loading the initial Notes screen.
 
 ### Params
-* `folderid`: number/string, i.e. `0` for spam, `1` for inbox, `2` for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
+* `folderid`: number/string, e.g. `0` for spam, `1` for inbox, `2` for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
 * `offset`: number, e.g. 0
 * `deselectnote`: boolean, e.g. true
 
@@ -84,9 +84,10 @@ Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead 
 
 ### JS example
 
-    DiFi.pushPost('Notes', 'display_folder', [1,i,true], function (C, B, F, D) {
-        if (B.response.status == 'SUCCESS') {
-            console.log(B.response.content.body);
+    var folder = 1, offset = 0;
+    DiFi.pushPost('Notes', 'display_folder', [folder,offset,true], function (success, data) {
+        if (data.response.status == 'SUCCESS') {
+            console.log(data.response.content.body);
         }
     });
     DiFi.send();
@@ -204,30 +205,32 @@ Mark notes as "unstarred".
 Returns the array of note IDs in `noteids` and the new starred count in `count`.
 
 ## updateWarningTemplate
+Purpose unknown
 
-## Params
-* `template_to_update` : string
-* `title` : string
-* `content` : string
+### Params
+* `template_to_update`: string
+* `title`: string
+* `content`: string
 
 ## issueWarning
+Purpose unknown
 
-## Params
-* `username` : string
-* `item_type` : number?
-* `item_id` : number
+### Params
+* `username`: string
+* `item_type`: number?
+* `item_id`: number
 * `admin_id`: number
 * `message`: string
 
 ## move_note
-Moves note
+Moves a note
 
 ### Params
 * `path`: string (folder?)
 * `messageid`: number
 
 ## delete_note
-Deletes note
+Deletes a note
 
 ### Params
 * `messageid`: number
@@ -257,29 +260,29 @@ undocumented
 Changes the **unread** value for notes.
 
 ### Params
-* `noteid`: string, i.e. `2087135593`
-* `is_unread`: boolean, false for not not read and true for read
+* `noteid`: string, e.g. `2087135593`
+* `is_unread`: boolean, i.e. false for not not read, true for read
 
 ### Response
-* `count`: ??? number, i.e. `7`.
+* `count`: ??? number, e.g. `7`.
 * `noteids`: array containing the note ids.
 
 ## change_starred
 Changes the **starred** value of a note.
 
 ### Params
-* `noteid`: string, i.e. `2087135593`
-* `is_starred`: boolean, false for not starred and true for starred
+* `noteid`: string, e.g. `2087135593`
+* `is_starred`: boolean, i.e. false for not starred, true for starred
 
 ### Response
-* `count`: ??? number, i.e. `28`.
+* `count`: ??? number, e.g. `28`.
 * `noteids`: array containing the note ids.
 
 ## report_as_spam
 Reports the note as spam. The spam flag cannot be removed even after the note is moved out of the spam folder, unless an administrator takes action.
 
 ### Params
-* `noteid`: array containing string, i.e. `[2087135593]`
+* `noteid`: array containing string, e.g. `[2087135593]`
 
 ### Response
 undocumented
