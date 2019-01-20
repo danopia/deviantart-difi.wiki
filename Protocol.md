@@ -156,9 +156,10 @@ The value of the `ui` parameter equals the value of `userinfo` cookie.
 DiFi calls can include two additional parameters that appear to be intended for debugging purposes.  
 You can safely omit these (in fact we recommend you to do so).
 
-### `ace`
+#### `ace` i.e. All callbacks are empty
 This value is seen to be set to `true` when there are no callbacks set.  
-Purpose unknown.
+**TODO:** This might signal the DiFi backend _not_ to set cookies?
+_Purpose unknown._
 
 #### `iid` i.e. LAVA clientside instanceid / last log id
 This value is equal to the `DaPx.last_logid`, which defined in any HTML page.  
