@@ -13,15 +13,18 @@ Creates a new folder for organizing notes.
 
 ## createWarningTemplate
 
+### Usage
+Purpose unknown
+
 ### Params
 * `note_title`: string
 * `note_content`: string
 
 ## delete
-Delete some notes.
+Delete one or more notes.
 
 ### Params
-* `noteids`: array of numbers.
+* `noteids`: array of numbers, e.g. `["2103797848", ""]`.
 
 ### Response
 Returns null on success.
@@ -45,12 +48,12 @@ undocumented
 Searches Notes for a certain word or attribute.
 
 ### Params
-* `query`: search text.
-* `from`: ??.
-* `to`: ??.
-* `folders`: ??.
+* `query`: string, search text (e.g. "foo")
+* `from`: array, containing usernames (e.g. `["spyed"]`)
+* `to`: array, containing matching recipients (e.g. `["jark"])
+* `folders`: array, containing matching folderids (e.g. ["106218"])
 * `statuses`: ??.
-* `offset`: ??.
+* `offset`: ??. e.g. 25
 
 ### Response
 Response is similar to `display_folder`.
@@ -61,11 +64,14 @@ Loads a Notes folder.
 ### Usage
 * When navigating Notes.
 * When loading the initial Notes screen.
+* When deleting a note, which causes the Notes to reload.
 
 ### Params
 * `folderid`: number/string, e.g. `0` for spam, `1` for inbox, `2` for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
 * `offset`: number, e.g. 0
 * `deselectnote`: boolean, e.g. true
+
+**TODO:** It is currently not known what purpose does `deselectnote` serve.
 
 ### Response
 Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead of `html`.
@@ -100,9 +106,22 @@ Returns the HTML view of a note.
 * `noteid`: number.
 
 ### Response
-Returns a two-field object: your provided `noteid` along with an HTML `body`.
+* On success, returns a two-field object:
+    - `noteid`: your request note id
+    - `body`: contains the HTML to view the note, e.g.:  
+        ```html
+        <div id="current-note"> . . . </div>
+        ```
 
-To scrape the title, parse for `span.mcb-title`; for the body, scrape `div.mcb-body wrap-text`; for the unformatted body, try `textarea.mcb-body`. `span.mcb-ts` has the time in it and `spam.mcb-whoicon` contains a link, icon, and name of the sender.
+        **Tip:** To scrape for content, parse for the following elements:
+        - **`span.mcb-title`**: note title
+        - **`div.mcb-body wrap-text`**: html body
+        - **`textarea.mcb-body`**: raw body
+        - **`span.mcb-ts`**: note time (_title_ has absolute time, _content_ had relative time)
+        - **`div.mcb-whoicon`**: contain's sender's username, avatar and profile link
+
+* On error:
+    - `error`: "Could not load the note"
 
 ## mark_as_read
 Mark notes as "read".
@@ -136,7 +155,7 @@ Returns an object with as a key for every folder involved, with the new message 
 No-operation call. Used to make sure the user can send a note before he goes through the trouble of typing it all out.
 
 ### Usage
-* Loaded with the "Send a Note" menu.
+* Called when the "Send a Note" menu is clicked (on a user profile).
 
 ### Params
 None.
@@ -179,12 +198,15 @@ Returns the `foldername` as well as a `folderid`.
 Saves a note in your drafts for later editing and sending.
 
 ### Params
-* `target`: string, user to address to
-* `note`: string
-* `???`: number (0)
+* `recipient`: string, user to address to
+* `subject`: string, the note's title
+* `body`: string, the content
+* `draftid`: number, **0** to create a new draft, or a given id to update an existing draft
 
 ### Response
-Returns the `noteid` and the new `count` of unread notes.
+* On success, returns the `noteid` and the new `count`:
+    - `count`: int, the number of new drafts
+    - `noteid`: int, either the new draft id, or the updated draft id
 
 ## star
 Mark notes as "starred".
@@ -242,10 +264,13 @@ Displays a note draft.
 * `messageid`: number
 
 ### Response
-* `messageid`: number
-* `subject`: string
-* `body`: string
-* `recipients`: array
+* On success:
+    - `noteid`: number
+    - `subject`: string
+    - `body`: string
+    - `recipients`: array containing usernames
+* On error:
+    - `error`: "Could not load the draft"
 
 ## display
 Displays a note
@@ -271,11 +296,11 @@ Changes the **unread** value for notes.
 Changes the **starred** value of a note.
 
 ### Params
-* `noteid`: string, e.g. `2087135593`
+* `noteid`: array containing ints, e.g. `["2087135593"]`
 * `is_starred`: boolean, i.e. false for not starred, true for starred
 
 ### Response
-* `count`: ??? number, e.g. `28`.
+* `count`: number, the amount of new starred notes, e.g. `28`.
 * `noteids`: array containing the note ids.
 
 ## report_as_spam
