@@ -165,13 +165,31 @@ Used to +devWATCH a user from the Deviations page
 * `currentPage` : id (i.e. "0", "1", "2" ... for the next n*100 watches)
 
 ## getFriendsForLetter
+This method is used to to autocomplete usernames.
+
+It seems that only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
 
 ### Usage
-* When mentioning a Deviant with @, this is called to autocomplete. It seems like only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
+* When mentioning a Deviant with @
+* On the Notes search tool
 
 ### Params
 * `initial_letter`: string
 * `letters_fetched`: int (or 0)
+
+### Response
+* `friends`: An array containing the following objects:
+    - `friendid`: int, the deviant id of the friend
+    - `groupid`: int, the shared group id
+    - `attributes`: int, the "watch" flags (according to the setAttributes)
+    - `username`: string
+    - `avatar`: string, the url of friend's profile image
+    - `realname`: string
+    - `symbol`: string
+    - `usericon`: int
+* `has_more`: boolean (e.g. `false)
+
+Similar to the `getFriendsMenu` response
 
 ## unsuggest
 
