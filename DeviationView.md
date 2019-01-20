@@ -68,7 +68,6 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
 
 ### Usage
 * Get a list of groups a deviation is submitted to
-* to replicate you can use a GET-request
 
 ### Params
 * `deviationid`: number
@@ -95,18 +94,23 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
 ## create_from_text_and_edit
 ### Params
 Undocumented, but there are some
+* `text`: string
+* `folder_name`: string
+* `category`: string
 Example: `["example Literature Deviation text submitted by user","Saved Submissions",""]`
 
 ## getBlankInlineEditor
-### Usage
 Returns the Submit page HTML?
+### Usage
 ### Params
 None
+### Response
+Returns a [[Dialog]]-like object. 
 
 ## getILEPiecesWithDefaults
 undocumented
 ### Params
-* id
+* `deviationid`: number
 * string
 * boolean
 
