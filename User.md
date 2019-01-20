@@ -227,12 +227,25 @@ undocumented
 undocumented
 
 ## getDetailsByUsername
-
-### Usage
 Returns formatted user name and a link to the avatar.
 
+### Usage
+* Seen in combination with the auto-complete.
+
 ### Params
-* string/array
+* `userget`: array containing usernames
+
+### Response
+An associative object, e.g.:
+```json
+{
+    "DRSDavidSoft": {
+        "username": "spyed",
+        "link": "<span class=\"username-with-symbol u\"><a class=\"u admin username\" href=\"https://spyed.deviantart.com/\">spyed</a><span class=\"user-symbol admin\" data-quicktip-text=\"DeviantArt Staff\" data-show-tooltip=\"1\" data-gruser-type=\"admin\"></span></span>",
+        "avatar": "https://a.deviantart.net/avatars/s/p/spyed.gif"
+    }
+}
+```
 
 ## getSymbolsModal
 
