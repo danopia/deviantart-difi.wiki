@@ -163,15 +163,18 @@ _Purpose unknown._
 
 #### `iid` i.e. LAVA clientside instanceid / last log id
 This value is equal to the `DaPx.last_logid`, which defined in any HTML page.  
+Seems to be debugging-related.
 
 #### `mp` i.e. Prefix for returned Roses metadata
 This value seems to be an incremental number, that doesn't seem to control anything besides client-side caching.  
+With each new DiFi request, the `mp` value is incremented.
 
 #### `ap` i.e. AnalogPayload
 This value seems to be an additional static json-encoded parameter that is occasionally used.  
 The [native DiFi object](../DiFi-object) uses the `setAnalogPayload()` method to set a new payload.  
 
 This seems to be a legacy property, and it's unknown whether DeviantArt still uses this parameter.
+**Example:** `{"content_source":"MC_deviation_stack"}` which signals the MessageCenter class that the `trashes_message` method was called from a "deviation stack".  _Purpose is unknown._  
 
 A list of all whitelisted keys is mentioned to be available in the following property:  
 ```php
