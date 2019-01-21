@@ -115,6 +115,8 @@ Removes messages from the notification system.
 ### Paths
 The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe offset?
 
+The first parameter `id` seems to be constant in every query.
+
 * "id:[msgclass]:**???**:[messageid]"
   * "id:correspondence:**3**:[id]" points to an individual correspondence [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
     * "id:correspondence:**5**:[id]" (TODO: WTF is 5?)
@@ -131,7 +133,7 @@ The `messagepath` parameter can reference a bunch of different things. I'm not s
   * "uq:fb_comments:typeid=4,itemid=16020530" points to every comment on a certain profile (or any object, the 4 is object type, see [[Comments]] for more)
 
 The third parameter (marked as **`???`**) could be:
-- **1** for ???
+- **1** for posted deviations
 - **3** for pending correspondence or group join request
 - **5** for either accepted or expired correspondence
 - **17** for accepted votes in group folder
