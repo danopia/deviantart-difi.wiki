@@ -112,12 +112,20 @@ Removes a friend from watch but keeps messages in center?
 * `unwatch_bit`: string (what to unwatch e.g. devwatch&tg=polls)
 
 ## removeAllMessages
-Removes all messages by a user?
+Removes all messages by a watched user from the Message Center (i.e. notifications)
+
+### Usage
+* When clicking "Remove all [message types] from [username]" in the Message Center's drop-down menu
 
 ### Params
 * `username`: string
-* `query`: string (what to unwatch e.g. devwatch&tg=polls)
-* `filter`: string (purpose unknown as of yet)
+* `query`: string, what to unwatch (e.g. `devwatch&tg=polls` or simply 16)
+* `filter`: string, purpose unknown as of yet (e.g. "")
+
+Refer to [[MessageCenter]] for more information.
+
+### Response
+Returns null on success.
 
 ## getFriendsCount
 Removes all messages by a user?
