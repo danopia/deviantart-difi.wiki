@@ -115,7 +115,7 @@ Removes messages from the notification system.
 ### Paths
 The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe offset?
 
-The first parameter `id` seems to be constant in every query.
+The first parameter (i.e. `id`) seems to be constant in every query.
 
 * "id:[msgclass]:**???**:[messageid]"
   * "id:correspondence:**3**:[id]" points to an individual correspondence [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
@@ -138,7 +138,7 @@ The third parameter (marked as **`???`**) could be:
 - **5** for either accepted or expired correspondence
 - **17** for accepted votes in group folder
 
-**NOTE:** Further discussion about this mysterious number is available [here](http://fav.me/d6bs1y6).
+**NOTE:** Further discussion about this mysterious number is made [here](http://fav.me/d6bs1y6).
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
