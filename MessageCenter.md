@@ -113,24 +113,26 @@ Removes messages from the notification system.
 * When selecting "Remove from Notifications" on a message center stack deviation view.
 
 ### Params
-* `userid`: number (i.e. 17054129)
-* `messagepath`: string (i.e. "id:devwatch:3:195947827"; see the Paths subsection)
+* `userid`: number (e.g. 17054129)
+* `messagepath`: string (e.g. "id:devwatch:3:195947827"; see the Paths subsection)
 
 ### Paths
-The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe denoting type of `msgid`?
+The `messagepath` parameter can reference a bunch of different things.
 
 The first parameter (e.g. `id` or `uq`) seems to denote how a message is selected, and is constant in every query.
 
-* "id:[msgclass]:**???**:[messageid]"
-  * "id:correspondence:**3**:[id]" points to an individual correspondence [id]. (TODO: WTF is 3?)
-    * "id:correspondence:**5**:[id]" (TODO: WTF is 5?)
-  * "id:devwatch:**3**:[id]" points to an individual new deviation [id]. (TODO: WTF is 3?)
-  * "id:bulletins:**1**:[id]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
+It appears that the number after `[msgclass]` is for denoting type of `msgid`.
+
+* "id:[msgclass]:[**???**:msgid]"
+  * "id:correspondence:[**3**:msgid]" points to an individual correspondence [id]. (TODO: WTF is 3?)
+    * "id:correspondence:[**5**:msgid]" (TODO: WTF is 5?)
+  * "id:devwatch:[**3**:msgid]" points to an individual new deviation [id]. (TODO: WTF is 3?)
+  * "id:bulletins:[**1**:msgid]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
   * "id:fb_replies:[msgid]" points to an individual reply [msgid].
-  * "id:fb_activity:1:0:[id]:**0**" points to an activity notification [id] of a new watcher. TODO: WTF is the last number?
-    * "id:fb_activity:[msgid]", where [msgid] starts with 2, points to a favoriting.
-    * "id:fb_activity:[msgid]", where [msgid] starts with 3, points to art being added to a collection.
-    * "id:fb_activity:17:3712779:[id]:**5**" points to when you got a llama (17 means resource, 3712779 means llama badge) TODO: WTF is the last number?
+  * "id:fb_activity:1:0:[id]:**0**" points to an activity notification [id] of a new watcher. (TODO: WTF is the last number?)
+    * "id:fb_activity:[**2**:msgid]", where [msgid] starts with 2, points to a favouriting.
+    * "id:fb_activity:[**3**:msgid]", where [msgid] starts with 3, points to art being added to a collection.
+    * "id:fb_activity:17:3712779:[msgid]:**5**" points to when you got a llama (17 means resource, 3712779 means llama badge) TODO: WTF is the last number?
   * "id:fb_comments:[msgid]" points to an individual comment [msgid].
 * "uq:[msgclass]:[subset]"
   * "uq:devwatch:tg=[msgtype],sender=[whoid]" points to every [msgtype] which belongs to (is sent by) [whoid]. Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
@@ -167,7 +169,7 @@ The unknown parameter (marked as **`???`**) could be:
 - **3** for pending correspondence or group join request
 - **5** for either accepted or expired correspondence
 - **6** for site notices
-- **17** for accepted votes in group folder
+- **17** for resources, e.g. accepted votes in group folder
 
 **NOTE:** Further discussion about this mysterious number is made [here](http://fav.me/d6bs1y6).
 
