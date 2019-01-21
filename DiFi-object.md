@@ -17,7 +17,7 @@ More examples is available in the [[JS Access]] page.
 * **pushPrivateGet** is an alias of **`push`**`('private', ...)`
 * **pushPublicGet** is an alias of **`push`**`('public', ...)`
 * **pushPublicStaticGet** is an alias of **`push`**`('static', ...)`
-* **setAnalogPayload** (_`key`_, _`value`_)
+* **setAnalogPayload** (_`key`_, _`value`_) – sets the `ap` parameter (refer to [[Protocol#Optional-Additional-Parameters]])
 * **send**
 
 ## Mechanism
