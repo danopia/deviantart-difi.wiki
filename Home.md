@@ -40,8 +40,8 @@ The easiest way to divide the docs up is by objects:
 * [[BPPMsgModules]]: Voting on group stuff?
 * [[Cart]]: Shopping cart.
 * [[CategoriesContests]]: Access information for the contest categories.
-* [[CommentAttributes]]: Managing comments.
 * [[Comments]]: Previewing and posting comments.
+  * [[CommentAttributes]]: Managing comments.
 * [[Critique]]: Critique box.
 * [[CSS]]: Managing skins.
 * [[DAChat]]: Provides chat information.
