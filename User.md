@@ -224,7 +224,13 @@ undocumented
 * `deviationid`
 
 ## pauseDownloadAd
-undocumented
+Purpose Unknown
+
+### Usage
+* When an advert has finished downloading?
+
+### Params
+None
 
 ## getDetailsByUsername
 Returns formatted user name and a link to the avatar.
@@ -239,7 +245,7 @@ Returns formatted user name and a link to the avatar.
 An associative object, e.g.:
 ```json
 {
-    "DRSDavidSoft": {
+    "spyed": {
         "username": "spyed",
         "link": "<span class=\"username-with-symbol u\"><a class=\"u admin username\" href=\"https://spyed.deviantart.com/\">spyed</a><span class=\"user-symbol admin\" data-quicktip-text=\"DeviantArt Staff\" data-show-tooltip=\"1\" data-gruser-type=\"admin\"></span></span>",
         "avatar": "https://a.deviantart.net/avatars/s/p/spyed.gif"
@@ -255,27 +261,39 @@ Returns HTML with a list and explanation of all membership levels, with your own
 ### Params
 None
 
+### Response
+Returns a [[Dialog]] object.
+
 ## setBrowseSidebarState
 
 ### Usage
 Hides/shows left sidebar on http://www.deviantart.com/browse/all/
 
 ### Params
-* boolean
+* `closed`: boolean
 
 ## verifyMe
+Checks if the user has verified their email address
 
 ### Usage
-Returned 1 on success. Login check, maybe?
+* Seen on the `VerifyModal`.
 
 ### Params
 None
+
+### Response
+Returns `true` if the user is verified. Otherwise, returns `false`.
 
 ## getVerifyModal
-undocumented
+Returns the `VerifyModal` and the verify ribbon bar.
 
 ### Params
 None
+
+### Response
+* On success, returns a [Dialog]-like object.
+* On error:
+    `error`: "Verification is unnecessary"
 
 ## openAgeGate
 Age validation when viewing a mature Deviation as an unregistered user.
@@ -284,6 +302,7 @@ Age validation when viewing a mature Deviation as an unregistered user.
 * year?
 * month?
 * day?
+* `deviationid`
 
 ## closeAgeGate
 undocumented
@@ -310,12 +329,20 @@ undocumented
 * `newbie_username`
 
 ## whoami
+Returns very basic user information (username, symbol, usericon, usericonurl, is_test_group)
 
 ### Usage
-For the commission widget? Returns very basic user information (username, symbol, usericon, usericonurl, is_test_group)
+* For the commission widget?
 
 ### Params
 None
+
+### Response
+* `username`
+* `symbol`
+* `usericon`
+* `usericonurl`
+* `is_test_group`
 
 ## price
 For the commission widget?
@@ -327,13 +354,19 @@ For the commission widget?
 * [string]
 
 ## setDefaultUnits
+Changes the default units of a user between metric and imperial.
+
+### Usage
 undocumented
 
 ### Params
-* `unitid`
+* `unitid`: number (e.g. **0** for metric, **1** for imperial)
+
+### Response
+Returns null on success.
 
 ## setDefaultCurrency
-undocumented
+Changes a user's default currency
 
 ### Params
 * `currency`
@@ -351,7 +384,7 @@ Doesn't seem to work any more.
 * `type`
 * `content`
 * `desc`
-* `window.location.href`
+* `url` i.e. window.location.href
 
 ## damntoken
 undocumented
@@ -363,7 +396,7 @@ Returns address to the user icon.
 Encountered when trying to find a Deviant for the "Give one, get one" action in the Notifications.
 
 ### Params
-* `username`:string 
+* `username`: string 
 
 ## joinModalCanceled
 undocumented
