@@ -1,6 +1,9 @@
-> ### More Information
-> The methods described here can be reverse-engineered by the analyzing the source-code presented in `deviant3.js` found [here](https://web.archive.org/web/20181206002611/https://s.deviantart.net/css/deviant3.js)
-> (Hit Ctrl+F and Find `MessageCenter`) and also in [messagebox.js](https://web.archive.org/web/20181206002507/http://s.deviantart.com/styles/jms/pages/messagebox.js), [feed.js](https://web.archive.org/web/20181206002524/http://st.deviantart.net/css/feed.js) and [deviant3.js](https://web.archive.org/web/20181206002548/http://st.deviantart.net/css/deviant3.js).
+This class interacts with the messages in the Message Center (i.e. notifications).
+
+The methods described here can be reverse-engineered by the analyzing the source-code presented in the following files:  
+- [`messagebox.js`](https://web.archive.org/web/20181206002507/http://s.deviantart.com/styles/jms/pages/messagebox.js)
+- [`feed.js`](https://web.archive.org/web/20181206002524/http://st.deviantart.net/css/feed.js)
+- [`deviant3.js`](https://web.archive.org/web/20181206002548/http://st.deviantart.net/css/deviant3.js)
 
 ## get_views
 Used to load subpages in the Messaging system.
@@ -105,22 +108,23 @@ Returns `null` on success.
 Removes messages from the notification system.
 
 ### Usage
-* Called when clicking the red X on a message.
-* Called when using Delete All.
+* When clicking the red X on a message.
+* When using Delete All.
+* When selecting "Remove from Notifications" on a message center stack deviation view.
 
 ### Params
 * `userid`: number (i.e. 17054129)
 * `messagepath`: string (i.e. "id:devwatch:3:195947827"; see the Paths subsection)
 
 ### Paths
-The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe offset?
+The `messagepath` parameter can reference a bunch of different things. I'm not sure what the number after "devwatch" or other "id" msgclasses is for, maybe denoting type of `msgid`?
 
-The first parameter (i.e. `id`) seems to be constant in every query.
+The first parameter (e.g. `id` or `uq`) seems to denote how a message is selected, and is constant in every query.
 
 * "id:[msgclass]:**???**:[messageid]"
-  * "id:correspondence:**3**:[id]" points to an individual correspondence [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
+  * "id:correspondence:**3**:[id]" points to an individual correspondence [id]. (TODO: WTF is 3?)
     * "id:correspondence:**5**:[id]" (TODO: WTF is 5?)
-  * "id:devwatch:**3**:[id]" points to an individual new deviation [id] in [[DeviantWATCH]]. (TODO: WTF is 3?)
+  * "id:devwatch:**3**:[id]" points to an individual new deviation [id]. (TODO: WTF is 3?)
   * "id:bulletins:**1**:[id]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
   * "id:fb_replies:[msgid]" points to an individual reply [msgid].
   * "id:fb_activity:1:0:[id]:**0**" points to an activity notification [id] of a new watcher. TODO: WTF is the last number?
@@ -132,10 +136,37 @@ The first parameter (i.e. `id`) seems to be constant in every query.
   * "uq:devwatch:tg=[msgtype],sender=[whoid]" points to every [msgtype] which belongs to (is sent by) [whoid]. Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
   * "uq:fb_comments:typeid=4,itemid=16020530" points to every comment on a certain profile (or any object, the 4 is object type, see [[Comments]] for more)
 
-The third parameter (marked as **`???`**) could be:
+The `[msgclass]` could be:
+- **notices**
+- **devwatch**
+- **fb_mentions**
+- **fb_comments**
+- **fb_replies**
+- **fb_activity**
+- **devwatch_gallection_summaries**
+
+The `[subset]` parameters could contain:
+- `sender`
+- `typeid`
+- `itemid`
+- `parentid`
+- `type`
+- `resourceid`
+
+Possible `tg`s are:
+- `critiques`
+- `forums`
+- `status`
+- `deviations`
+- `journals`
+- `polls`
+- `activities`
+
+The unknown parameter (marked as **`???`**) could be:
 - **1** for posted deviations
 - **3** for pending correspondence or group join request
 - **5** for either accepted or expired correspondence
+- **6** for site notices
 - **17** for accepted votes in group folder
 
 **NOTE:** Further discussion about this mysterious number is made [here](http://fav.me/d6bs1y6).
@@ -176,7 +207,7 @@ Removes messages from the notifications.
 * `message_id`: messages id
 
 ## get_folders
-Get a list of all custom `folderid`s in the Notifications for a logged-in user.
+Get a list of all custom `folderid`s in the Notifications for a logged-in user.  
 This includes (as could be found out so far, in this order):
 * custom folders
 * the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
