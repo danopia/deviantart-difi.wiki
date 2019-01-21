@@ -141,9 +141,9 @@ Returns the list of gallections for a user.
 * `userid`: number
 
 ### Response
-An array containing user gallections, e.g.: `[ {...}, {...}, {...} ]`.
-
-
+* On success, an array containing user gallections,
+  e.g.: `[ {...}, {...}, {...} ]`.  
+```json
     "galleryid": <id>,
     "type": 21,
     "position": 0,
@@ -182,6 +182,10 @@ An array containing user gallections, e.g.: `[ {...}, {...}, {...} ]`.
         [1, <id>, ". . . ."],
         [1, <id>, ". . . ."]
     ]
+```
+
+* On error:
+    - `error`: "Not a valid user"
 
 ## toggle_watch
 
