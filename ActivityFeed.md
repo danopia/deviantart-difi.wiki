@@ -6,12 +6,13 @@ More information about this class can be obtained by studying the [`feed.js`](ht
 
 ### Usage
 * When posting a new Status Update from the profile.
+* When sharing an existing Status Update with additional message.
 
 ### Params
-* `submit_content`
-* `attachment_type`
-* `attachment_id`
-* `attachment_parent`
+* `submit_content`: string, the new content
+* `attachment_type`: number, **1** if sharing an existing Status Message
+* `attachment_id`: string (e.g. "Username:[id]")
+* `attachment_parent`: string (e.g. "")
 
 ### Response
 undocumented
@@ -64,7 +65,7 @@ undocumented
 ## get_new_form
 
 ### Usage
-* Making sharing a Status on Watch feed?
+* When clicked on "Share" button on a Status Update in Watch feed
 
 ### Params
 None
