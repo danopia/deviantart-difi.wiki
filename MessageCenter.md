@@ -12,7 +12,7 @@ Used to load subpages in the Messaging system.
 * Called when entering "stacks" in the UI.
 
 ### Params
-* `folderid`: number (i.e. 17054129, see get_folders and get_inbox below)
+* `folderid`: number (e.g. 17054129, see get_folders and get_inbox methods below)
 * `messagepath`: string (In `fb_...`, the 'fb' stands for 'feedback'.)
   * "[type]:[msgclass]:[offset]:[length]:[order]:[subset]"
   * "oq:fb_replies:0:20:f:parentid=1862342393" refers to replies to a certain comment.
@@ -231,19 +231,25 @@ Returns a simple string, i.e. `"trashed"` on success.
 				
 
 ## move_messages
-Moves messages to a folder?
+Moves messages to a custom folder
 
 ### Params
-* `path`: string (folder?)
-* `devid`: number
-* `query`: query string
+* `new_folderid`: int, the destination folder id (e.g. 87642457)
+* `old_folderid`: int, the source folder id (e.g. 87642457)
+* `query`: query string (refer to "Paths" subsection of the "trash_messages" method)
+
+See get_folders and get_inbox methods for the `folder_id` parameters.
+
+
 
 ## move_message
 Moves messages to a folder?
 
+**TODO:**: Why separate methods that seem to do the same thing?
+
 ### Params
-* `path`: string (folder?)
-* `devid`: number
+* `new_folderid`: int, the destination folder id (e.g. 87642457)
+* `old_folderid`: int, the source folder id (e.g. 87642457)
 * `message_id`: messages id
 
 ## trash_message
@@ -272,32 +278,51 @@ An array containing the following object for each folder:
 * `title`: string (e.g. "My Folder") – will be omitted for the inbox
 
 ## create_folder
-Creates a folder, if name not set, defaults to Devious Folder
+Creates a folder for organizing notifications
+
+### Usage
+* When clicking on the "New Folder" item in the Message Center
+* When drag-and-dropping a message on the "New Folder" item in the Message Center
 
 ### Params
-* `foldername`: string
+* `foldername`: string, e.g. "Devious Folder"
+
+If name is not set, defaults to "Devious Folder".
+
+### Response
+* `folderid`: number, an id that is assigned to the new folder.
+* `is_inblox`: boolean, should always be `false`
+* `title`: string, the name of the folder.
 
 ## delete_folder
-Deletes a folder
+Deletes a custom folder, along with all the messages in it.
+
+**WARNING:** This method will _trash_ any messages inside the called folder, so be careful!
+
+### Usage
+* When clicking on "Delete Folder" in the Message Center
 
 ### Params
 * `folderid`: number
 
 ### Response
-* `status`: 'SUCCESS'
-* `content`: null
+On success, returns null.
 
 ## rename_folder
-Renames a folder
+Renames a custom folder
 
-## Params
-* `folderid`: string ??
-* `new_name`: string
+### Params
+* `folderid`: int, the id of custom folder
+* `new_name`: string, the new folder name (e.g. "Awesome stuff")
+
+### Response
+Returns null on success
 
 ## get_inbox
+Returns the `folderid` of the main inbox.  Very useful!
 
 ### Usage
-Returns the `folderid` of the main inbox.  Very useful!
+undocumented
 
 ### Params
 None
@@ -307,9 +332,10 @@ None
 * `is_inbox`: boolean (e.g. `true`) – this should never be `false`.
 
 ## get_counts
+Returns only the number (for the type) of messages.  Very useful!
 
 ### Usage
-Returns only the number (for the type) of messages.  Very useful!
+undocumented
 
 ### Params
 * `folderid`
@@ -326,3 +352,6 @@ See [[Notes#placebo_call]].
 
 ### Params
 None
+
+### Response
+Returns null on success.
