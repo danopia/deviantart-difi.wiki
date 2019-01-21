@@ -48,7 +48,7 @@ Returns an array of friends, containing the username of a friend (`username`), t
 - `"usericon"` types are denoted by integers; `0` = none (using default); `1` = GIF; `2` = JPG; `3` = PNG.
 - An avatar url looks like this: `http://a.deviantart.com/avatars/e/t/etamart.png`<br />when no avatar is set, default is used: `http://a.deviantart.com/avatars/default.gif`
 
-### JS example
+### Javascript example
 
     GM_xmlhttpRequest({
         method: 'GET',
@@ -115,53 +115,77 @@ Removes a friend from watch but keeps messages in center?
 Removes all messages by a watched user from the Message Center (i.e. notifications)
 
 ### Usage
-* When clicking "Remove all [message types] from [username]" in the Message Center's drop-down menu
+* When clicking "Remove all [message types] from [username]" in the [[MessageCenter]]'s drop-down menu
 
 ### Params
 * `username`: string
-* `query`: string, what to unwatch (e.g. `devwatch&tg=polls` or simply 16)
+* `query`: string, what to unwatch (e.g. `devwatch&tg=critiques` or simply `16`)
 * `filter`: string, purpose unknown as of yet (e.g. "")
+
+### Queries
+Possible `query`s (i.e. a watch flag, or a message type) are:
+
+| Name                               | Message Type `devwatch&tg=`   | Flag Bit  | Constant                |
+| ---------------------------------- | :---------------------------- | --------: | :---------------------- |
+| Deviations                         | `deviations`                  |       `2` | `FRIEND_META_DEVS `     |
+| Scraps                             | _depends_                     |       `4` | `FRIEND_META_SCRAPS`    |
+| Journals, Polls and status updates | `journals`, `polls`, `status` |       `8` | `FRIEND_META_JOURNALS`  |
+| Critiques                          | `critiques`                   |      `16` | `FRIEND_META_CRITIQUES` |
+| Miscellaneous activity             | `activities`                  |      `32` | `FRIEND_META_ACTIVITY`  |
+| Forum Threads                      | `forums`                      |      `64` | `FRIEND_META_FORUMS`    |
 
 Refer to [[MessageCenter]] for more information.
 
 ### Response
 Returns null on success.
 
-## getFriendsCount
-Removes all messages by a user?
-
-### Params
-* None
-
-### Response
-Count of friends
-
 ## addFriend
-Used to +devWATCH a user from the Deviations page
+`REMOVED` Used to +devWATCH a user from the Deviations page
 
 ### Usage
-* Called after +faving several deviations
-* It used to appear in the modals that appeared after you +faved several Deviations by an artist you weren't yet watching yet
+* After +faving several Deviations from an artist (that you weren't watching yet),  
+  a modal used to appear that would call this method.
 
 ### Params
 * `username`: string (the person you watch)
 * `???`: integer (e.g. 0)
 
 ## addFriendGetAttributes
+Adds a username to the watched users
 
 ### Usage
-* Called when editing the watch settings on a user's page or watching a user using the one-click button
+* Called when watching a user using the one-click button
+* Called when editing the watch settings on a user's page
 
 ### Params
 * `username`: string (the person you watch)
-* `???`: string (e.g. "devwatch-editor" for one-click button)
+* `???`: string (e.g. "watch", "deviation", or "devwatch-editor" for one-click button)
+
+The second parameter presumably denotes the _source_ of watch.
+
+### Response
+* `attributes`: int, the watch flag bits (e.g. 11)
+* `groupid`: number (e.g. 0)
+* `lists`: array (e.g. [])
+* `realname`: string (e.g. "Foo bar")
+* `was_watching`: boolean (e.g. false)
 
 ## removeFriend
+Unwatches the given username
+
+### Params
+* `username`: string
+
+### Response
+Returns null on success.
 
 ## removeWatchAndFriend
 
 ### Params
-* `username` :string
+* `username`: string
+
+### Response
+Returns null on success.
 
 ## getFriendsList
 
@@ -200,9 +224,10 @@ It seems that only the most relevant Deviants that begin with the letter are sho
 Similar to the `getFriendsMenu` response
 
 ## unsuggest
+Deletes watch suggestion? 
 
 ### Usage
-* Deletes watch suggestion? Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
+* Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
 
 ### Params
 * id
@@ -238,6 +263,9 @@ None
 
 ## addToGroup
 
+### Usage
+undocumented
+
 ### Params
 * `friendid`: string (i.e. "37591934")
 * `gid` (groupid) string (i.e. "0" for ungrouped, or "1836667" for the group id.)
@@ -261,12 +289,16 @@ Getting friends in a group of friends?
 * `groupid`
 
 ## getFriendsCount
+Returns the number of watched users?
 
 ### Usage
 Returns number of watches/friends.  Very useful!
 
 ### Params
 None
+
+### Response
+Count of friends
 
 ## getAlphaGroupOffset
 undocumented
