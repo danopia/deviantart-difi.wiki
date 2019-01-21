@@ -50,11 +50,12 @@ Returns an array of friends, containing the username of a friend (`username`), t
 
 ### Javascript example
 
+    var offset = 0;
     GM_xmlhttpRequest({
         method: 'GET',
-        url: "http://www.deviantart.com/global/difi.php?c[]=Friends;getFriendsMenu;0,"+offset+"&t=xml&t=json",
+        url: "http://www.deviantart.com/global/difi.php?c[]=Friends;getFriendsMenu;0,"+offset+"&t=json",
         onload: function (responseDetails) {
-            var data=JSON.parse("("+responseDetails.responseText+")");
+            var data = JSON.parse("("+responseDetails.responseText+")");
             console.log(data);	
         },
         onerror:function(data){
@@ -70,14 +71,14 @@ Updates a DeviantWATCH friendship's flags.
 * Called after modifying the watch items of a friendship window.
 
 ### Params
-* `deviant`: string (i.e. "FlameShuken")
-* `flags`: number (i.e. 15 or 241)
+* `deviant`: string (e.g. "DRSDavidSoft")
+* `flags`: number (e.g. 15 or 241)
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
 
 ### Flags
-The `flags` parameter is calculated by applying the bitwise OR operator to the `v` attribute of each checkbox depending on the condition of the `checked` state.
+The `flags` parameter is calculated by applying the bitwise _OR_ operator to the `v` attribute of each checkbox depending on the condition of the `checked` state.
 
 | Checkbox                           | Value | Condition      |
 | ---------------------------------- | ----: | -------------: |
@@ -101,14 +102,14 @@ The `flags` parameter is calculated by applying the bitwise OR operator to the `
 Removes a friend from the watch list.
 
 ### Params
-* `username`: string
+* `username`: string (e.g. "spyed")
 * `unwatch_bit`: string (what to unwatch e.g. `devwatch&tg=polls`)
 
 ## removeWatchKeepMessages
 Removes a friend from watch but keeps messages in center?
 
 ### Params
-* `username`: string
+* `username`: string (e.g. "spyed")
 * `unwatch_bit`: string (what to unwatch e.g. devwatch&tg=polls)
 
 ## removeAllMessages
@@ -118,7 +119,7 @@ Removes all messages by a watched user from the Message Center (i.e. notificatio
 * When clicking "Remove all [message types] from [username]" in the [[MessageCenter]]'s drop-down menu
 
 ### Params
-* `username`: string
+* `username`: string (e.g. "spyed")
 * `query`: string, what to unwatch (e.g. `devwatch&tg=critiques` or simply `16`)
 * `filter`: string, purpose unknown as of yet (e.g. "")
 
@@ -147,7 +148,7 @@ Returns null on success.
   a modal used to appear that would call this method.
 
 ### Params
-* `username`: string (the person you watch)
+* `username`: string, the person you watch
 * `???`: integer (e.g. 0)
 
 ## addFriendGetAttributes
@@ -158,7 +159,7 @@ Adds a username to the watched users
 * Called when editing the watch settings on a user's page
 
 ### Params
-* `username`: string (the person you watch)
+* `username`: string, the person you watch
 * `???`: string (e.g. "watch", "deviation", or "devwatch-editor" for one-click button)
 
 The second parameter presumably denotes the _source_ of watch.
@@ -194,7 +195,7 @@ Returns null on success.
 
 ### Params
 * `grouped`: boolean (i.e. true or false, true seems to expand `groupname`)
-* `currentPage` : id (i.e. "0", "1", "2" ... for the next n*100 watches)
+* `currentPage`: id (i.e. "0", "1", "2" ... for the next n*100 watches)
 
 ## getFriendsForLetter
 This method is used to to autocomplete usernames.
@@ -267,8 +268,8 @@ None
 undocumented
 
 ### Params
-* `friendid`: string (i.e. "37591934")
-* `gid` (groupid) string (i.e. "0" for ungrouped, or "1836667" for the group id.)
+* `friendid`: number (e.g. "37591934")
+* `gid` (groupid) string (e.g. "0" for ungrouped, or "1836667" for the group id.)
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
@@ -276,8 +277,8 @@ Always returns null. Check for success with the response's `status` field.
 ## addToNewGroup
 
 ### Params
-* `friendid`: string (i.e. "37591934")
-* `new_group_name`: string (i.e. "Test Group")
+* `friendid`: number (e.g. "37591934")
+* `new_group_name`: string (e.g. "Test Group")
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
@@ -286,7 +287,7 @@ Always returns null. Check for success with the response's `status` field.
 Getting friends in a group of friends?
 
 ### Params
-* `groupid`
+* `groupid`: number
 
 ## getFriendsCount
 Returns the number of watched users?
