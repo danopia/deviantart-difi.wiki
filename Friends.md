@@ -45,7 +45,11 @@ Returns an array of friends, containing the username of a friend (`username`), t
      "avatar":"http:\/\/a.deviantart.net\/avatars\/a\/r\/artfanatic4life.jpg?1"}
 
 - `"lastvisit"` can also be "Invisible" instead of a time string.
-- `"usericon"` types are denoted by integers; `0` = none (using default); `1` = GIF; `2` = JPG; `3` = PNG.
+- `"usericon"` types are denoted by integers:
+    - **`0`** = none (using default)
+    - **`1`** = GIF
+    - **`2`** = JPG
+    - **`3`** = PNG.
 - An avatar url looks like this: `http://a.deviantart.com/avatars/e/t/etamart.png`<br />when no avatar is set, default is used: `http://a.deviantart.com/avatars/default.gif`
 
 ### Javascript example
