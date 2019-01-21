@@ -297,7 +297,8 @@ If name is not set, defaults to "Devious Folder".
 ## delete_folder
 Deletes a custom folder, along with all the messages in it.
 
-**WARNING:** This method will _trash_ any messages inside the called folder, so be careful!
+**WARNING:** This method will _trash_ any messages inside the called folder, so be careful!  
+It is possible to call the method on the _inbox_ folder, which in turn will delete **everything** in your message center.
 
 ### Usage
 * When clicking on "Delete Folder" in the Message Center
@@ -307,6 +308,9 @@ Deletes a custom folder, along with all the messages in it.
 
 ### Response
 On success, returns null.
+
+On fail, returns:
+    - `error`: "ERR_MESSAGE_CENTER_FOLDER_NOT_FOUND"
 
 ## rename_folder
 Renames a custom folder
