@@ -4,14 +4,14 @@ Posts a comment on anything that can be commented on.
 When replying to a comment, the `typeid`/`itemid` params still refer to the root object.
 
 ### Usage
-* When submitting a new comment on anything, i.e. journals, deviations, profile pages, etc.
+* When submitting a new comment on anything, e.g. journals, deviations, profile pages, etc.
 * When replying to an existing comment.
 
 ### Params
-* `comment`: string (i.e. "Hey, what's up? :P")
-* `itemid`: string, id of the object you're commenting on (i.e. "38345086")
+* `comment`: string (e.g. "Hey, what's up? :P")
+* `itemid`: number, id of the object you're commenting on (e.g. "38345086")
 * `parentid`: number, 0 if no parent comment
-* `typeid`: string, type of the object you're commenting on (i.e. 4 for the profile page)
+* `typeid`: string, type of the object you're commenting on (e.g. 4 for the profile page)
 * `moodid`: number, 0 if no mood
 
 An extensive list of `typeids` is available in the [[Resource Types]] page.
@@ -45,8 +45,8 @@ Previews a comment while typing them, parses all formatting into HTML.
 * When previewing a comment.
 
 ### Params
-* `TextToSave`: string (i.e. "Hey, what's up? :P")
-* `previewHasThumbs`: string (i.e. "1")
+* `TextToSave`: string (e.g. "Hey, what's up? :P")
+* `previewHasThumbs`: string (e.g. "1")
 
 ### Response
 Returns a simple string with the HTML version of the comment. Example:
@@ -60,10 +60,10 @@ Previews a comment, parsing all formatting into HTML, new dA call.
 * When previewing a comment.
 
 ### Params
-* `TextToSave`: string (i.e. "Hey, what's up? :P")
-* `previewHasThumbs`:"1" 
-* `typeid`:"1" 
-* `itemid`:"426223868" 
+* `TextToSave`: string (e.g. "Hey, what's up? :P")
+* `previewHasThumbs`: boolean, e.g. "1" 
+* `typeid`: number, e.g. "1" 
+* `itemid`: number, e.g. "426223868" 
 
 ### Response
 Returns a simple string with the HTML version of the comment.
@@ -111,13 +111,13 @@ In Message Center "View Original"?
 Returns the comment in HTML
 
 ## getArtistComment
-Grabs the artist comment for a deviation
+`REMOVED` Grabs the artist comment for a deviation
 
 ### Params
 * `deviation_id`: number
 
 ## getThread
-Grabs thread
+`REMOVED` Grabs thread
 
 ### Params
 * `typeid`: number
@@ -157,19 +157,21 @@ undocumented, almost definitely for posts on films, especially when commenting w
 * `time_index` or 0
 
 ## getTemplates
-undocumented
+`REMOVED`
 
 ## getEditBody
-undocumented
+Returns body of a comment in the edit field?
 
 ### Params
-* `itemid`
-* `commentid`
-* `typeid`
+* `itemid`: int
+* `commentid`: int
+* `typeid`: int
+
+### Response
+On success, returns string.
 
 ## getLimitedComments
 ### Params
-, this., 0, this., this.
 * `COMMENT_DEVIATION`
 * itemid
 * id (0?)
@@ -182,6 +184,6 @@ Seems to return form with how to display the comments (Nested/Threaded/Flat, Old
 ### Params
 * `comment_typeid`
 * `deviationid`
-* `time_index_beg` : int
-* `time_index_end` : int
-* `offset` : int
+* `time_index_beg`: int
+* `time_index_end`: int
+* `offset`: int
