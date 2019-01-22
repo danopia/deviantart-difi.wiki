@@ -1,3 +1,5 @@
+This class is used to interact with comments (such as posting, editing, viewing, etc) on the website.
+
 ## post
 Posts a comment on anything that can be commented on.
 
