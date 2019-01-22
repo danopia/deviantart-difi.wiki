@@ -310,6 +310,10 @@ As you see, _each call_ will contain exactly **two** properties:
     - When making a request that you don't have the privilege to do so
     - **Details:** `access was not granted by any rule`.
 
+#### Possible `FAIL` error messages
+- **DiFi method did not return DiFi response structure**
+    - When a DiFi method did not returned expected response
+
 # Scripting
 
 ## DiFi object
