@@ -116,7 +116,7 @@ Returns the instance for the parent comment of a reply in the Message Center.
 * `comment_id`: number, the comment id
 
 ### Response
-On success, returns:
+* On success, returns:
     - `commentid`: number, the comment id
     - `parentid`: number, the parent comment id
     - `typeid`: number, the resource type id of the item
@@ -140,7 +140,7 @@ On success, returns:
 **NOTE:** This method will return the instance for the parent comment.  
 This means that `commentid` will refer to the parent comment, and `parentid` refers to its parent respectively.
 
-On fail, you will get a generic DiFi error.
+* On fail, you will get a generic DiFi error.
 
 ## getArtistComment
 `REMOVED` Grabs the artist comment for a deviation
