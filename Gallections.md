@@ -16,7 +16,7 @@ For more resource types, refer to [[Resource Types]].
 ## create
 Creates a new gallection folder.
 
-**NOTE:** If a folder with the same name already exists, a number (e.g. **2**) is appended to the end of new folder name.
+_NOTE:_ If a folder with the same name already exists, a number (e.g. **2**) is appended to the end of new folder name.
 
 ### Usage
 * When adding a deviation to a new collection with the +favourite drop-down button
@@ -27,14 +27,14 @@ Creates a new gallection folder.
 * `name`: string (e.g. "test dir")
 
 ### Response
-On success, returns the new collection data, e.g.:
-- `gallectionid`: number (e.g. 78397318)
-- `name`: string (e.g. "test dir")
-- `url`: string (e.g. `https://username.deviantart.com/favourites/78397318/test-dir`)
+* On success, returns the new collection data, e.g.:
+    - `gallectionid`: number (e.g. 78397318)
+    - `name`: string (e.g. "test dir")
+    - `url`: string (e.g. `https://username.deviantart.com/favourites/78397318/test-dir`)
 
-On error:
-- `error`: "No gallections of the supplied resource type (<id>) are supported."
-- `error`: "Not authorized"
+* On error:
+    - `error`: "No gallections of the supplied resource type (<id>) are supported."
+    - `error`: "Not authorized"
 
 ## create_featured
 Appears to create a "Featured" gallery for the current user if he doesn't have one already?
@@ -64,63 +64,107 @@ Returns the new/existing gallery ID in `galleryid`. Used to also return a list o
 Returns an array of `id`s for each item in a users gallery
 
 ## remove_resource
-Removes a deviation from a gallery.
+Removes a "resource" from a Gallection.
+
+e.g. Removes a deviation from a gallery.
 
 ### Usage
-* When removing a certain deviation for a favourite collection
+* When removing a certain deviation from a favourite collection
 
 ### Params
-* `userid`: number
+* `userid`: number, the folder owner's userid
 * `gallerytype`: number (e.g. 20 for Gallery and 21 for Favourites)
 * `galleryid`: number
-* _unknown_: 1
-* `deviationid`: number
+* `resourcetype`: number (e.g. **1** for a Deviation)
+* `resourceid`: number, (e.g. `deviationid` when the resource type is **1**)
 
 ### Response
-undocumented
+Returns null on success
 
 ## add_resource
+Puts a "resource" (such as a Deviation) into a Gallection folder (e.g. Favourites)
 
 ### Usage
 * Drag-and-drop actions between folders.
+* Re-ordering deviations in a collection.
 * Copying deviations using the context menu.
 
 ### Params
-* `userid`: number, the owner's userid
+* `userid`: number, the folder owner's userid
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
-* `deviationid`: string (i.e. 42231485)
-* `rid[0]`: number (1)
-* `rid[1]`: number (i.e. 196838222) (TODO: retarded timestamp?)
-* _???_: number (e.g. 0)
+* `folderid`: int (e.g. 42231485)
+* `resourcetype`: number, i.e. (e.g. **1** for `RESOURCE_DEVIATION`)
+* `resourceid`: number, i.e. `deviationid` (e.g. 196838222)
+* `position`: number, i.e. the resource position in the folder (starting from `0`) (e.g. 0 or 20)
+
+_NOTE:_ `rid` stands for `resourceid`, and is often found in the `collect_rid` attribute.  
+It usually is a two-element array, such that `rid = [resourcetype, resourceid]`  
+e.g. `rid[0]` should be **1** for Deviations, and `rid[1]` refers to a deviation id.
 
 ### Response
 Return true on success.
 
 ## move_resource
+Moves a "resource" such as a Deviation into another Gallection folder (e.g. favourites)
 
 ### Usage
 * Drag-and-drop actions between folders.
 * Moving deviations using the context menu.
 
 ### Params
-* `userid`: string
+* `userid`: number, the folder owner's userid
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
-* `deviationid`: string (i.e. 42231485)
-* `???`: number (1)
-* `???`: number (i.e. 196838222) (TODO: retarded timestamp?)
+* `source_folderid`: number, the source folder id
+* `destination_folderid`: number, the destination folder id
+* `resourcetype`: number (e.g. **1** for `RESOURCE_DEVIATION`)
+* `resourceid`: number, i.e. `deviation_id` for Deviations (e.g. 196838222)
+* `position`: number, i.e. the resource position in the new folder (starting from `0`) (e.g. 0 or 20)
 
 ### Response
 Return true on success.
 
 ## get_gallections_with_permissions
+Returns a list of user's all collections you can move something into
 
 ### Usage
-When moving Faves from one folder to another and clicking on "Move to", probably returns a list of all collections you can move them into.
+* When moving Faves from one folder to another using "Move to" from context menu
 
 ### Params
-* id
-* id
-* nullable_uint
+* `userid`: number, the folder owner's userid
+* `foldertype`: number, (e.g. 20 for Gallery, 21 for Favorites)
+* `folderid`: number, presumably the parent folder id
+
+### Response
+* On success, an array containing an object for each folder
+    - `attributes`: number
+    - `collectionid`: int
+    - `galleryid`: int
+    - `is_root_folder`: boolean (e.g. false)
+    - `name`: string (e.g. "Featured")
+    - `parentid`: number, e.g. _null_
+    - `position`: number, e.g. 0
+    - `resource_typeid`: number, e.g. **21** for favourites
+    - `title`: string (e.g. "Featured")
+    - `cover_deviationid`: number
+    - `behavior`: object containing boolean properties
+        - `arrange_folders`
+        - `arrange_resources`
+        - `blue_buttons`
+        - `contribute`
+        - `contribute_deviations`
+        - `create_folder`
+        - `delete`
+        - `delete_folder`
+        - `drop_resources`
+        - `edit_button`
+        - `edit_folder`
+        - `log`
+        - `options_button`
+        - `recommend`
+        - `recommend_deviations`
+        - `rename`
+        - `view`
+        - `view_folder`
 
 ## rename
 undocumented
@@ -132,10 +176,10 @@ undocumented
 * `name`
 
 ## get_collections_for_lub
-Returns the list of gallections for a user.
+Returns the list of gallections (i.e. gallery and favourite collections) for a user.
 
 ### Usage
-* When drag-n-dropping a deviation into a favourite folder in the slide menu
+* When drag-and-dropping a deviation into a favourite folder in the slide menu
 
 ### Params
 * `userid`: number
@@ -213,9 +257,10 @@ undocumented
 * `???`: object (e.g.: `{"set":"....."}`)
 
 ## delete
+Removes a gallection (e.g. delete a folder in your gallery or favourites.)
 
 ### Usage
-* Removes a gallection (e.g. delete a folder in your gallery or favourites.)
+* When removing a favourite folder
 
 ### Params
 * `userid`: string
@@ -223,7 +268,7 @@ undocumented
 * `folderid`: string
 
 ### Response
-Returns null.
+Returns null on success.
 
 ## reposition
 undocumented
