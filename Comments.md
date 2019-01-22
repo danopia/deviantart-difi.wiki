@@ -172,8 +172,8 @@ Unknown at this moment
 ### Params
 * `itemid`: id
 * `typeid`: id
-* _???_: int (e.g. 0)
-* `count_per_page`: int
+* `offset`: int (e.g. 0)
+* `limit`: int (e.g. 20)
 
 ### Response
 * On success:
@@ -188,15 +188,16 @@ Unknown at this moment
         - `order`: number, _???_, e.g. 2
         - `limit`: number, equal to the `count_per_page` parameter
         - `itemid`: number
-        - `limitgood`: number, _???_
+        - `limitgood`: number, _???_ same as `limit`?
         - `usericonurl`: boolean, _???_, true
         - `splitid`: _purpose unknown_
-        - `length`: number, _???_
-        - `moreleft`: boolean
-        - `lessleft`: boolean
+        - `length`: number, number of all comments on the thread?
+        - `moreleft`: boolean, means if more comments on the next page are available
+        - `lessleft`: boolean, means if more comments on the previous page are available
         - `next_offset`: 
         - `prev_offset`: 
-        - `thread_flat`: object, contains a list of comments as keys with their replies as each value.
+        - `thread_flat`: object, contains a list of all comments on the thread,
+          with comment ids as keys and the reply counts as each value.
 
 ## edit
 undocumented
