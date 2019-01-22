@@ -173,6 +173,7 @@ This saves options you change when editing a profile page module.
     - `{"version":"6","returnview":"index","topicid":"0","subject":"This is the text in title!","topic_text":"rere","icon":"0","header":"","css":"","footer":""}`
     - `{"badgeid":"13043542","note_title":"This is a title","note_body":"This is a body"}`
     - `{"roleid":"2351847","message_text":""}`
+    - `{"set":"55859330"}`
 
 ### Returns
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
