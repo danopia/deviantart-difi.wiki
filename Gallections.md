@@ -37,9 +37,11 @@ _NOTE:_ If a folder with the same name already exists, a number (e.g. **2**) is 
     - `error`: "Not authorized"
 
 ## create_featured
+`REMOVED`
+
 Appears to create a "Featured" gallery for the current user if he doesn't have one already?
 
-The actual purpose is kinda unknown. It seems to take the current user as a param, but you wouldn't be able to create galleries for other users. The second param appears to indicate a Favorites gallery.
+The actual purpose is kinda unknown.
 
 See also [[Aggregations]].`get_galleries_initial` (both methods are typically called together)
 
@@ -50,11 +52,16 @@ See also [[Aggregations]].`get_galleries_initial` (both methods are typically ca
 * `deviantid` (?): number
 * `gallerytype` (?): number (20 or 21)
 
+_NOTE:_ It seems to take the current user as a param, but you wouldn't be able to create galleries for other users.  
+The second param appears to indicate a Favorites gallery.
+
 ### Response
 Returns the new/existing gallery ID in `galleryid`. Used to also return a list of deviations, but that is apparently no more.
 
 ## get_gallections_info_by_username
-`REMOVED` Appears to return the gallery id of each item in a users gallery.
+`REMOVED`
+
+Appears to return the gallery id of each item in a users gallery.
 
 ### Params
 * `deviantid`: number
