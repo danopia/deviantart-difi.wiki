@@ -14,7 +14,7 @@ When replying to a comment, the `typeid`/`itemid` params still refer to the root
 * `itemid`: number, id of the object you're commenting on (e.g. "38345086")
 * `parentid`: number, 0 if no parent comment
 * `typeid`: string, type of the object you're commenting on (e.g. 4 for the profile page)
-* `moodid`: number, 0 if no mood
+* `ownerid`: number or 0
 
 An extensive list of `typeids` is available in the [[Resource Types]] page.
 
@@ -40,6 +40,9 @@ The response includes an HTML version of the comment (with and without all the d
              gmi-commentid=\"1865963218\" gmi-itemid=\"38345086\" gmi-typeid=\"5\" gmi-private=\"0\" gmi-hidemoods=\"1\" 
              gmi-allowdrawings=\"1\" gmi-splitid=\"16076817\"> . . . <\/div>"}
 
+On fail, possible returns are:
+    - `error`: "The user you are commenting on has deactivated their account."
+
 ## preview
 Previews a comment while typing them, parses all formatting into HTML.
 
@@ -63,9 +66,11 @@ Previews a comment, parsing all formatting into HTML, new dA call.
 
 ### Params
 * `TextToSave`: string (e.g. "Hey, what's up? :P")
-* `previewHasThumbs`: boolean, e.g. "1" 
-* `typeid`: number, e.g. "1" 
-* `itemid`: number, e.g. "426223868" 
+* `previewHasThumbs`: boolean, e.g. "1"
+* `typeid`: number, e.g. "1"
+* `itemid`: number, e.g. "426223868"
+
+_NOTE:_ `previewHasThums` refer to whether this type of comment allows for thumbnails in previews.
 
 ### Response
 Returns a simple string with the HTML version of the comment.
@@ -156,11 +161,11 @@ On fail, you will get a generic DiFi error.
 undocumented
 
 ### Params
-* `TextToSave`
-* `itemid`
-* `parentid` or 0
-* `typeid`
-* `ownerid` or 0
+* `TextToSave`: string (e.g. "Hey, what's up? :P")
+* `itemid`: number
+* `parentid`: number or 0
+* `typeid`: number
+* `ownerid`: number or 0
 * `remove_message_after_reply` (1 or 0, if checked or unchecked)
 
 ## getThreadRange
@@ -200,24 +205,39 @@ Unknown at this moment
           with comment ids as keys and the reply counts as each value.
 
 ## edit
-undocumented
+Edits and already posted comment
+
+### Usage
+* When editing a comment
+
+### Params
+* `TextToSave`: string (e.g. "Hey, what's up? :P")
+* `itemid`: number
+* `parentid`: number or 0
+* `typeid`: number
+
+### Response
+todo
 
 ## filmPost
 undocumented, almost definitely for posts on films, especially when commenting while the film is playing
 
 ### Params
-* `TextToSave`
-* `itemid`
-* `parentid` or 0
-* `typeid`
-* `ownerid` or 0
-* `time_index` or 0
+* `TextToSave`: string (e.g. "Hey, what's up? :P")
+* `itemid`: number
+* `parentid`: number or 0
+* `typeid`: number
+* `ownerid`: number or 0
+* `time_index`: number or 0
 
 ## getTemplates
 `REMOVED`
 
 ## getEditBody
 Returns body of a comment in the edit field?
+
+### Usage
+* When trying to edit a comment
 
 ### Params
 * `itemid`: int
@@ -229,11 +249,11 @@ On success, returns string.
 
 ## getLimitedComments
 ### Params
-* `COMMENT_DEVIATION`
-* itemid
-* id (0?)
-* `offset` : int
-* `limit + 1` : int
+* _???_: number (e.g. 1 for `COMMENT_DEVIATION`)
+* `itemid`: number
+* _???_: number (e.g. 0)
+* `offset`: int
+* `limit + 1`: int (limit+1 so we can see if there are more to fetch)
 
 ## getAnnotations
 ### Usage
