@@ -17,6 +17,8 @@ Example content object:
      "lists":[],
      "groupid":"0"}
 
+On fail, returns:
+    - `error`: This user was not found in your Watch list.
 
 ## getFriendsMenu
 Returns a list of everyone you're watching, including what group they're in, their userid, their symbol, their avatar type, and their last visit to the site (or Online/Invisible).
