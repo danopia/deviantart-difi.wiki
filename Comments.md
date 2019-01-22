@@ -75,7 +75,7 @@ _NOTE:_ `previewHasThums` refer to whether this type of comment allows for thumb
 ### Response
 Returns a simple string with the HTML version of the comment.
 
-### JS Example (from dAhub Contest widget):
+### Javascript Example (from dAhub Contest widget):
 
     DiFi.pushPost("Comments","preview_v2",[zwiicon,"1","1","426223868"],function(success, data){
         var imgrex=/<a (?:[^>]*?)><img (?:[^>]*?)><\/a>/gi;
@@ -84,7 +84,6 @@ Returns a simple string with the HTML version of the comment.
         $("#dAhub_CM_Tab.selected").click();
     });
     DiFi.send();
-
 
 ## getBodies
 `REMOVED` – This call seems to have been removed and not used anymore.
@@ -110,7 +109,7 @@ Returns the comment in HTML
 Returns the instance for the parent comment of a reply in the Message Center.
 
 ### Usage
-* When the "Original" button on a comment is clicked
+* When the view "Original" button on a comment is clicked
 
 ### Params
 * `item_id`: number, the object which the comment is made on
@@ -248,19 +247,28 @@ Returns body of a comment in the edit field?
 On success, returns string.
 
 ## getLimitedComments
+Returns the html required to build the top comments on any object?
+
+**TODO:** What exactly is limited?
+
 ### Params
-* _???_: number (e.g. 1 for `COMMENT_DEVIATION`)
+* `typeid`: number (e.g. 1 for `COMMENT_DEVIATION`)
 * `itemid`: number
 * _???_: number (e.g. 0)
-* `offset`: int
-* `limit + 1`: int (limit+1 so we can see if there are more to fetch)
+* `offset`: int (e.g. 0)
+* `limit`: int (limit+1 so we can see if there are more to fetch)
+
+### Response
+Returns a [[Dialog]] object, with `html` containing complete html for the selected range.
 
 ## getAnnotations
+
 ### Usage
 Seems to return form with how to display the comments (Nested/Threaded/Flat, Oldest First/Newest First).
+
 ### Params
-* `comment_typeid`
-* `deviationid`
+* `comment_typeid`: int
+* `deviationid`: int
 * `time_index_beg`: int
 * `time_index_end`: int
 * `offset`: int
