@@ -30,6 +30,8 @@ More examples is available in the [[JS Access]] page.
 ### POST
 `POST` is the most common method of DiFi communication, which is often used to perform actions, or to retrieve large requests.
 
+A benefit of POST requests is that they are not cacheable.
+
 ### Private GET
 This method is used to retrieve user-specific information via HTTP GET.
 
