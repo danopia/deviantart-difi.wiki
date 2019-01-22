@@ -46,7 +46,7 @@ Previews a comment while typing them, parses all formatting into HTML.
 
 ### Params
 * `TextToSave`: string (e.g. "Hey, what's up? :P")
-* `previewHasThumbs`: string (e.g. "1")
+* `previewHasThumbs`: number (e.g. "1")
 
 ### Response
 Returns a simple string with the HTML version of the comment. Example:
@@ -80,6 +80,8 @@ Returns a simple string with the HTML version of the comment.
 
 
 ## getBodies
+`REMOVED` – This call seems to have been removed and not used anymore.
+
 Returns HTML text and signature of the specified comment
 
 ### Usage
@@ -98,17 +100,41 @@ Returns the comment in HTML
 * **signature:** the user's signature (defaults to `null`)
 
 ## getParent
-Returns parent?
+Returns the instance for the parent comment of a reply in the Message Center.
 
 ### Usage
-In Message Center "View Original"?
+* When the "Original" button on a comment is clicked
 
 ### Params
-* `comment_id`: number
-* `item_id`: number
+* `item_id`: number, the object which the comment is made on
+* `comment_id`: number, the comment id
 
 ### Response
-Returns the comment in HTML
+On success, returns:
+    - `commentid`: number, the comment id
+    - `parentid`: number, the parent comment id
+    - `typeid`: number, the resource type id of the item
+    - `itemid`: number, the object id which the comment is made on
+    - `attributes`: number, _???_ (e.g. 0)
+    - `userid`: number, the user id of the commenter
+    - `ts`: number, the creation timestamp of the comment
+    - `edit_ts`: number, the edit timestamp, or 0 if none
+    - `replies`: number, the number of replies to the parent
+    - `like_counter`: number, _???_
+    - `username`: string, the username of the commenter
+    - `usericon`: number, refer to the [[User]] class
+    - `symbol`: string, e.g. `~`
+    - `joindate`: number, the timestamp of the comment's join date
+    - `extra`: object:
+        - `specialty`: number (e.g. 0)
+        - `skill_level`: number (e.g. 0)
+        - `user_type`: number (e.g. 1)
+    - `body`: string, the content of the comment
+
+**NOTE:** This method will return the instance for the parent comment.  
+This means that `commentid` will refer to the parent comment, and `parentid` refers to its parent respectively.
+
+On fail, you will get a generic DiFi error.
 
 ## getArtistComment
 `REMOVED` Grabs the artist comment for a deviation
@@ -136,11 +162,39 @@ undocumented
 * `remove_message_after_reply` (1 or 0, if checked or unchecked)
 
 ## getThreadRange
+Returns comments on an object.  Very useful!
+
+### Usage
+Unknown at this moment
+
 ### Params
-* `itemid` : id
-* typeid` : id
-* int (i.e. 0)
-* `count_per_page` : int
+* `itemid`: id
+* `typeid`: id
+* _???_: int (e.g. 0)
+* `count_per_page`: int
+
+### Response
+* On success:
+    - `thread`: contains array of objects  
+      Refer to `getParent` method for example of a comment object
+    - `threadinfo`: object
+        - `hide`: number, _???_, e.g. 4
+        - `master`: boolean, _???_, e.g. false
+        - `offset`: number, _???_, e.g. 0
+        - `maxlevel`: number, _???_, e.g. 7
+        - `typeid`: number, the resource type id
+        - `order`: number, _???_, e.g. 2
+        - `limit`: number, equal to the `count_per_page` parameter
+        - `itemid`: number
+        - `limitgood`: number, _???_
+        - `usericonurl`: boolean, _???_, true
+        - `splitid`: _purpose unknown_
+        - `length`: number, _???_
+        - `moreleft`: boolean
+        - `lessleft`: boolean
+        - `next_offset`: 
+        - `prev_offset`: 
+        - `thread_flat`: object, contains a list of comments as keys with their replies as each value.
 
 ## edit
 undocumented
