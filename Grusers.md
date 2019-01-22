@@ -98,6 +98,13 @@ Purpose unknown
 
 ## submitFaveFromLub
 undocumented
+### Params
+* `group_id`: number
+* `aggregation_id`: number
+* `rid[0]`: number (e.g. **1** for `RESOURCE_DEVIATION`)
+* `rid[1]`: number (e.g. Deviation ID)
+
+Refer to [[Gallections]] for more Resource Types.
 
 ## setPrimaryGroup
 ### Usage
