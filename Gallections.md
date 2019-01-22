@@ -86,12 +86,12 @@ undocumented
 * Copying deviations using the context menu.
 
 ### Params
-* `userid`: string
+* `userid`: number, the owner's userid
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
 * `deviationid`: string (i.e. 42231485)
-* `???`: number (1)
-* `???`: number (i.e. 196838222) (TODO: retarded timestamp?)
-* `???`: number (0)
+* `rid[0]`: number (1)
+* `rid[1]`: number (i.e. 196838222) (TODO: retarded timestamp?)
+* _???_: number (e.g. 0)
 
 ### Response
 Return true on success.
