@@ -45,7 +45,7 @@ Known values with probable causes are:
     -7: deviation is already in a favourite list.
 
 ## add_favourite_to_folder
-Adds a deviation to an existing collection
+Adds a deviation to an existing favourite collection
 
 ### Usage
 * When adding a deviation to a favourite folder
