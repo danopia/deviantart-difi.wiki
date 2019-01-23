@@ -37,7 +37,7 @@ _NOTE:_ If a folder with the same name already exists, a number (e.g. **2**) is 
     - `error`: "Not authorized"
 
 ## create_featured
-`REMOVED`
+`REMOVED` – This call seems to have been removed and not used anymore.
 
 Appears to create a "Featured" gallery for the current user if he doesn't have one already?
 
@@ -46,7 +46,7 @@ The actual purpose is kinda unknown.
 See also [[Aggregations]].`get_galleries_initial` (both methods are typically called together)
 
 ### Usage
-* I'm pretty sure I found this when initiating a drag-and-drop action.
+* Pretty sure we found this when initiating a drag-and-drop action.
 
 ### Params
 * `deviantid` (?): number
@@ -59,7 +59,7 @@ The second param appears to indicate a Favorites gallery.
 Returns the new/existing gallery ID in `galleryid`. Used to also return a list of deviations, but that is apparently no more.
 
 ## get_gallections_info_by_username
-`REMOVED`
+`REMOVED` – This call seems to have been removed and not used anymore.
 
 Appears to return the gallery id of each item in a users gallery.
 
@@ -104,7 +104,7 @@ Puts a "resource" (such as a Deviation) into a Gallection folder (e.g. Favourite
 * `resourceid`: number, i.e. `deviationid` (e.g. 196838222)
 * `position`: number, i.e. the resource position in the folder (starting from `0`) (e.g. 0 or 20)
 
-_NOTE:_ `rid` stands for `resourceid`, and is often found in the `collect_rid` attribute.  
+_NOTE:_ `rid` stands for `resourceid`, and is often found in the `collect_rid` attribute of HTML elements.  
 It usually is a two-element array, such that `rid = [resourcetype, resourceid]`  
 e.g. `rid[0]` should be **1** for Deviations, and `rid[1]` refers to a deviation id.
 
@@ -245,18 +245,33 @@ Returns the list of gallections (i.e. gallery and favourite collections) for a u
     - `error`: "Not a valid user"
 
 ## toggle_watch
+Turns watch settings for a folder _on_ or _off_.
 
 ### Usage
-When watching a collection.
+* When watching a user's collections (e.g. gallery or favourites).
 
 ### Params
-* `???` i.e. "11555439"
-* `???` i.e. "21"
-* `collectionid` i.e. "50016531"
-* boolean (true means watch, false means unwatch)
+* `userid`: number, the folder owner's user id. (e.g. "11555439")
+* `typeid`: number (e.g. **20** for Gallery, **21** for Favourites)
+* `collectionid`: number, i.e. the gallery to watch (e.g. "50016531")
+* `is_watched`: boolean (true means watch, false means unwatch)
+
+### Response
 
 ## move_under
-undocumented
+Moves a gallection folder into another folder
+
+### Usage
+* When moving a gallery folder using the context menu
+
+### Params
+* `userid`: number, the folder owner's user id.
+* `typeid`: number (e.g. **20** for Gallery, **21** for Favourites)
+* `folder_id`: number, i.e. the selected folder which will be moved
+* `destination_id`: number, i.e. the target destination
+
+### Response
+Returns the destination's folder id on success.
 
 ## delete
 Removes a gallection (e.g. delete a folder in your gallery or favourites.)
@@ -267,13 +282,25 @@ Removes a gallection (e.g. delete a folder in your gallery or favourites.)
 ### Params
 * `userid`: string
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
-* `folderid`: string
+* `folderid`: number
 
 ### Response
 Returns null on success.
 
 ## reposition
-undocumented
+This method will reposition a gallection folder.
+
+### Usage
+* When drag-and-dropping a gallery folder to re-order it.
+
+### Params
+* `userid`: number
+* `foldertype`: number (e.g. `20` is for gallery and `21` is for favourites)
+* `folderid`: int (e.g. 42231485)
+* `position`: number, i.e. the folder's new position in the gallection (starting from `0`) (e.g. 0 or 20)
+
+### Response
+Returns null on success.
 
 ## get_gallections
 This method returns a user's list of gallections (such as favourite folders).
