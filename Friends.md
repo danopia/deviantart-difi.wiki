@@ -237,7 +237,7 @@ Deletes watch suggestion?
 * Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
 
 ### Params
-* id
+* `userid`: number, i.e. user id
 
 ## getWatchSuggestionsStream
 
