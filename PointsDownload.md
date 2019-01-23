@@ -5,7 +5,8 @@ undocumented
 * `deviationid`
 
 ## checkUser
+Most likely checks if the user is logged in.
 ### Usage
-Called when clicking on "Purchase" on Premium Content! Most likely checks if the user is logged in.
+* Called when clicking on "Purchase" on Premium Content
 ### Params
 None
