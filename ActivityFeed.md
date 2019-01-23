@@ -10,8 +10,9 @@ More information about this class can be obtained by studying the [`feed.js`](ht
 
 ### Params
 * `submit_content`: string, the new content
-* `attachment_type`: number, (e.g. **1** if sharing an existing Status Message, **2** if attaching a Deviation)
-* `attachment_id`: string (e.g. "Username:[id]" or [deviationid] or "")
+* `attachment_type`: number
+  (e.g. **1** if sharing an existing Status Message, **2** if attaching a Deviation)
+* `attachment_id`: string (e.g. "Username:[id]" or "[deviationid]" or "")
 * `attachment_parent`: string (e.g. "")
 
 ### Response
