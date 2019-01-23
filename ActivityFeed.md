@@ -10,8 +10,8 @@ More information about this class can be obtained by studying the [`feed.js`](ht
 
 ### Params
 * `submit_content`: string, the new content
-* `attachment_type`: number, **1** if sharing an existing Status Message
-* `attachment_id`: string (e.g. "Username:[id]")
+* `attachment_type`: number, (e.g. **1** if sharing an existing Status Message, **2** if attaching a Deviation)
+* `attachment_id`: string (e.g. "Username:[id]" or [deviationid] or "")
 * `attachment_parent`: string (e.g. "")
 
 ### Response
@@ -35,7 +35,7 @@ undocumented
 * To remove a posted Status Update.
 
 ### Params
-* `statusid`
+* `statusid`: number
 
 ### Response
 undocumented
@@ -46,7 +46,7 @@ undocumented
 * When editing a Status Update on the Watch feed.
 
 ### Params
-* `statusid`
+* `statusid`: number
 
 ### Response
 undocumented
@@ -57,7 +57,7 @@ undocumented
 * When previewing a Status Update on the Watch feed.
 
 ### Params
-* `text` : string
+* `text`: string
 
 ### Response
 undocumented
