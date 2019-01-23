@@ -7,6 +7,7 @@ Returns basic information on the current page and the pages below it.
 * When navigating via DiFi
 * When using the mood explorer for comments
 * When loading a list of friends in a Modal
+* When getting a user's list of collection items
 * When browsing art from a Modal
 * Getting categories
 
