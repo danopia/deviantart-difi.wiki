@@ -53,9 +53,10 @@ Used to load subpages in the Messaging system.
 **TODO:** WTF does `oq` and `uq` refer to?
 
 ### Response
-Return a list of message objects with some HTML. Example item:
+Return a list of message objects with some HTML.
 
-```json
+**Example:**  
+ ```json
     {"msgclass":"fb_replies",
      "type":"oq",
      "offset":"0",
