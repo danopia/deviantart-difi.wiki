@@ -1,4 +1,4 @@
-This method is used to create, remove and otherwise manipulate the user gallections (i.e. "gallery collections")
+This method is used to create, remove and otherwise manipulate the contents of user gallections (i.e. "gallery collections" or "favourite collections")
 
 #### List of Collection types
 Here's a list of known folder types:
