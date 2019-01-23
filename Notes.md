@@ -24,7 +24,7 @@ Purpose unknown
 Delete one or more notes.
 
 ### Params
-* `noteids`: array of numbers, e.g. `["2103797848", ""]`.
+* `noteids`: array of numbers, e.g. `["2103797848", "2106267368"]`.
 
 ### Response
 Returns null on success.
