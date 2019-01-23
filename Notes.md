@@ -313,19 +313,32 @@ Reports the note as spam. The spam flag cannot be removed even after the note is
 undocumented
 
 ## pimp
-It seems that this method is used to send a deviation to someone in a note, but it is not known whether you need to send a cookie with this method or not. It seems logical that you would need to be logged in.
+This method is used to send a deviation or share items (such as forum posts) to someone in a note.
+
+### Usage
+* When sharing a Deviation with someone.
 
 ### Params
-* Thumb ID number
-* Recipient
-* Message
+* `type`: string (e.g. "deviation" or "forum")
+* `itemid`: number (e.g. post id, or deviation id)
+* `username`: string, the recipient username (e.g. "danopia")
+* `message`: string, the pimp message (e.g. "Check out this awesome deviation!")
 
-Example: `85433934,miksago,check out this flower it has a lol on it`
+_NOTE:_ The note subject will be picked up from the item's title (e.g. the Deviation title), and the "pimped" item will be prepended to `message` in the note body.
+
+### Response
+_unknown_
 
 ## valentine
-Used when sending Valentines Deviations to other Deviants. Results in a "You've Received a Valentine!" Note for the recipient
+Results in a "You've Received a Valentine!" Note for the recipient
+
+### Params
+* Used when sending Valentines Deviations to other Deviants. 
 
 ### Params
 * `note_id`
-* `username`
-* `message`
+* `username`: string
+* `message`: string
+
+### Response
+_undocumented_
