@@ -257,6 +257,7 @@ Turns watch settings for a folder _on_ or _off_.
 * `is_watched`: boolean (true means watch, false means unwatch)
 
 ### Response
+Returns null on success
 
 ## move_under
 Moves a gallection folder into another folder
