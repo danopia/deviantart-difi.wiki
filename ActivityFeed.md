@@ -79,7 +79,9 @@ Returns HTML with Form.
 undocumented
 
 ### Params
-undocumented
+* `settings`: object
+
+The `settings` are read from the `.feed-settings-setting` element.
 
 ### Response
 undocumented
