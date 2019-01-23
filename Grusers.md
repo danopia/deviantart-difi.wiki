@@ -12,17 +12,18 @@ Returns a list of all Favourites folders of all administered Groups.
 
 
 ## findSubmittableFolders
-Lists the folders on some profile that you can submit deviations to.
+Returns a list of the folders on some profile that you can submit deviations to.
 
 ### Usage
-* Called when submitting artwork to a group etc.
+* Called when submitting artwork to a group
+* Called when suggesting favourites to a group
 
 ### Params
-* `pageid`: number, id of the page you are trying to submit to
-* `???`: string ("gallery", "favourite")
+* `userid`: number, id of the page you are trying to submit to
+* `collection`: string (e.g. "gallery", "favourite")
 
 ### Response
-Returns an array of folders. Example elements (not from the same request):
+Returns an array of folders, e.g.:
 
     ["28527375","February Submissions 2011"]
     ["399764680","Featured"]
