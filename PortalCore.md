@@ -11,7 +11,7 @@ Returns thumbnails for deviations?
 * When loading the deviations in the sidebar?
 
 ### Params
-* `portal_api`: string (i.e. "browse")
+* `portal_api`: string (e.g. "browse" or "userfeed")
 * `query_params`: array (example below)
 
 #### Example
