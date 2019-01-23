@@ -10,14 +10,16 @@ Returns a friendship's attributes.
 * `deviant_id`: integer
 
 ### Response
-Example content object:
-
+* On success, returns an object  
+    e.g.:  
+    ```json
     {"attributes":"11",
      "realname":"the Keepyr of Restaen Island",
      "lists":[],
      "groupid":"0"}
+    ```
 
-On fail, returns:
+* On fail, returns:
     - `error`: This user was not found in your Watch list.
 
 ## getFriendsMenu
@@ -28,33 +30,43 @@ Returns a list of everyone you're watching, including what group they're in, the
 
 ### Params
 * `mode`: number:  `0`: watching, `1` is for friends.
-
     - **0** for all users you're watching
     - **1** to exclude anyone you haven't set as a "Friend" on the Deviants page.
+* `page`: number, starting from **0**.
 
 ### Response
-Returns an array of friends, containing the username of a friend (`username`), their symbol (`symbol`), their icon type (`usericon`), what group they're in (`groupname`), and their last visit (`lastvisit`).
+Returns the following on success:
+* `has_more`: boolean, (e.g. **true** if more pages available)
+* `friends`: an array of friends, containing an object for each friend.
+    - `username`: string, e.g. "danopia"
+    - `symbol`: string, e.g. "~"
+    - `realname`: string, the tagline of friend
+    - `usericon`: number, types are denoted by integers:
+        - **`0`** = none (using default)
+        - **`1`** = GIF
+        - **`2`** = JPG
+        - **`3`** = PNG.
+    - `groupname`: string, i.e. what group they're in
+    - `lastvisit`: string, their last visit time, e.g.: "4d 3m"
+        can also be "Invisible" instead of a time string.
+    - `groupid`: number, e.g. 0
+    - `avatar`: string, complete url for the friend's avatar.  
+      An avatar url looks like this: `http://a.deviantart.com/avatars/e/t/etamart.png`  
+      when no avatar is set, default is used: `http://a.deviantart.com/avatars/default.gif`
 
-**Example friend object:**
-
+    **Example friend object:**
+    ```json
     {"username":"Artfanatic4life",
      "symbol":"~",
      "usericon":"6",
      "realname":"xXColorzXx",
      "groupname":"",
      "groupid":null,
-     lastvisit":"3d 20h",
+     "lastvisit":"3d 20h",
      "avatar":"http:\/\/a.deviantart.net\/avatars\/a\/r\/artfanatic4life.jpg?1"}
+     ```
 
-- `"lastvisit"` can also be "Invisible" instead of a time string.
-- `"usericon"` types are denoted by integers:
-    - **`0`** = none (using default)
-    - **`1`** = GIF
-    - **`2`** = JPG
-    - **`3`** = PNG.
-- An avatar url looks like this: `http://a.deviantart.com/avatars/e/t/etamart.png`<br />when no avatar is set, default is used: `http://a.deviantart.com/avatars/default.gif`
-
-### Javascript example
+### Javascript Example
 
     var offset = 0;
     GM_xmlhttpRequest({
@@ -78,7 +90,7 @@ Updates a DeviantWATCH friendship's flags.
 
 ### Params
 * `deviant`: string (e.g. "DRSDavidSoft")
-* `flags`: number (e.g. 15 or 241)
+* `flags`: number (e.g. 15 or 241), refer to Flags subsection
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
@@ -107,16 +119,36 @@ The `flags` parameter is calculated by applying the bitwise _OR_ operator to the
 ## removeWatch
 Removes a friend from the watch list.
 
+### Usage
+unknown
+
 ### Params
 * `username`: string (e.g. "spyed")
-* `unwatch_bit`: string (what to unwatch e.g. `devwatch&tg=polls`)
+* `unwatch_bit`: number, what to unwatch (e.g. `16`).  Refer to watch flag bits.
+
+### Response
+* On success,
+
+* On fail:
+    - `error`: "Error"
+    - `details`: "Bit not allowed"
 
 ## removeWatchKeepMessages
 Removes a friend from watch but keeps messages in center?
 
+### Usage
+* In the Message Center?
+
 ### Params
 * `username`: string (e.g. "spyed")
-* `unwatch_bit`: string (what to unwatch e.g. devwatch&tg=polls)
+* `unwatch_bit`: number, what to unwatch (e.g. `16`).  Refer to watch flag bits.
+
+### Response
+* On success, returns null.
+
+* On fail:
+    - `error`: "Error"
+    - `details`: "Bit not allowed"
 
 ## removeAllMessages
 Removes all messages by a watched user from the Message Center (i.e. notifications)
@@ -126,8 +158,15 @@ Removes all messages by a watched user from the Message Center (i.e. notificatio
 
 ### Params
 * `username`: string (e.g. "spyed")
-* `query`: string, what to unwatch (e.g. `devwatch&tg=critiques` or simply `16`)
+* `query`: number, what to remove (e.g. `16`).  Refer to watch flag bits.
 * `filter`: string, purpose unknown as of yet (e.g. "")
+
+### Response
+* On success, returns null.
+
+* On fail:
+    - `error`: "Error"
+    - `details`: "Failed to remove messages"
 
 ### Queries
 Possible `query`s (i.e. a watch flag, or a message type) are:
@@ -180,6 +219,9 @@ The second parameter presumably denotes the _source_ of watch.
 ## removeFriend
 Unwatches the given username
 
+### Usage
+unknown
+
 ### Params
 * `username`: string
 
@@ -187,6 +229,10 @@ Unwatches the given username
 Returns null on success.
 
 ## removeWatchAndFriend
+Unwatches a certain username?
+
+### Usage
+unknown
 
 ### Params
 * `username`: string
@@ -195,6 +241,7 @@ Returns null on success.
 Returns null on success.
 
 ## getFriendsList
+Returns a list of friends/watched users?
 
 ### Usage
 * Returns list of 100 watched Deviants and Groups
@@ -202,6 +249,17 @@ Returns null on success.
 ### Params
 * `grouped`: boolean (i.e. true or false, true seems to expand `groupname`)
 * `currentPage`: id (i.e. "0", "1", "2" ... for the next n*100 watches)
+
+### Response
+* On success, returns an array containing an object for each friend
+    - `groupid`: number, e.g. 0
+    - `attributes`: number, e.g. 11
+    - `username`: string, the watched username
+    - `realname`: string, the tagline for the watched user
+    - `symbol`: string, the user symbol (e.g. `~` for normal users, `#` for normal groups, etc)
+    - `groupname`: string, e.g. "Unsorted"
+    - `id`: number, the userid for the watched user or group
+    - `isagroup`: boolean (e.g. **false** if user, **true** if group)
 
 ## getFriendsForLetter
 This method is used to to autocomplete usernames.
@@ -291,12 +349,13 @@ Get new suggestion(s) in the "Discover More Deviants To Watch!" widget in the Wa
 ```
 
 ## update_settings
+_undocumented_
 
 ### Usage
 * Probably when editing and saving what to show in the Watch feed.
 
 ### Params
-undocumented
+* `settings`: object, calculated based on the `.feed-settings-setting` element
 
 **Example:** `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0","256":"1"}]`
 
@@ -319,6 +378,9 @@ undocumented
 ### Params
 None
 
+### Response
+Returns null on success??
+
 ## addToGroup
 
 ### Usage
@@ -326,7 +388,7 @@ undocumented
 
 ### Params
 * `friendid`: number (e.g. "37591934")
-* `gid` (groupid) string (e.g. "0" for ungrouped, or "1836667" for the group id.)
+* `gid`: string, i.e. groupid (e.g. "0" for ungrouped, or "1836667" for the group id.)
 
 ### Response
 Always returns null. Check for success with the response's `status` field.
@@ -368,4 +430,6 @@ undocumented
 undocumented
 
 ### Params
-* `unsaved` ?
+* `unsaved`: array, containing objects
+    - `id`: strings, same as checkbox `id`
+    - `attr`: number, same as watch flag bits
