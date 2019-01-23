@@ -50,10 +50,10 @@ Searches Notes for a certain word or attribute.
 ### Params
 * `query`: string, search text (e.g. "foo")
 * `from`: array, containing usernames (e.g. `["spyed"]`)
-* `to`: array, containing matching recipients (e.g. `["jark"])
-* `folders`: array, containing matching folderids (e.g. ["106218"])
+* `to`: array, containing matching recipients (e.g. `["jark"]`)
+* `folders`: array, containing matching folderids (e.g. `["106218"]`)
 * `statuses`: ??.
-* `offset`: ??. e.g. 25
+* `offset`: number, ??. e.g. 25
 
 ### Response
 Response is similar to `display_folder`.
@@ -88,7 +88,7 @@ Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead 
      "offset":0,
      "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    "}
 
-### JS example
+### Javascript Example
 
     var folder = 1, offset = 0;
     DiFi.pushPost('Notes', 'display_folder', [folder,offset,true], function (success, data) {
