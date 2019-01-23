@@ -289,7 +289,7 @@ Changes the **unread** value for notes.
 * `is_unread`: boolean, i.e. false for not not read, true for read
 
 ### Response
-* `count`: ??? number, e.g. `7`.
+* `count`: number of new unread notes, e.g. `7`.
 * `noteids`: array containing the note ids.
 
 ## change_starred
@@ -300,7 +300,7 @@ Changes the **starred** value of a note.
 * `is_starred`: boolean, i.e. false for not starred, true for starred
 
 ### Response
-* `count`: number, the amount of new starred notes, e.g. `28`.
+* `count`: number, the count of new starred notes, e.g. `28`.
 * `noteids`: array containing the note ids.
 
 ## report_as_spam
