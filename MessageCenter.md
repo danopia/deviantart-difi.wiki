@@ -29,14 +29,14 @@ Used to load subpages in the Messaging system.
   * "oq:fb_activity:0:20:f:group=item" refers to all top-level activity messages.
 
   **Available classes are**:
-  * `oq:fb_comments:0:0:f`  main comments
-  * `oq:fb_replies:0:0:f`   main replies
-  * `oq:fb_mentions:0:0:f`  account mentions
-  * `oq:notes_unread:0:0:f` unread notes
-  * `oq:notices:0:0:f` hot topics
-  * `oq:contests:0:0:f` contest announcements
-  * `oq:fb_activity:0:0:f` main activity
-  * `oq:fb_critiques:0:0:f` critiques on your own art
+  * `oq:fb_comments:0:0:f`    main comments
+  * `oq:fb_replies:0:0:f`     main replies
+  * `oq:fb_mentions:0:0:f`    account mentions
+  * `oq:notes_unread:0:0:f`   unread notes
+  * `oq:notices:0:0:f`        hot topics
+  * `oq:contests:0:0:f`       contest announcements
+  * `oq:fb_activity:0:0:f`    main activity
+  * `oq:fb_critiques:0:0:f`   critiques on your own art
   * `oq:correspondence:0:0:f` correspondences
   * `oq:devwatch:0:0:f:tg=deviations` deviations
   * `oq:devwatch:0:0:f:tg=groupdeviations` group deviations
@@ -48,13 +48,14 @@ Used to load subpages in the Messaging system.
   * `oq:devwatch:0:0:f:tg=critiques` critiques from watched people
   * `oq:bulletins:0:0:f` bulletins from groups
   * `oq:zendesk:0:0:f` zendesk replies
-  * `oq:devwatch_gallection_summaries:0:0:f` undocumented
+  * `oq:devwatch_gallection_summaries:0:0:f` _undocumented_
 
 **TODO:** WTF does `oq` and `uq` refer to?
 
 ### Response
 Return a list of message objects with some HTML. Example item:
 
+```json
     {"msgclass":"fb_replies",
      "type":"oq",
      "offset":"0",
@@ -88,6 +89,7 @@ Return a list of message objects with some HTML. Example item:
           "msgid":"1862347870"},
          { . . . }
         ]}}
+```
 
 ## set_settings
 Saves settings for the Message Center.
@@ -107,7 +109,6 @@ Saves settings for the Message Center.
 ### Response
 Returns `null` on success.
 
-
 ## trash_messages
 Removes messages from the notification system.
 
@@ -123,71 +124,78 @@ Removes messages from the notification system.
 ### Paths
 The `messagepath` parameter can reference a bunch of different things.
 
-The first parameter (e.g. `id` or `uq`) seems to denote how a message is selected, and is constant in every query.  
+The first parameter (e.g. `id` or `uq`) addresses how a message is selected, either by a unique id, or a range.  
 - `id` addresses a single specific message
-- `uq` addresses a series of messages, e.g. by an specific user
+- `uq` addresses a series of messages that share a common thing, e.g. by an specific user or a message class
 
-It appears that the number after `[msgclass]` is for denoting type of `msgid`.
+The second parameter (i.e. [msgclass]) denotes the message class, and is constant in every query.  
+(refer to the bottom of this subsection for a list of possible classes)
+
+The third paramter (i.e. the number marked as **???** that appears appears after `[msgclass]`) indicates the type of `msgid`.  
+<!--
+**NOTE:** Further discussion about this mysterious number is made [here](http://fav.me/d6bs1y6).  
+-->
+Here is a list of possible queries:
 
 * "id:[msgclass]:[**???**:msgid]"
-  * "id:correspondence:[msgid]" points to an individual correspondence. (e.g. group join request or submission request)
-    * "id:correspondence:[**2**:id]" points to a declined request to join a group.
-    * "id:correspondence:[**3**:id]" points to a pending correspondence of [id].
-    * "id:correspondence:[**4**:id]" points to a rejected group join request.
-    * "id:correspondence:[**5**:id]" points to either an accepted or a rejected correspondence.
-    * "id:correspondence:[**15**:id]" points to either an expired correspondence.
-  * "id:devwatch:[msgid]" points to an individual activity by a watched user.
-    * "id:devwatch:[**1**:id]" points to a new user deviation with id of [id].
-    * "id:devwatch:[**3**:id]" points to a new group deviation with id of [id].
-    * "id:devwatch:[**7**:id]" points to a new poll with id of [id].
-    * "id:devwatch:[**8**:id]" points to a new critique with id of [id].
-    * "id:devwatch:[**11**:id]" points to an available commission with id of [id].
-    * "id:devwatch:[**13**:id]" points to a new forum post with id of [id].
-    * "id:devwatch:[**13**:id]" points to a new group journal with id of [id].
-    * "id:devwatch:[**16**:msgid]" points to a username change.
-    * "id:devwatch:[**17**:id]" points to a new user journal with id of [id].
-    * "id:devwatch:[**18**:id]" points to a new user journal with id of [id]. (TODO: What's the difference between **17** and **18**?)
-    * "id:devwatch:[**22**:id]" points to an Status Update with id of [id].
-  * "id:notices:[**6**:824408808]" points to a site topic (TODO: WTF is 6?)
-  * "id:bulletins:[**1**:msgid]" points to an individual Bulletins message [id]. (TODO: WTF is 1?)
-  * "id:fb_replies:[id]" points to an individual reply with comment [id].
-  * "id:fb_activity:[msgid]" points to an individual feedback activity.
-    * "id:fb_activity:**1**:0:[whoid]:0" points to a new watcher with user id of [whoid].
+  * "id:correspondence:[msgid]" refers to an individual correspondence. (e.g. group join request or submission request)
+    * "id:correspondence:[**2**:id]" refers to a declined request to join a group.
+    * "id:correspondence:[**3**:id]" refers to a pending correspondence of [id].
+    * "id:correspondence:[**4**:id]" refers to a rejected group join request.
+    * "id:correspondence:[**5**:id]" refers to either an accepted or a rejected correspondence.
+    * "id:correspondence:[**15**:id]" refers to either an expired correspondence.
+  * "id:devwatch:[msgid]" refers to an individual activity by a watched user.
+    * "id:devwatch:[**1**:id]" refers to a new user deviation with id of [id].
+    * "id:devwatch:[**3**:id]" refers to a new group deviation with id of [id].
+    * "id:devwatch:[**7**:id]" refers to a new poll with id of [id].
+    * "id:devwatch:[**8**:id]" refers to a new critique with id of [id].
+    * "id:devwatch:[**11**:id]" refers to an available commission with id of [id].
+    * "id:devwatch:[**13**:id]" refers to a new forum post with id of [id].
+    * "id:devwatch:[**13**:id]" refers to a new group journal with id of [id].
+    * "id:devwatch:[**16**:msgid]" refers to a username change.
+    * "id:devwatch:[**17**:id]" refers to a new user journal with id of [id].
+    * "id:devwatch:[**18**:id]" refers to a new user journal with id of [id]. (TODO: What's the difference between **17** and **18**?)
+    * "id:devwatch:[**22**:id]" refers to an Status Update with id of [id].
+  * "id:notices:[**6**:824408808]" refers to a site topic (TODO: WTF is **6**?)
+  * "id:bulletins:[**1**:msgid]" refers to an individual Bulletins message [id]. (TODO: WTF is 1?)
+  * "id:fb_replies:[id]" refers to an individual reply with comment [id].
+  * "id:fb_activity:[msgid]" refers to an individual feedback activity.
+    * "id:fb_activity:**1**:0:[whoid]:0" refers to a new watcher with user id of [whoid].
       (TODO: WTF are those `0` numbers?)
-    * "id:fb_activity:**2**:[devid]:[whoid]:0", points to someone with user id of [whoid] favouriting your deviation with id [devid].
+    * "id:fb_activity:**2**:[devid]:[whoid]:0", refers to someone with user id of [whoid] favouriting your deviation with id [devid].
       (TODO: WTF is the last number? Is it a placeholder for unused parameters?)
-    * "id:fb_activity:**3**:[devid]:[whoid]:[collectionid]", points to a deviation being added to a collection with id of [collectionid] by a user of id [whoid].
-    * "id:fb_activity:**13**:[groupid]:[whoid]:0", points to a deviant with id of [whoid] who joined the group with id of [groupid].
-    * "id:fb_activity:**14**:[groupid]:[whoid]:[rankid]", points to a deviant with id of [whoid] whose rank in the group with id of [groupid] was changed to [rankid].
-    * "id:fb_activity:**15**:[groupid]:[whoid]:0", points to a deviant with id of [whoid] who left the group with id of [groupid].
-    * "id:fb_activity:**16**:[devid]:[groupid]:0", points to a deviation with id of [devid] being removed from/by the group with id of [groupid].
-    * "id:fb_activity:**17**:3712779:[msgid]:5" points to when you got a badge (e.g. 3712779 for llama)
+    * "id:fb_activity:**3**:[devid]:[whoid]:[collectionid]", refers to a deviation being added to a collection with id of [collectionid] by a user of id [whoid].
+    * "id:fb_activity:**13**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who joined the group with id of [groupid].
+    * "id:fb_activity:**14**:[groupid]:[whoid]:[rankid]", refers to a deviant with id of [whoid] whose rank in the group with id of [groupid] was changed to [rankid].
+    * "id:fb_activity:**15**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who left the group with id of [groupid].
+    * "id:fb_activity:**16**:[devid]:[groupid]:0", refers to a deviation with id of [devid] being removed from/by the group with id of [groupid].
+    * "id:fb_activity:**17**:3712779:[msgid]:5" refers to when you got a badge (e.g. 3712779 for llama)
       (17 means resource, 3712779 means llama badge) (TODO: WTF is the last number, i.e. `5`?)
     * "id:fb_activity:30:[transferid]:[whoid]:0" refers to a points transfer with id of [transferid] from user id of [whoid]
       (TODO: WTF is the last number?)
-    * "id:fb_activity:35:[topicid]:[groupid]:0" points to a group admin discussion with id of [transferid] being posted to the group with id of [groupid]
-    * "id:fb_activity:36:[noteid]:[groupid]:0" points to a group notes with id of [noteid] being posted to the group with id of [groupid]
+    * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin discussion with id of [transferid] being posted to the group with id of [groupid]
+    * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group notes with id of [noteid] being posted to the group with id of [groupid]
       (TODO: WTF is the last number?)
-  * "id:fb_comments:[id]" points to an individual comment with id of [id].
-  * "id:fb_mentions:[msgid]" points to an individual mention.
-    * "id:fb_mentions:[**2**:<i></i>id:**0**]" points to a mention with id of [id]. (TODO: WTF is 2? WTF is the last number?)
+  * "id:fb_comments:[id]" refers to an individual comment with id of [id].
+  * "id:fb_mentions:[msgid]" refers to an individual mention.
+    * "id:fb_mentions:[**2**:<i></i>id:**0**]" refers to a mention with id of [id]. (TODO: WTF is 2? WTF is the last number?)
 * "uq:[msgclass]:[subset]"
-  * "uq:devwatch:tg=[msgtype],sender=[whoid]" points to every [msgtype] that belongs to (is sent by) [whoid].  
+  * "uq:devwatch:tg=[msgtype],sender=[whoid]" refers to every [msgtype] that belongs to (is sent by) [whoid].  
      Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
-  * "uq:fb_comments:typeid=[typeid],itemid=[itemid]" points to comments on an object of type [typeid] with id [itemid].  
+  * "uq:fb_comments:typeid=[typeid],itemid=[itemid]" refers to comments on an object of type [typeid] with id [itemid].  
     For a list of all object `[typeid]`s, refer to [[Resource Types]].
-    * "uq:fb_comments:typeid=1,itemid=503742212" points to every comment on a deviation with id `503742212`  
-      (here, number 1 is object type for deviations, and 503742212 is the deviationid)
-    * "uq:fb_comments:typeid=4,itemid=16020530" points to every comment on the userid `16020530` profile  
-      (here, number 4 is object type for profile, and 16020530 is the userid)
-    * "uq:fb_comments:typeid=14,itemid=7452906" points to every comment on a poll with id of `7452906`  
-      (here, number 14 is object type for polls, and 7452906 is the pollid)
-  * "uq:fb_activity:type=[typeid],resourceid=[itemid]" points to every feedback type of [typeid] on [itemid]
-    * "uq:fb_activity:type=1,resourceid=0" points to every new watchers that you got
-    * "uq:fb_activity:type=2,resourceid=503742212" points to every favourites on the deviation with id `503742212`
-    * "uq:fb_activity:type=13,resourceid=37826444" points to every deviants joined from group message with group id `37826444`
-    * "uq:fb_activity:type=15,resourceid=37826444" points to every deviants left from group message with group id `37826444`
-    * "uq:fb_activity:type=17,resourceid=3712779" points to every given badges of badge id `3712779` (e.g. llamas)
+    * "uq:fb_comments:typeid=1,itemid=503742212" refers to every comment on a deviation with id `503742212`  
+      (here, number **1** is object type for deviations, and 503742212 is the deviationid)
+    * "uq:fb_comments:typeid=4,itemid=16020530" refers to every comment on the userid `16020530` profile  
+      (here, number **4** is object type for profile, and 16020530 is the userid)
+    * "uq:fb_comments:typeid=14,itemid=7452906" refers to every comment on a poll with id of `7452906`  
+      (here, number **14** is object type for polls, and 7452906 is the pollid)
+  * "uq:fb_activity:type=[typeid],resourceid=[itemid]" refers to every feedback type of [typeid] on [itemid]
+    * "uq:fb_activity:type=1,resourceid=0" refers to every new watchers that you got
+    * "uq:fb_activity:type=2,resourceid=503742212" refers to every favourites on the deviation with id `503742212`
+    * "uq:fb_activity:type=13,resourceid=37826444" refers to every deviants joined from group message with group id `37826444`
+    * "uq:fb_activity:type=15,resourceid=37826444" refers to every deviants left from group message with group id `37826444`
+    * "uq:fb_activity:type=17,resourceid=3712779" refers to every given badges of badge id `3712779` (e.g. llamas)
 
 The `[msgclass]` could be:
 - **notices**
@@ -200,11 +208,11 @@ The `[msgclass]` could be:
 
 The `[subset]` parameters could contain:
 - `sender`: specifies the `userid` of the sender (either user or group)
-- `typeid`
-- `itemid`
-- `parentid`
-- `type`
-- `resourceid`
+- `typeid`: possible [[Resource Types]]
+- `itemid`: refers to an object id (be it a deviation id, a profile id, etc)
+- `parentid`: refers to the parent object
+- `type`: refers to a certain type of message class
+- `resourceid`: refers to an object id too
 
 Possible message types (i.e. `tg`s) are:
 - `critiques`
@@ -215,8 +223,6 @@ Possible message types (i.e. `tg`s) are:
 - `journals`
 - `polls`
 - `activities`
-
-**NOTE:** Further discussion about this mysterious number is made [here](http://fav.me/d6bs1y6).
 
 ### Response
 Returns a simple string, i.e. `"trashed"` on success.
@@ -240,8 +246,6 @@ Moves messages to a custom folder
 
 See get_folders and get_inbox methods for the `folder_id` parameters.
 
-
-
 ## move_message
 Moves messages to a folder?
 
@@ -261,10 +265,11 @@ Removes messages from the notifications.
 
 ## get_folders
 Get a list of all custom `folderid`s in the Notifications for a logged-in user.  
+
 This includes (as could be found out so far, in this order):
-* custom folders
-* the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
-* Groups
+- custom folders
+- the main folder (without a "title", but it's the only one where "is_inbox" has a value, which is 1)
+- Groups
 
 This method will _not_ return built-in folders other than **inbox**.
 
@@ -320,13 +325,13 @@ Renames a custom folder
 * `new_name`: string, the new folder name (e.g. "Awesome stuff")
 
 ### Response
-Returns null on success
+Returns null on success.
 
 ## get_inbox
 Returns the `folderid` of the main inbox.  Very useful!
 
 ### Usage
-undocumented
+* On the activity feed? _unsure how it's used_
 
 ### Params
 None
@@ -343,13 +348,29 @@ undocumented
 
 ### Params
 * `folderid`
-* `query` (e.g. "uq:devwatch:tg=deviations", see above)
+* `query`: string (e.g. "uq:devwatch:tg=deviations", see above)
+  * `query`: "[type]:[msgclass]:[subset]"
+
+### Response
+* On success, returns an object:
+    - `type`: string (e.g. "uq")
+    - `msgclass`: string (e.g. "devwatch")
+    - `subset`: string (e.g. "tg=deviations")
+    - `status`: number, _???_, e.g. 1
+    - `result`: object, e.g.:
+        - `count`: number, e.g.: 4259
 
 ## ignore_deviation_mention
-undocumented
+Ignores deviation mentions in the Message Center?
+
+### Usage
+Unknown
 
 ### Params
-* `deviationid`
+* `deviationid`: number
+
+### Response
+undocumented
 
 ## placebo_call
 See [[Notes#placebo_call]].
