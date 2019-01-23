@@ -14,7 +14,7 @@ For more resource types, refer to [[Resource Types]].
 
 
 ## create
-Creates a new gallection folder.
+Creates a new gallection (e.g. add a folder in your gallery or favourites.)
 
 _NOTE:_ If a folder with the same name already exists, a number (e.g. **2**) is appended to the end of new folder name.
 
@@ -174,13 +174,19 @@ Returns a list of user's all collections you can move something into
         - `view_folder`
 
 ## rename
-undocumented
+Renames a gallection (e.g. a folder in your gallery or favourites.)
+
+### Usage
+* When renaming a folder using the context menu.
 
 ### Params
-* `userid`
-* `typeid`
-* `setid`
-* `name`
+* `userid`: number, the folder owner's user id.
+* `typeid`: number (e.g. **20** for Gallery, **21** for Favourites)
+* `setid`: number i.e. `folder_id`
+* `name`: string, the new folder name
+
+### Response
+Returns null on success.
 
 ## get_collections_for_lub
 Returns the list of gallections (i.e. gallery and favourite collections) for a user.
@@ -252,17 +258,6 @@ When watching a collection.
 ## move_under
 undocumented
 
-## save
-
-### Usage
-* Creates a new gallection (e.g. add a folder in your gallery or favourites.)
-
-### Params
-* `userid`: string
-* `???`: string
-* `???`: string (e.g.: "generic")
-* `???`: object (e.g.: `{"set":"....."}`)
-
 ## delete
 Removes a gallection (e.g. delete a folder in your gallery or favourites.)
 
@@ -299,17 +294,11 @@ An array containing an object for each gallection.
     position: 0,
     title: "Featured"
 
-## Gallections
-undocumented
-
-### Params
-* string
-* id
-* id
-* string
-
 ## oembed
 undocumented
+
+### Usage
+Purpose unknown.
 
 ### Params
 * string
