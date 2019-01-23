@@ -166,7 +166,7 @@ Adds a username to the watched users
 
 ### Params
 * `username`: string, the person you watch
-* `???`: string (e.g. "watch", "deviation", or "devwatch-editor" for one-click button)
+* _???_: string (e.g. "watch", "deviation", or "devwatch-editor" for one-click button)
 
 The second parameter presumably denotes the _source_ of watch.
 
@@ -245,9 +245,50 @@ Deletes watch suggestion?
 Get new suggestion(s) in the "Discover More Deviants To Watch!" widget in the Watch feed.
 
 ### Params
-* object 
+* `params`: object 
+    - `offset`: number, e.g. 6
+    - `length`: number, e.g. 0
+    - `mature_filter`: boolean, e.g. true
+    - `paging_mode`: string (e.g. "infinite")
+    - `result_type`: string (e.g. "artists")
+    - `thumb_mode`: string (e.g, "wall")
+    - `view_mode`: string (e.g. "row")
+    - `suggestion_type`: string (e.g. "home")
+    - `suggestions_cursor`: array containing objects, e.g.
+        - `source`: number, e.g. 1
+        - `offset`: number, e.g. 1
+        - `alive`: boolean, e.g. true
 
-Example: `[{"offset":"6","length":"6","mature_filter":true,"paging_mode":"infinite","result_type":"artists","thumb_mode":"wall","view_mode":"row","suggestion_type":"home","suggestions_cursor":[{"source":"1","offset":"1","alive":true},{"source":"2","offset":"0","alive":true},{"source":"4","offset":"5","alive":true},{"source":"5","offset":"7","alive":true}]}]`
+**Example:**  
+```json
+{
+    "offset": "6",
+    "length": "6",
+    "mature_filter": true,
+    "paging_mode": "infinite",
+    "result_type": "artists",
+    "thumb_mode": "wall",
+    "view_mode": "row",
+    "suggestion_type": "home",
+    "suggestions_cursor": [{
+        "source": "1",
+        "offset": "1",
+        "alive": true
+    }, {
+        "source": "2",
+        "offset": "0",
+        "alive": true
+    }, {
+        "source": "4",
+        "offset": "5",
+        "alive": true
+    }, {
+        "source": "5",
+        "offset": "7",
+        "alive": true
+    }]
+}
+```
 
 ## update_settings
 
@@ -260,6 +301,16 @@ undocumented
 **Example:** `[{"1":"1","2":"1","4":"0","8":"0","16":"0","32":"0","64":"0","128":"0","256":"1"}]`
 
 ## addWatchPopulateMessages
+undocumented
+
+### Usage
+Unsure where this method is used
+
+### Params
+* `userids`: array
+* _???_: string (e.g. "watch")
+
+### Response
 undocumented
 
 ## unsubscribePromoted
