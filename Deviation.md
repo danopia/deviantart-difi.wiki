@@ -376,6 +376,9 @@ undocumented
 * `deviation_id`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## save_gallery_destination
 undocumented
 
@@ -432,6 +435,9 @@ undocumented
 ## get_madefire_pages
 undocumented
 
+### Usage
+undocumented
+
 ### Params
 * `deviationid`: int
 
@@ -441,8 +447,14 @@ Returns a number (e.g. "0")
 ## wantsComment
 Purpose unknown
 
+### Usage
+undocumented
+
 ### Params
 * id?
+
+### Response
+undocumented
 
 ## UpdateKeywords
 undocumented
@@ -453,6 +465,9 @@ undocumented
 ### Params
 * `deviationid`: number
 * `value`: ???
+
+### Response
+undocumented
 
 ## UpdateDownloadURL
 undocumented
@@ -797,13 +812,22 @@ undocumented
 ## oembed
 undocumented
 
+### Usage
+undocumented
+
 ### Params
 * string
 * id
 * id
 * string
 
+### Response
+undocumented
+
 ## get_paid_download_link
+undocumented
+
+### Usage
 undocumented
 
 ### Params
@@ -813,6 +837,9 @@ undocumented
 undocumented
 
 ## rate_assets
+undocumented
+
+### Usage
 undocumented
 
 ### Params
