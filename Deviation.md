@@ -51,8 +51,8 @@ Adds a deviation to an existing favourite collection
 * When adding a deviation to a favourite folder
 
 ### Params
-* `deviationid`: number
-* `galleryid`: number
+* `deviationid`: number, the deviation id
+* `folderid`: string, (i.e. the `galleryid` of an existing favourite folder)
 
 ### Response
 If successful, returns a string that can be shown to the user.
