@@ -386,6 +386,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## unsave_gallery_destination
 undocumented
 
@@ -395,6 +398,9 @@ undocumented
 ### Params
 * `deviationid`: number
 * `value`: ???
+
+### Response
+undocumented
 
 ## save_group_destination
 undocumented
@@ -407,6 +413,9 @@ undocumented
 * `group_id`: number (e.g. "0")
 * `gallery_id`: ???
 
+### Response
+undocumented
+
 ## unsave_group_destination
 undocumented
 
@@ -416,6 +425,9 @@ undocumented
 ### Params
 * `deviationid`: number
 * `value`: ???
+
+### Response
+undocumented
 
 ## get_madefire_pages
 undocumented
