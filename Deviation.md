@@ -194,7 +194,7 @@ Historically, the "Cleaning up deviation submissions" reason was assigned with i
     - `error`: "You must be the deviation owner to DeleteSingle"
 
 ## GetOriginalText
-Purpose unknown
+Returns general information about a Deviation you own.
 
 ### Usage
 * Called when accessing the Deviation's description in the "Edit Skin" box.
@@ -511,56 +511,64 @@ undocumented
 undocumented
 
 ## UpdateOauth2OriginalURLWhitelist
-undocumented
+Sets the submitted Application's "Original URLs Whitelist" field
 
 ### Usage
 * When editing a Deviation using the inline editor
 
 ### Params
-* `deviationid`: number
-* `value`: ???
+* `submission_id`: number (e.g. "643564432")
+* `value`: string, space-separated list of valid URLs for your application
 
 ### Response
-undocumented
+* On success, returns the new `value`.
+* On fail:
+    - `error`: "You must be the deviation owner to update the OAuth2 original_url_whitelist"
 
 ## UpdateOauth2RedirectURIWhitelist
-undocumented
+Sets the submitted Application's "Redirect URI Whitelist" field
 
 ### Usage
-* When editing a Deviation using the inline editor
+* When submitting or editing an Application
 
 ### Params
-* `deviationid`: number
-* `value`: ???
+* `submission_id`: number (e.g. "643564432")
+* `value`: string, space-separated list of valid redirect URIs for your application
 
 ### Response
-undocumented
+* On success, returns the new `value`.
+* On fail:
+    - `error`: "You must be the deviation owner to update the OAuth2"
 
 ## UpdateOauth2ClientType
-Somewhere in the process of publishing/submitting an Application.
+Sets the submitted Application's OAuth2 grant type.
 
 ### Usage
-* When editing a Deviation using the inline editor
+* When submitting or editing an Application
 
 ### Params
-* `submission_id`?: number (e.g. "643564432")
-* `???` (e.g. "1")
+* `submission_id`: number (e.g. "643564432")
+* `mode`: number (e.g. "0" for Authorization Code, and "1" for Implicit)
 
 ### Response
-undocumented
+* On success, returns the new selected `mode`.
+* On fail:
+    - `error`: "You must be the deviation owner to update the OAuth2 implicit"
 
 ## UpdateOauth2UserAgreementURL
-undocumented
+Sets the submitted Application's license agreement URL.
 
 ### Usage
-* When editing a Deviation using the inline editor
+* When submitting or editing an Application
 
 ### Params
-* `deviationid`: number
-* `value`: ???
+* `submission_id`: number (e.g. "643564432")
+* `url`: string
 
 ### Response
-undocumented
+* On success, returns the new selected `url`.
+* On fail:
+    - `error`: "You must be the deviation owner to update the OAuth2"
 
 ## UpdateOauth2UserAgreementTitle
 undocumented
@@ -569,8 +577,8 @@ undocumented
 * When editing a Deviation using the inline editor
 
 ### Params
-* `deviationid`: number
-* `value`: ???
+* `submission_id`: number (e.g. "643564432")
+* `value`: string
 
 ### Response
 undocumented
