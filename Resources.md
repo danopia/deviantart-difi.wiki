@@ -85,9 +85,9 @@ Returns possible categories based on a query?
 
 ## get_thumb
 ### Params
-* id : number (i.e. "1")
+* id : number (e.g. "1")
 * id : number (deviation id?)
-* id : number (i.e. "0")
+* id : number (e.g. "0")
 * string
 * [int] : integer array
 
