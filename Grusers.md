@@ -75,15 +75,25 @@ Returns the sidebar Header of the group's icon for your message center.
                     <rollups />
 
 ## fetchGroupListForSubmitTheSecond
-Purpose unknown
+Returns a list of groups that the user can submit deviations to?
 
 ### Usage
-* Called when loading the In-line editor?
+* Called when loading the inline editor
 
 ### Params
 * `deviationid`: id
 * `maybeblog`: boolean (i.e. can_be_blog)
 * `blogonly`: boolean (i.e. blog_groups_only)
+
+### Response
+* `groups`: key-associative array, containing objects
+    - `userid`: number, the group id
+    - `username`: string, the group's username
+    - `submission_folders`: object, containing possible submit folders
+        - ` { [folderid] : "[foldername]" }`
+    - `deviationexists`: boolean (e.g. false)
+    - `saved_destination`: boolean (e.g. false)
+* `warnings`: array (e.g. `[]`)
 
 ## fetchMembersPaged
 ### Params
