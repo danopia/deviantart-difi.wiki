@@ -70,9 +70,18 @@ This method was called by `Lub.requestArt`, which is in turn called by one of Lu
 Unknown, most likely html
 
 ## categories_from_query
+Returns possible categories based on a query?
+
+### Usage
+* When submitting a deviation with the inline editor
 
 ### Params
-* `queries`  : string
+* `queries`: string (e.g. the Deviation title)
+
+### Response
+* On success, returns an array containing objects
+    - `catid`: number, e.g. `1868`
+    - `cattitles`: array containing strings, e.g. `["Digital Art", "Mixed Media", "Other"]`
 
 ## get_thumb
 ### Params
