@@ -77,7 +77,6 @@ If successful, returns a string that can be shown to the user.
 
     "Favourite removed"
 
-
 ## IsFavourite
 `REMOVED` – This call seems to have been removed and not used anymore.  
 For alternative methods to fetch the favourite status, visit [this page](../Fetching-Favourite-status).
@@ -102,27 +101,30 @@ undocumented
 ## Store
 Stores a deviation, temporarily hiding it from the public.
 
+### Usage
+* On the "Manage Deviations" page.
+
 ### Params
 * `deviationid`: number
 
 ### Response
 Returns null on success.
-
 
 ## ToggleComments
 Enables or disables comments for a deviation.
 
 ### Usage
 * When editing a Deviation using the inline editor
+* On the "Manage Deviations" page
 
 ### Params
 * `deviationid`: number
-* `enablecomments`: boolean
+* `enabled`: boolean (e.g. **false** for disabled, **true** for enabled)
 
 ### Response
-Returns null on success.
+* Returns null on success.
 
-On error:
+* On error:
     - `error`: "You must be the deviation owner to toggle the comment preference"
 
 ## TogglePrints
@@ -133,7 +135,7 @@ Enables or disables the "Sell Prints" option in a Deviation
 
 ### Params
 * `deviationid`: number (e.g. 629604259)
-* `enableprints`: boolean (e.g. false)
+* `enabled`: boolean (e.g. **false** for disabled, **true** for enabled)
 
 ### Response
 * On success, _null_.
@@ -143,18 +145,21 @@ Enables or disables the "Sell Prints" option in a Deviation
 ## Unstore
 Unstores a deviation, restoring public view.
 
+### Usage
+* On the "Manage Deviations" page.
+
 ### Params
 * `deviationid`: number
 
 ### Response
 Returns null on success.
 
-
 ## UpdateShareMode
-Updates a deviation's share settings.
+Changes a deviation's share mode settings.
 
 ### Usage
 * When editing a Deviation using the inline editor
+* On the "Manage Deviations" page
 
 ### Params
 * `deviationid`: number
@@ -162,8 +167,6 @@ Updates a deviation's share settings.
 
 ### Response
 Returns null on success.
-
-
 
 ## DeleteSingle
 Used to delete a deviation.
@@ -191,60 +194,69 @@ Historically, the "Cleaning up deviation submissions" reason was assigned with i
     - `error`: "You must be the deviation owner to DeleteSingle"
 
 ## GetOriginalText
+Purpose unknown
 
 ### Usage
-Called when accessing the Deviation's description in the "Edit Skin" box.
+* Called when accessing the Deviation's description in the "Edit Skin" box.
 
 ### Params
 * `deviation_id`: int (e.g. "777859200")
 
 ### Response
-```json
-"id": 777859200,
-"text": "This is an example text",
-"title": "Devious Journal Draft",
-"version": "0",
-"stash": true,
-"privateid": "8926736330769491",
-"url": "https:\/\/sta.sh\/02fw9i21u6ab",
-"short_url": "https:\/\/sta.sh\/02fw9i21u6ab",
-"metadata": {
-    "skinid": "11780738",
-    "flip": 0,
-    "song": "",
-    "book": "",
-    "movie": "",
-    "food": "",
-    "drink": "",
-    "game": "",
-    "fullview": false
-},
-"skin": {
-    "userid": "27200967",
-    "itemid": "11780738",
-    "itemtype": "2",
-    "deviationid": "245948517",
-    "attributes": "8",
-    "label": "Rainbow Journal Skin v.1.3"
-}
-```
+* On success, returns:
+    ```json
+    "id": 777859200,
+    "text": "This is an example text",
+    "title": "Devious Journal Draft",
+    "version": "0",
+    "stash": true,
+    "privateid": "8926736330769491",
+    "url": "https:\/\/sta.sh\/02fw9i21u6ab",
+    "short_url": "https:\/\/sta.sh\/02fw9i21u6ab",
+    "metadata": {
+        "skinid": "11780738",
+        "flip": 0,
+        "song": "",
+        "book": "",
+        "movie": "",
+        "food": "",
+        "drink": "",
+        "game": "",
+        "fullview": false
+    },
+    "skin": {
+        "userid": "27200967",
+        "itemid": "11780738",
+        "itemtype": "2",
+        "deviationid": "245948517",
+        "attributes": "8",
+        "label": "Rainbow Journal Skin v.1.3"
+    }
+    ```
+
+* On fail, returns:
+    - `error`: "Not editable"
+    - `error`: "You must be the deviation owner to get the original file"
 
 ## UpdateTags
-Changes a Deviation's tags - more research needed
+Changes a Deviation's tags?  _more research is needed_
 
 ### Usage
 * When saving a Deviation in the edit page
 
 ### Params
 * `deviation_id`: int (e.g. 629604259)
-* `tags`: string containing json-encoded array
-```json
-[
-    ["tag1", "typed"],
-    ["tag2", "typed"],
-    ["etc", "typed"],
-]
-```
+* `tags`: string containing json-encoded array, e.g.:
+    ```json
+    [
+        ["tag1", "typed"],
+        ["tag2", "typed"],
+        ["etc", "typed"],
+    ]
+    ```
+
+### Response
+undocumented
 
 ## UpdateContestId
 Changes a Deviation's Contest Id?
@@ -255,6 +267,9 @@ Changes a Deviation's Contest Id?
 ### Params
 * `deviation_id`: int (e.g. 629604259)
 * `contest_id`: number (e.g. "0" for no contest?)
+
+### Response
+Returns null on success.
 
 ## UpdateCategoryId
 Assigns a Deviation with a category
@@ -268,7 +283,11 @@ Assigns a Deviation with a category
 
 **TODO:** How is cat_id calculated?
 
+### Response
+undocumented
+
 ## UpdateDescription
+Changes a Deviation's description field
 
 ### Usage
 * When editing the description field of a deviation.
@@ -285,31 +304,67 @@ Assigns a Deviation with a category
     - `error`: You must be the Deviation owner to update the description
 
 ## UpdateTitle
-Changes a Deviation's title
+Changes either a Deviation or a Journal's title
 
 ### Usage
 * When editing the title field of a deviation.
+* When renaming a journal in the Sta.sh
 
 ### Params
 * `deviationid`: string (e.g. "571742073")
 * `name`: string (e.g. "My really nice art")
 
+### Response
+* On success, returns _null_.
+* On error:
+    - `error`:
+        - `code`: `"ERR_UNAUTHORIZED"`
+        - `human`: `"You must be the Deviation owner to update the description"`
+
 ## deviationids_from_stashids
-undocumented
+Converts from `stashid`s to `deviationid`s?  _more research is needed_
+
+### Usage
+* On a modal somewhere?
+
+### Params
+* `stashids`: array, containing numbers
+
+### Response
+Returns a number (e.g. "0")
 
 ## delete_attachment
-undocumented
+Removes a premium attachment from a Deviation?
+
+### Usage
+* When editing a Deviation using the inline editor
 
 ### Params
 * `deviationid`: int
-* `assetid`
+* `assetid`: int
+
+### Response
+Returns null on success
 
 ## add_attachment
-undocumented
+Adds another deviation as a sellable attachment to another deviation
+
+### Usage
+* When checking "Include original file as Premium Content" in the inline editor
 
 ### Params
 * `deviationid`: int
 * `attachment_id`: int
+
+### Response
+* On success, returns:
+    - `attachment_data`: object
+        - `url`: string, absolute url to the attachment deviation
+        - `size`: string, human-readable file size of the attachment (e.g. "5.5 MB")
+        - `name`: string, the file name of the attachment (e.g. "Original_file.jpg")
+        - `deviationid`: number, the deviation id of the attachment (i.e. same as `attachment_id`)
+* On fail, returns:
+    - `error`: "Deviation is not valid"
 
 ## Resize
 undocumented
@@ -366,7 +421,10 @@ undocumented
 undocumented
 
 ### Params
-* `deviationid`
+* `deviationid`: int
+
+### Response
+Returns a number (e.g. "0")
 
 ## wantsComment
 Purpose unknown
@@ -394,6 +452,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## UpdateLicenseType
 Changes a Deviation's license
 
@@ -407,6 +468,9 @@ Changes a Deviation's license
     - **Allow modifications** controls `sa` (share-alike) and `nd`
     - **Allow commercial uses** disabled will result in `nc`
 
+### Response
+undocumented
+
 ## UpdateRedrawDisplayAs
 undocumented
 
@@ -416,6 +480,9 @@ undocumented
 ### Params
 * `deviationid`: number
 * `value`: ???
+
+### Response
+undocumented
 
 ## UpdatePremiumContentPrice
 undocumented
@@ -427,6 +494,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## UpdatePremiumContentTerms
 undocumented
 
@@ -436,6 +506,9 @@ undocumented
 ### Params
 * `deviationid`: number
 * `value`: ???
+
+### Response
+undocumented
 
 ## UpdateOauth2OriginalURLWhitelist
 undocumented
@@ -447,6 +520,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## UpdateOauth2RedirectURIWhitelist
 undocumented
 
@@ -457,6 +533,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## UpdateOauth2ClientType
 Somewhere in the process of publishing/submitting an Application.
 
@@ -464,8 +543,11 @@ Somewhere in the process of publishing/submitting an Application.
 * When editing a Deviation using the inline editor
 
 ### Params
-* `submission id?` (i.e. "643564432")
-* `???` (i.e. "1")
+* `submission_id`?: number (e.g. "643564432")
+* `???` (e.g. "1")
+
+### Response
+undocumented
 
 ## UpdateOauth2UserAgreementURL
 undocumented
@@ -477,6 +559,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## UpdateOauth2UserAgreementTitle
 undocumented
 
@@ -486,6 +571,9 @@ undocumented
 ### Params
 * `deviationid`: number
 * `value`: ???
+
+### Response
+undocumented
 
 ## ToggleScraps
 undocumented
@@ -497,45 +585,61 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
-## TogglePremiumContent
+### Response
 undocumented
+
+## TogglePremiumContent
+Enables or disables premium content for a deviation.
 
 ### Usage
 * When editing a Deviation using the inline editor
 
 ### Params
 * `deviationid`: number
-* `value`: ???
+* `enabled`: boolean (e.g. **false** for disabled, **true** for enabled)
+
+### Response
+Returns null on success.
 
 ## ToggleDownloadable
-undocumented
+Enables or disables free downloads of a Deviation.
 
 ### Usage
 * When editing a Deviation using the inline editor
 
 ### Params
 * `deviationid`: number
-* `value`: ???
+* `enabled`: boolean (e.g. **false** for disabled, **true** for enabled)
+
+### Response
+Returns null on success.
 
 ## ToggleWatermark
-undocumented
+Enables or disables the DeviantArt watermark on the deviations
 
 ### Usage
 * When editing a Deviation using the inline editor
 
 ### Params
 * `deviationid`: number
-* `value`: ???
+* `enabled`: boolean (e.g. **false** for disabled, **true** for enabled)
+
+### Response
+Returns null on success.
 
 ## ToggleCritique
-undocumented
+Enables or disables critiques for a deviation.
 
 ### Usage
 * When editing a Deviation using the inline editor
+* On the "Manage Deviations" page
 
 ### Params
 * `deviationid`: number
-* `value`: ???
+* `enabled`: boolean (e.g. **false** for disabled, **true** for enabled)
+
+### Response
+Returns null on success.
 
 ## ToggleMature
 Marks a Deviation as "Mature Content".
@@ -572,13 +676,16 @@ Purpose unknown
 ## save_subject_tags
 undocumented
 
+### Usage
+* When editing a Deviation using the inline editor
+
 ### Params
 * `deviationid`: int (e.g. 780240862)
 * `value`: string (e.g. `[]`)
 * `uses_autosave`: boolean (e.g. true)
 
 ### Response
-undocumented
+Returns null on success.
 
 ## ToggleJournalFeatured
 undocumented
@@ -590,6 +697,9 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## toggle_excluded_from_scrapbook
 undocumented
 
@@ -600,14 +710,20 @@ undocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## DeleteFullview
 undocumented
 
-## Usage
+### Usage
 Purpose unknown
 
 ### Params
 * `deviationid`: number
+
+### Response
+undocumented
 
 ## RenotifyDevwatch
 When this method is called, the owner's watchers will be notified of the Deviation update.
@@ -636,6 +752,9 @@ undocumented
 * `option`: ???
 * `toggle`: ???
 
+### Response
+undocumented
+
 ## UpdatePrints
 undocumented
 
@@ -652,6 +771,9 @@ unocumented
 * `deviationid`: number
 * `value`: ???
 
+### Response
+undocumented
+
 ## oembed
 undocumented
 
@@ -667,21 +789,27 @@ undocumented
 ### Params
 * `deviationid`
 
+### Response
+undocumented
+
 ## rate_assets
 undocumented
 
 ### Params
-* `deviationid`
-* `rating?`
+* `deviationid`: int
+* `rating`?
+
+### Response
+undocumented
 
 ## RequestPrint
 `REMOVED` Used to send a request to the artist asking that they make the Deviation available for purchase as a print.
 
 ### Params
-* `deviationid`
+* `deviationid`: number
 
 ## reload_meta_pane
 `REMOVED`
 
 ### Params
-* `deviationid`
+* `deviationid`: number
