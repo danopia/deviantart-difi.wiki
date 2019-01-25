@@ -1,6 +1,6 @@
 This class interacts with the messages in the Message Center (i.e. notifications).
 
-The methods described here can be reverse-engineered by the analyzing the source-code presented in the following files:  
+The methods described here can be reverse-engineered by analyzing the source-code presented in the following files:  
 - [`messagebox.js`](https://web.archive.org/web/20181206002507/http://s.deviantart.com/styles/jms/pages/messagebox.js)
 - [`feed.js`](https://web.archive.org/web/20181206002524/http://st.deviantart.net/css/feed.js)
 - [`deviant3.js`](https://web.archive.org/web/20181206002548/http://st.deviantart.net/css/deviant3.js)
@@ -23,6 +23,7 @@ Used to load subpages in the Messaging system.
     Here, `itemid` is the deviant's user id.
   * "oq:devwatch:0:48:f:tg=deviations,group=sender" stacks Deviations together by sender
   * "oq:devwatch:0:48:f:tg=status,sender=16020530" refers to Status Messages made by a deviant with userid of 16020530.
+  * "oq:fb_activity:0:40:f:type=14,resourceid=13461179" refers to all feedback activity of type **14** that is made on an account with user id of `13461179` (i.e. members of the group who changed their role)
   * "oq:fb_activity:0:40:f:type=17,resourceid=3712779" refers to receiving llama badges
     (maybe llamas are one of many resources).
   * "oq:fb_activity:0:40:f:type=1,resourceid=0" can be used to fetch all activity regarding deviants who have watched this account.
@@ -127,7 +128,7 @@ The `messagepath` parameter can reference a bunch of different things.
 
 The first parameter (e.g. `id` or `uq`) addresses how a message is selected, either by a unique id, or a range.  
 - `id` addresses a single specific message
-- `uq` addresses a series of messages that share a common thing, e.g. by an specific user or a message class
+- `uq` addresses a series of messages that share a common thing, e.g. by a specific user or a message class
 
 The second parameter (i.e. [msgclass]) denotes the message class, and is constant in every query.  
 (refer to the bottom of this subsection for a list of possible classes)
@@ -167,14 +168,14 @@ Here is a list of possible queries:
       (TODO: WTF is the last number? Is it a placeholder for unused parameters?)
     * "id:fb_activity:**3**:[devid]:[whoid]:[collectionid]", refers to a deviation being added to a collection with id of [collectionid] by a user of id [whoid].
     * "id:fb_activity:**13**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who joined the group with id of [groupid].
-    * "id:fb_activity:**14**:[groupid]:[whoid]:[rankid]", refers to a deviant with id of [whoid] whose rank in the group with id of [groupid] was changed to [rankid].
+    * "id:fb_activity:**14**:[groupid]:[whoid]:[rankid]", refers to a deviant with id of [whoid] whose rank (i.e. role) in the group with id of [groupid] was changed to [rankid].
     * "id:fb_activity:**15**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who left the group with id of [groupid].
     * "id:fb_activity:**16**:[devid]:[groupid]:0", refers to a deviation with id of [devid] being removed from/by the group with id of [groupid].
     * "id:fb_activity:**17**:3712779:[msgid]:5" refers to when you got a badge (e.g. 3712779 for llama)
       (17 means resource, 3712779 means llama badge) (TODO: WTF is the last number, i.e. `5`?)
     * "id:fb_activity:30:[transferid]:[whoid]:0" refers to a points transfer with id of [transferid] from user id of [whoid]
       (TODO: WTF is the last number?)
-    * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin discussion with id of [transferid] being posted to the group with id of [groupid]
+    * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin or forum discussion with id of [transferid] being posted to the group with id of [groupid]
     * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group notes with id of [noteid] being posted to the group with id of [groupid]
       (TODO: WTF is the last number?)
   * "id:fb_comments:[id]" refers to an individual comment with id of [id].
@@ -195,6 +196,7 @@ Here is a list of possible queries:
     * "uq:fb_activity:type=1,resourceid=0" refers to every new watchers that you got
     * "uq:fb_activity:type=2,resourceid=503742212" refers to every favourites on the deviation with id `503742212`
     * "uq:fb_activity:type=13,resourceid=37826444" refers to every deviants joined from group message with group id `37826444`
+    * "uq:fb_activity:type=14,resourceid=37826444" refers to every deviants who changed their role on a group with group id `37826444`
     * "uq:fb_activity:type=15,resourceid=37826444" refers to every deviants left from group message with group id `37826444`
     * "uq:fb_activity:type=17,resourceid=3712779" refers to every given badges of badge id `3712779` (e.g. llamas)
 
@@ -293,7 +295,7 @@ Creates a folder for organizing notifications
 ### Params
 * `foldername`: string, e.g. "Devious Folder"
 
-If name is not set, defaults to "Devious Folder".
+If the name is not set, defaults to "Devious Folder".
 
 ### Response
 * `folderid`: number, an id that is assigned to the new folder.
