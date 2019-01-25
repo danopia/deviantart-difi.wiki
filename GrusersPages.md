@@ -1,36 +1,40 @@
 More information can be obtained by studying [group_secrets.js](https://web.archive.org/web/20181218033259/https://s.deviantart.net/css/group_secrets.js).
 
 ## fetchLayoutList
+Returns Layout A, Layout B, Layout C, Layout D and Group member information.
 
 ### Usage
-When editing the layout of a Group profile? Returns Layout A, Layout B, Layout C, Layout D and Group member information.
+* When editing the layout of a Group profile?
 
 ### Params
-* `nzid` (group/page id?)
-* `string` (i.e. "group")
+* `nzid`: number (group/page id?)
+* _???_: string (e.g. "group")
+
+### Response
+undocumented
 
 ## removePage
 undocumented
 
 ### Params
-* `gruser_id`
-* `page_id`
+* `gruser_id`: number
+* `page_id`: number
 
 ## addPage
 undocumented
 
 ### Params
-* `gruser_id`
-* `name`
-* `position`
+* `gruser_id`: number
+* `name`: string
+* `position`: number
 
 ## renamePage
 undocumented
 
 ### Params
-* `gruser_id`
-* `page_id`
-* `???`
+* `gruser_id`: number
+* `page_id`: number
+* _???_: unknown
 
 ## setPageLayout
 undocumented
@@ -42,7 +46,7 @@ undocumented
 * `group_id`: number (e.g. "19041998")
 * `page_name`: string (e.g. "frontroom")
 * `selected_layout`: number (e.g. "0")
-* ???: unknown
+* _???_: unknown
 
 ### Response
 undocumented
