@@ -43,7 +43,7 @@ Appears to create a "Featured" gallery for the current user if he doesn't have o
 
 The actual purpose is kinda unknown.
 
-See also [[Aggregations]].`get_galleries_initial` (both methods are typically called together)
+See also [`Aggregations::get_galleries_initial`](Aggregations#get_galleries_initial) (both methods are typically called together)
 
 ### Usage
 * Pretty sure we found this when initiating a drag-and-drop action.
@@ -81,9 +81,9 @@ e.g. Removes a deviation from a gallery.
 ### Params
 * `userid`: number, the folder owner's userid
 * `gallerytype`: number (e.g. 20 for Gallery and 21 for Favourites)
-* `galleryid`: number
+* `galleryid`: number, the destination folder id
 * `resourcetype`: number (e.g. **1** for a Deviation)
-* `resourceid`: number, (e.g. `deviationid` when the resource type is **1**)
+* `resourceid`: number (e.g. `deviationid` when the resource type is **1**)
 
 ### Response
 Returns null on success
@@ -107,6 +107,16 @@ Puts a "resource" (such as a Deviation) into a Gallection folder (e.g. Favourite
 _NOTE:_ `rid` stands for `resourceid`, and is often found in the `collect_rid` attribute of HTML elements.  
 It usually is a two-element array, such that `rid = [resourcetype, resourceid]`  
 e.g. `rid[0]` should be **1** for Deviations, and `rid[1]` refers to a deviation id.
+
+### Example
+The following request is called when a user adds a deviation to a favourite gallection:  
+
+    "Gallections","add_resource",["{userid}","{foldertype}","{gallectionid}","1","{deviationid}","0"]
+
+Couple of notes:
+- Here, `{foldertype}` is 21 for favourites
+- The third to last number (**1**) indicates that we are adding a deviation
+- The last number (**0**) means that the deviation is added to the top of favourite folder
 
 ### Response
 Return true on success.
