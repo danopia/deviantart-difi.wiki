@@ -13,16 +13,27 @@ Returns basic information on the current page and the pages below it.
 
 ### Params
 * `path`: string, path to the current page
-    - "gallections/danopia/20"
+    - "gallections/danopia/20" (i.e. gallery folders of the user `danopia`)
     - "friends/danopia"
     - "mood"
     - "art"
     - "art/digitalart/3d/characters"
-* `depth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
+* `maxdepth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
+
+### Example
+Using a `GET` method works fine:
+
+    https://deviantart.com/global/difi/?t=json&c[]=Menu;get;art,2
+
+or:
+
+    https://deviantart.com/global/difi/?t=json&c[]=Menu;get;gallections/danopia/20,2
 
 ### Response
-Returns an object that can be used to build a dynamic navigation menu. Example object:
+Returns an object that can be used to build a dynamic navigation menu. 
 
+* Example for **`gallections/danopia/20`**
+    ```json
     {"href":"http:\/\/danopia.deviantart.com\/gallery\/",
      "path":["gallections","danopia","20"],
      "children":[
@@ -38,9 +49,10 @@ Returns an object that can be used to build a dynamic navigation menu. Example o
        "href":"http:\/\/danopia.deviantart.com\/gallery\/27914651",
        "path":["gallections","danopia","20",27914651],"id":27914651}],
        "title":"Gallery Folders"}}}
+    ```
 
-When used with moods:
-
+* Example for **`mood/1`**
+    ```
     {"path":["mood"],
      "title":"Moods",
      "children":[
@@ -61,3 +73,4 @@ When used with moods:
          "title":"Cheerful",
          "children":[]},
     . . .
+    ```
