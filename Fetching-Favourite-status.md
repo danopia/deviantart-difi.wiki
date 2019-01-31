@@ -1,5 +1,5 @@
 A recurring problem is how to check, if a deviation was faved or collected by a user.
-In the past, Deviation::is_favourite did solve this issue. This Method was removed in early 2017, though.
+In the past, [`Deviation::is_favourite`](Deviation#isfavourite) did solve this issue. This Method was removed in early 2017, though.
 
 Now here are 2 common ways presented to check for a favourite status without this call.
 
@@ -25,4 +25,9 @@ For userscripts and addons, in principle, you can go to user.deviantart.com/favo
 * If you manipulate the website while you scan, you will likely block the browser for the user during this time.
 * Your database will not keep itself up to date. You will need to take care of added and removed favourites.
 
-TODO: check if there is a way to get a favourite-folder's list of deviations via DiFi.
+## Other options:
+**TODO:**
+- Using the `https://www.deviantart.com/deviation/[deviation_id]/favourites` method
+- Using [[DeveloperConsole]]'s `/deviation/{deviationid}` and checking `"is_favourited"` property
+- By examining the [[Gallections]] content, 
+  check if there is a way to get a favourite-folder's list of deviations via DiFi.
