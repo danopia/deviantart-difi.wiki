@@ -65,23 +65,36 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
        "deviationid":190209552}}
 
 ## getAllGroups
+Returns a list of groups a deviation is submitted to
 
 ### Usage
-* Get a list of groups a deviation is submitted to
+* On the deviation submit page?
 
 ### Params
 * `deviationid`: number
 
-### JS example
+### Javascript Example
 
-    var duser=$("div.dev-title-container h1 a.u").html().toLowerCase(); //author's name toLower
-    var devid=$("div.dev-title-container h1 a").first().attr("href").match(/\d+$/i); //deviation-id
+    var duser = $("div.dev-title-container h1 a.u").html().toLowerCase(); //author's name toLower
+    var devid = $("div.dev-title-container h1 a").first().attr("href").match(/\d+$/i); //deviation-id
     $.ajax({
         mimeType: "text/html; charset=ISO-8859-1", //sometimes some strange behavior without charset...
         url: "http://"+duser+".deviantart.com/global/difi/?c[]=%22DeviationView%22,%22getAllGroups%22,["+devid+"]&t=xml"
     }).done(function(data){
         console.log(data)
     });
+
+### Response
+* On success, a [[Dialog]] object.  
+  scrape for `[data-gmiclass="GroupList"]` elements and get the following attributes:
+    - `gmi-groupid`: number, e.g. 37826444
+    - `gmi-groupname`: string, e.g. "DeviousBots"
+    - `gmi-allowremove`: number, e.g. **1** if you can remove the deviation from the group, **0** otherwise
+  scrape for `.grpicon a img.avatar[src]` for the group icon url 
+  scrape for `.grpicon a img.avatar[alt]` for the group icon mention string (e.g. `:icondeviousbots:`)  
+  scrape for `.grptagline` for the group's tagline  
+  scrape for `.grpname` to get group's rank and username
+
 
 ## getInlineEditor
 
@@ -91,33 +104,50 @@ Returns a [[Dialog]] and some deviation info. An image URL can be scraped from t
 ### Params
 * `deviationid`: number
 
+### Response
+* On success, returns a [[Dialog]] object with the Inline editor elements
+* On fail:
+    - `error`: "Permission Error"
+
 ## create_from_text_and_edit
+Purpose unknown
+
 ### Params
-Undocumented, but there are some
 * `text`: string
 * `folder_name`: string
 * `category`: string
+
 Example: `["example Literature Deviation text submitted by user","Saved Submissions",""]`
 
 ## getBlankInlineEditor
 Returns the Submit page HTML?
+
 ### Usage
+* When submitting a new deviation?
+
 ### Params
 None
+
 ### Response
-Returns a [[Dialog]]-like object. 
+Returns a [[Dialog]] object. 
+
+Not much of a useful information is present in the response.
 
 ## getILEPiecesWithDefaults
 undocumented
+
 ### Params
 * `deviationid`: number
-* string
-* boolean
+* _???_: string
+* _???_: boolean
 
 ## getILEPreview
-### Usage
 Returns HTML for additional options on the Submit page
+
+### Usage
+
 ### Params
 * `deviationid`: number
+
 ### Response
 undocumented
