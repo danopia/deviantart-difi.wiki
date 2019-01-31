@@ -15,7 +15,7 @@ Returns basic information on the current page and the pages below it.
 * `path`: string, path to the current page
     - "gallections/danopia/20" (i.e. gallery folders of the user `danopia`)
     - "friends/danopia"
-    - "mood"
+    - "mood" (_deprecated_)
     - "art"
     - "art/digitalart/3d/characters"
 * `maxdepth`: number, how far down to list children. 1-2 is valid on menus, 1-3 for moods
@@ -51,7 +51,7 @@ Returns an object that can be used to build a dynamic navigation menu.
        "title":"Gallery Folders"}}}
     ```
 
-* Example for **`mood/1`**
+* Example for **`mood/1`** (_deprecated_)
     ```
     {"path":["mood"],
      "title":"Moods",
