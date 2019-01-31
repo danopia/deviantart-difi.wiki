@@ -61,8 +61,8 @@ This method was called by `Lub.requestArt`, which is in turn called by one of Lu
 * The purpose (and required values) of the rid[#]s are unknown.
 
 ### Params
-* `unknown`: (rid[0])
-* `unknown`: (rid[1])
+* `resourcetype`: number (i.e. rid[0], "1" for deviations)
+* `resourceid`: number (i.e. rid[1], deviationid?)
 * `imagesize`: string ("thumb150")
 * `flags`: string ("artist:1,title:1", "")
 
@@ -85,8 +85,8 @@ Returns possible categories based on a query?
 
 ## get_thumb
 ### Params
-* id : number (e.g. "1")
-* id : number (deviation id?)
+* `resourcetype`: number (e.g. "1" for deviations)
+* `resourceid`: number (deviationid?)
 * id : number (e.g. "0")
 * string
 * [int] : integer array
