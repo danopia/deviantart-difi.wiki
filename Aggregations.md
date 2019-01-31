@@ -1,5 +1,7 @@
 This class is used in the collections feature of deviantART.
 
+_DEPRECATED: See [[Gallections]] instead._
+
 ## create_featured
 undocumented
 
@@ -12,11 +14,12 @@ Adds a deviation to a gallery.
 * Adding deviations directly to the gallections.
 
 ### Params
-* `userid`: string
-* `???`: number/string (observed `0` and `"326330479"`) (TODO: might be the deviation to place this one before) *NOTE* Recently observed that this was omitted when adding a deviation to the Gallections.
+* `userid`: number
+* `???`: number/string (observed `0` and `"326330479"`) (TODO: might be the deviation to place this one before)  
+  *NOTE* Recently observed that this was omitted when adding a deviation to the Gallections.
 * `foldertype`: number (20 for Gallery, 21 for Favorites)
-* `gallectionid`: number (i.e. 62756121) *NOTE* Observed only when adding deviations to a gallection. Otherwise omitted.
-* `???`: number (1) *NOTE* Observed only when adding deviations to a gallection. Otherwise omitted.
+* `gallectionid`: number (e.g. 62756121)  *NOTE* Observed only when adding deviations to a gallection. Otherwise omitted.
+* `resourcetype`: number (e.g. 1)  *NOTE* Observed only when adding deviations to a gallection. Otherwise omitted.
 * `deviationid`: number (i.e. 42787550)
 * `???`: number (1) *NOTE* This was observed only when the second param had a non-zero value. Otherwise this param is omitted. Completely.
 * `???`: number (0)
