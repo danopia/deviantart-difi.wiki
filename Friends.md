@@ -205,9 +205,9 @@ Adds a username to the watched users
 
 ### Params
 * `username`: string, the person you watch
-* _???_: string (e.g. "watch", "deviation", or "devwatch-editor" for one-click button)
+* `origin`: string (e.g. "watch", "deviation", or "devwatch-editor" for one-click button)
 
-The second parameter presumably denotes the _source_ of watch.
+The second parameter appears to indicate the originated _source_ of watch.
 
 ### Response
 * `attributes`: int, the watch flag bits (e.g. 11)
