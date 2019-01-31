@@ -4,7 +4,7 @@ This class appears to return resources which are used in deviantART.
 `REMOVED` Generates HTML to represent something (a deviation?) based on a query given in the parameters.
 
 ### Usage
-* Was called along with [[Aggregations]].`add_resource` and [[Gallections]].`remove_resource`, so it looks like it is used when moving deviations between folders.
+* Was seen along with [`Aggregations::add_resource`](Aggregations#add_resource) and [`Gallections::remove_resource`](Gallections#remove_resource), so it looks like it is used when moving deviations between folders.
 * When listing deviations in a group in a Modal.
 * Fetching Search Results
 
