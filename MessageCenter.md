@@ -175,17 +175,26 @@ Here is a list of possible queries:
       (17 means resource, 3712779 means llama badge) (TODO: WTF is the last number, i.e. `5`?)
     * "id:fb_activity:30:[transferid]:[whoid]:0" refers to a points transfer with id of [transferid] from user id of [whoid]
       (TODO: WTF is the last number?)
+    * "id:fb_activity:31:**0**:[whoid]:[orderid]" refers to a someone with user id of [whoid] giving you Core Membership, with the order id if [orderid]  
+      (TODO: WTF is 0?)
     * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin or forum discussion with id of [transferid] being posted to the group with id of [groupid]
     * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group notes with id of [noteid] being posted to the group with id of [groupid]
       (TODO: WTF is the last number?)
   * "id:fb_comments:[id]" refers to an individual comment with id of [id].
-  * "id:fb_mentions:[msgid]" refers to an individual mention.
-    * "id:fb_mentions:[**2**:<i></i>id:**0**]" refers to a mention with id of [id]. (TODO: WTF is 2? WTF is the last number?)
+  * "id:fb_mentions:[typeid]:[itemid]:[mentioned_id]" refers to an individual mention.  
+    _NOTE:_ For a list of all object `[typeid]`s, refer to [[Resource Types]].
+    * "id:fb_mentions:**1**:[journalid]:[deviationid]" refers to a mention of your deviation with id of [deviationid], on someone's journal with id of [journalid].  
+    * "id:fb_mentions:**2**:[journalid]:**0**" refers to a mention on someone's journal with id of [journalid].  
+      (TODO: WTF is 2? WTF is the last number?)
+    * "id:fb_mentions:**4**:[commentid]:**0**" refers to a mention of your username on a reply comment with id of [commentid].  
+      (TODO: WTF is the last number?)
+    * "id:fb_mentions:**6**:[statusid]:**0**" refers to a mention of your username on an status message with id of [statusid].  
+      (TODO: WTF is the last number?)
 * "uq:[msgclass]:[subset]"
   * "uq:devwatch:tg=[msgtype],sender=[whoid]" refers to every [msgtype] that belongs to (is sent by) [whoid].  
      Used by the Delete All feature. [msgtype] can be "deviations", "polls", etc.
   * "uq:fb_comments:typeid=[typeid],itemid=[itemid]" refers to comments on an object of type [typeid] with id [itemid].  
-    For a list of all object `[typeid]`s, refer to [[Resource Types]].
+    _NOTE:_ For a list of all object `[typeid]`s, refer to [[Resource Types]].
     * "uq:fb_comments:typeid=1,itemid=503742212" refers to every comment on a deviation with id `503742212`  
       (here, number **1** is object type for deviations, and 503742212 is the deviationid)
     * "uq:fb_comments:typeid=4,itemid=16020530" refers to every comment on the userid `16020530` profile  
