@@ -184,7 +184,7 @@ Here is a list of possible queries:
   * "id:fb_mentions:[typeid]:[itemid]:[mentioned_id]" refers to an individual mention.  
     _NOTE:_ For a list of all object `[typeid]`s, refer to [[Resource Types]].
     * "id:fb_mentions:**1**:[journalid]:[deviationid]" refers to a mention of your deviation with id of [deviationid], on someone's journal with id of [journalid].  
-    * "id:fb_mentions:**2**:[journalid]:**0**" refers to a mention on someone's journal with id of [journalid].  
+    * "id:fb_mentions:**2**:[journalid]:**0**" refers to a mention of your username on someone's journal with id of [journalid].  
       (TODO: WTF is 2? WTF is the last number?)
     * "id:fb_mentions:**4**:[commentid]:**0**" refers to a mention of your username on a reply comment with id of [commentid].  
       (TODO: WTF is the last number?)
