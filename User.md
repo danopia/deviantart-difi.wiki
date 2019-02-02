@@ -90,8 +90,9 @@ None
 
 ### Response
 * On success, `null`
-* On error:
+* On fail, possible errors are:
     - `error`: User already has no ads
+    - `error`: User has already claimed the offer
 
 ## setStatus
 Sets your user online status.
