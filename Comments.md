@@ -157,15 +157,26 @@ This means that `commentid` will refer to the parent comment, and `parentid` ref
 * `unknown`: number
 
 ## post_from_messagecenter
-undocumented
+Posts a reply to a comment that appeared in the [[MessageCenter]] (i.e. Notifications).  
+The method can be used to remove the comment from message center if the reply is posted to it.
+
+Also see [`Comments::post`](#post) method.
+
+### Usage
+* When replying to a comment that appeared in the Message Center.
 
 ### Params
-* `TextToSave`: string (e.g. "Hey, what's up? :P")
-* `itemid`: number
-* `parentid`: number or 0
-* `typeid`: number
-* `ownerid`: number or 0
-* `remove_message_after_reply` (1 or 0, if checked or unchecked)
+* `comment`: string (e.g. "Hey, what's up? :P")
+* `itemid`: number, id of the object you're replying on (e.g. "503742212")
+* `parentid`: number, id of the parent comment you're replying to
+* `typeid`: number, the resource type of the object you're replying on, see [[Resource Types]]
+* `ownerid`: number, e.g. 0
+* `remove_message_after_reply`: number,  
+  if ture removes the corresponding message from message center after the reply to the parent comment is posted.  
+  (**1** if checked, **0** if not checked)
+
+### Response
+See [`Comments::post`](#post) method.
 
 ## getThreadRange
 Returns comments on an object.  Very useful!
