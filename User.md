@@ -50,7 +50,7 @@ Whenever clicking on the "Friends" icon, either on:
 * Sending group invitation to a Friend
 
 ### Params
-* ???: number (e.g. `1`)
+* _???_: number (e.g. `1`)
 * `page`: number (e.g. `1`)
 
 ### Response
@@ -200,11 +200,16 @@ After uploading the file, you'll get a reponse like this:
 You can then use `deckId` (e.g. "572832117") to set your avatar.
 
 ## avatarChangeStatus
-Unknown 
+Unknown
+
+See [[#setAvatar]]
 
 ### Params
-* `unknown`:
-* `unknown`:
+* `unknown`: id
+* `unknown`: id
+
+### Response
+undocumented
 
 ## block
 Adds the username to the blocked users list.
@@ -212,11 +217,17 @@ Adds the username to the blocked users list.
 ### Params
 * `username`: The selected username to be blocked.
 
+### Response
+Returns null on success.
+
 ## unblock
-Removes the username from the blocked users list?
+Removes the username from the blocked users list.
 
 ### Params
 * `username`: The selected username to be blocked.
+
+### Response
+Returns null on success.
 
 ## unblockDeviation
 undocumented
@@ -255,9 +266,9 @@ An associative object, e.g.:
 ```
 
 ## getSymbolsModal
+Returns HTML with a list and explanation of all membership levels, with your own membership level at the end
 
 ### Usage
-Returns HTML with a list and explanation of all membership levels, with your own membership level at the end
 
 ### Params
 None
@@ -311,17 +322,29 @@ undocumented
 ### Params
 None
 
+### Response
+Returned false in the wild.
+
 ## getAgeGateModal
 undocumented
 
 ### Params
 None
 
+### Response
+Returned false in the wild.
+
 ## getMentorSuggestion
+Purpose unknown
+
+### Usage
 undocumented
 
 ### Params
-* `newbie_username`
+* `newbie_username`: string
+
+### Response
+Returned false in the wild.
 
 ## recordMentoringAction
 undocumented
@@ -367,10 +390,13 @@ undocumented
 Returns null on success.
 
 ## setDefaultCurrency
-Changes a user's default currency
+Changes a user's default currency.
 
 ### Params
 * `currency`
+
+### Response
+undocumented
 
 ## email_is_current
 undocumented
@@ -378,8 +404,11 @@ undocumented
 ### Params
 None
 
+### Response
+Returned null.
+
 ## adCatch
-Doesn't seem to work any more.
+`REMOVED` Doesn't seem to work any more.
 
 ### Params
 * `type`
@@ -390,14 +419,26 @@ Doesn't seem to work any more.
 ## damntoken
 undocumented
 
+### Params
+
+### Response
+* On success, _undocumented_
+* On fail:
+    - `error`: This DiFi call is only available through OAuth2
+
 ## getAvatarByUsername
-Returns address to the user icon.
+Returns address to the user avatar.
 
 ### Usage
-Encountered when trying to find a Deviant for the "Give one, get one" action in the Notifications.
+* Encountered when trying to find a Deviant for the "Give one, get one" action in the Notifications.
 
 ### Params
-* `username`: string 
+* `username`: string
+
+### Response
+* On success, returns the complete URL for the user avatar.
+* On fail:
+    - `error`: User does not exist.
 
 ## joinModalCanceled
 undocumented
@@ -409,10 +450,10 @@ None
 undocumented
 
 ### Params
-* `year value`
-* `month value`
-* `day value`
-* unknown
+* `year`
+* `month`
+* `day`
+* _unknown_
 
 ## pauseMobileAdhesionAd
 Purpose unknown
