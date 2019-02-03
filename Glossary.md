@@ -13,7 +13,8 @@ Here is a list of acronyms used in the DeviantArt ecosystem.
 - **Journals** – are the blog entries that users can submit
 - **Message Center** i.e. Notifications – The activity feedback on deviations and your account (including new submissions from watched users, comments, replies, mentions, polls, etc)
 - **Correspondence** – Events related to interactions between a group and its members (e.g. content submission, request to join, invitations, etc)
-- **Core Membership** (formerly known as the Premium Membership, i.e. PMs) – is the paid membership status that can be purchased (either using PayPal or Points) that allow the user to unlock more (and often essential) functionality in the website which is unavailable to the regular users.
+- **Core Membership** (formerly known as the Premium Membership, i.e. PMs) – is the paid membership status that can be purchased (either using PayPal or Points) that allow the user to unlock exclusive (and often essential) functionality in the website which is unavailable to the regular users
+- **Beta Tester** – Core Members with access to new, unreleased features
 - **Feedback** – the acts of generating activity on a resource (such as Deviations, Profile pages, etc) e.g. leaving comments, adding to watch or favourites, mentions, etc
 
 ## Features
