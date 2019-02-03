@@ -112,10 +112,16 @@ Returns `null` on success, object with user-friendly 'error' key on error
 ## setPublicBirthdayOptions
 Set option to show birthday publicly
 
+### Usage
+unknown
+
 ### Params
 * `user_id`: number
 * `dob_public`: number (0 = don't show, 1 = month and day, 2 = show full age/birthday)
 * `dob`: date of birth in year-month-day format
+
+### Response
+undocumented
 
 ## getStatus
 Get your current status (Online/Invisible).
@@ -135,6 +141,9 @@ Sets details on welcome page
 * `type_id`: number (related to things like "Software Developer")
 * `country_id`: number (country id on welcome page)
 
+### Response
+undocumented
+
 ## signupGuideDone
 When signup guide is done
 
@@ -144,8 +153,16 @@ When signup guide is done
 ## resetAvatar
 Resets avatar?
 
+### Usage
+unknown
+
 ### Params
 * `user_id`: number
+
+### Response
+* On success, _undocumented_
+* On fail, possible errors are:
+    - `error`: No such gruser
 
 ## setAvatar
 Sets avatar?
@@ -202,7 +219,7 @@ You can then use `deckId` (e.g. "572832117") to set your avatar.
 ## avatarChangeStatus
 Unknown
 
-See [[#setAvatar]]
+Related to [`User::setAvatar`](#setAvatar).
 
 ### Params
 * `unknown`: id
@@ -232,8 +249,14 @@ Returns null on success.
 ## unblockDeviation
 undocumented
 
+### Usage
+unknown
+
 ### Params
 * `deviationid`
+
+### Response
+undocumented
 
 ## pauseDownloadAd
 Purpose Unknown
@@ -243,6 +266,9 @@ Purpose Unknown
 
 ### Params
 None
+
+### Response
+Returned null in the wild.
 
 ## getDetailsByUsername
 Returns formatted user name and a link to the avatar.
@@ -350,10 +376,13 @@ Returned false in the wild.
 undocumented
 
 ### Params
-* `newbie_username`
+* `newbie_username`: string
+
+### Response
+undocumented
 
 ## whoami
-Returns very basic user information (username, symbol, usericon, usericonurl, is_test_group)
+Returns very basic user information (`username`, `symbol`, `usericon`, `usericonurl`, `is_test_group`)
 
 ### Usage
 * For the commission widget?
@@ -362,11 +391,11 @@ Returns very basic user information (username, symbol, usericon, usericonurl, is
 None
 
 ### Response
-* `username`
-* `symbol`
-* `usericon`
-* `usericonurl`
-* `is_test_group`
+* `username`: string, e.g. "danopia"
+* `symbol`: string, e.g. ""
+* `usericon`: string, full address to user avatar
+* `usericonurl`: string, full address to user avatar
+* `is_test_group`: boolean, e.g. TRUE
 
 ## price
 For the commission widget?
@@ -377,11 +406,13 @@ For the commission widget?
 * boolean
 * [string]
 
+### Response
+
 ## setDefaultUnits
 Changes the default units of a user between metric and imperial.
 
 ### Usage
-undocumented
+unknown
 
 ### Params
 * `unitid`: number (e.g. **0** for metric, **1** for imperial)
@@ -392,8 +423,11 @@ Returns null on success.
 ## setDefaultCurrency
 Changes a user's default currency.
 
+### Usage
+unknown
+
 ### Params
-* `currency`
+* `currency`: int
 
 ### Response
 undocumented
