@@ -153,12 +153,12 @@ Here is a list of possible queries:
     * "id:devwatch:[**8**:id]" refers to a new critique with id of [id].
     * "id:devwatch:[**11**:id]" refers to an available commission with id of [id].
     * "id:devwatch:[**13**:id]" refers to a new forum post with id of [id].
-    * "id:devwatch:[**13**:id]" refers to a new group journal with id of [id].
+    * "id:devwatch:[**14**:id]" refers to a new group journal with id of [id].
     * "id:devwatch:[**16**:msgid]" refers to a username change.
     * "id:devwatch:[**17**:id]" refers to a new user journal with id of [id].
     * "id:devwatch:[**18**:id]" refers to a new user journal with id of [id]. (TODO: What's the difference between **17** and **18**?)
     * "id:devwatch:[**22**:id]" refers to an Status Update with id of [id].
-  * "id:notices:[**6**:824408808]" refers to a site topic (TODO: WTF is **6**?)
+  * "id:notices:[**6**:id]" refers to a site topic (TODO: WTF is **6**?)
   * "id:bulletins:[**1**:msgid]" refers to an individual Bulletins message [id]. (TODO: WTF is 1?)
   * "id:fb_replies:[id]" refers to an individual reply with comment [id].
   * "id:fb_activity:[msgid]" refers to an individual feedback activity.
@@ -171,14 +171,14 @@ Here is a list of possible queries:
     * "id:fb_activity:**14**:[groupid]:[whoid]:[rankid]", refers to a deviant with id of [whoid] whose rank (i.e. role) in the group with id of [groupid] was changed to [rankid].
     * "id:fb_activity:**15**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who left the group with id of [groupid].
     * "id:fb_activity:**16**:[devid]:[groupid]:0", refers to a deviation with id of [devid] being removed from/by the group with id of [groupid].
-    * "id:fb_activity:**17**:3712779:[msgid]:5" refers to when you got a badge (e.g. 3712779 for llama)
-      (17 means resource, 3712779 means llama badge) (TODO: WTF is the last number, i.e. `5`?)
+    * "id:fb_activity:**17**:[badgeid]:[transferid]:5" refers to receiving a badge with id [badgeid] (e.g. llama badge)  
+      (17 means resource, [badgeid] could be a llama badge id) (TODO: WTF is the last number, i.e. `5`?)
     * "id:fb_activity:30:[transferid]:[whoid]:0" refers to a points transfer with id of [transferid] from user id of [whoid]
       (TODO: WTF is the last number?)
     * "id:fb_activity:31:**0**:[whoid]:[orderid]" refers to a someone with user id of [whoid] giving you Core Membership, with the order id if [orderid]  
       (TODO: WTF is 0?)
     * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin or forum discussion with id of [transferid] being posted to the group with id of [groupid]
-    * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group notes with id of [noteid] being posted to the group with id of [groupid]
+    * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group note with id of [noteid] being posted to the group with id of [groupid]
       (TODO: WTF is the last number?)
   * "id:fb_comments:[id]" refers to an individual comment with id of [id].
   * "id:fb_mentions:[typeid]:[itemid]:[mentioned_id]" refers to an individual mention.  
@@ -261,7 +261,7 @@ See get_folders and get_inbox methods for the `folder_id` parameters.
 ## move_message
 Moves messages to a folder?
 
-**TODO:**: Why separate methods that seem to do the same thing?
+**TODO:** Why separate methods that seem to do the same thing?
 
 ### Params
 * `new_folderid`: int, the destination folder id (e.g. 87642457)
