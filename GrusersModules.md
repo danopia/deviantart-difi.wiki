@@ -1,4 +1,4 @@
-This class is used to edit various aspects of a profile page and sometimes is used to show information on it.
+This class is used to edit various aspects of a profile page (e.g. widgets) and to show information on it.
 
 #### General Information
 * Most calls inside the GrusersModules require `POST` method.
