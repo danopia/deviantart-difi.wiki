@@ -10,6 +10,7 @@ Used to load subpages in the Messaging system.
 
 ### Usage
 * Called when entering "stacks" in the UI.
+* Called when changing folders in the Message Center.
 
 ### Params
 * `folderid`: number (e.g. 17054129, see get_folders and get_inbox methods below)
