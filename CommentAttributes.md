@@ -28,7 +28,7 @@ _Example:_
 * Called when performing a "report spam" action on a comment
 
 ### Params
-* `admin_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number
 * `type_id`: number
 
@@ -38,13 +38,13 @@ _Example:_
 
 ## unreportSpam
 ### Params
-* `admin_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number
 * `type_id`: number
 
 ## adminHide
 ### Params
-* `admin_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number
 * `type_id`: number
 
@@ -74,13 +74,13 @@ _Example:_
 * Called when choosing "feature" on a comment
 
 ### Params
-* `comment_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number 
 * `type_id`: number
 
 ## unfeature
 ### Params
-* `comment_id`: number
+* `comment_id`: number – This is the id to the comment to perform the action on.
 * `item_id`: number 
 * `type_id`: number
 
