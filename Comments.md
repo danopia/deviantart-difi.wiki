@@ -19,11 +19,14 @@ When replying to a comment, the `typeid`/`itemid` params still refer to the root
 An extensive list of `typeids` is available in the [[Resource Types]] page.
 
 ### Response
-The response includes an HTML version of the comment (with and without all the dA trash) and some info about it. Basically has enough info to display the stock HTML representation or stick it in your own view.
+* On success, an object is returned that includes an HTML version of the comment plus some info about it.  
+This basically has enough information to display the stock HTML representation of the comment in the view.
 
+    ```json
     {"success":true,
      "body":"Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>",
      "id":1865963218,
+     "commentid":1865963218,
      "typeid":5,
      "itemid":38345086,
      "parentid":0,
@@ -39,8 +42,9 @@ The response includes an HTML version of the comment (with and without all the d
      "html":"\n    <div class=\"ccomment ch\"  name=\"gmi-CComment\" id=\"gmi-CComment\" data-gmiclass=\"CComment\" 
              gmi-commentid=\"1865963218\" gmi-itemid=\"38345086\" gmi-typeid=\"5\" gmi-private=\"0\" gmi-hidemoods=\"1\" 
              gmi-allowdrawings=\"1\" gmi-splitid=\"16076817\"> . . . <\/div>"}
+     ```
 
-On fail, possible returns are:
+* On fail, possible returns are:
     - `error`: "The user you are commenting on has deactivated their account."
 
 ## preview
@@ -54,7 +58,9 @@ Previews a comment while typing them, parses all formatting into HTML.
 * `previewHasThumbs`: number (e.g. "1")
 
 ### Response
-Returns a simple string with the HTML version of the comment. Example:
+Returns a simple string with the HTML version of the comment.  
+
+Example:
 
     "Hey, what's up? <img src=\"http:\/\/e.deviantart.net\/emoticons\/letters\/=p.gif\" width=\"15\" height=\"15\" alt=\":P\" title=\":P (Lick)\"\/>"
 
@@ -75,15 +81,18 @@ _NOTE:_ `previewHasThums` refer to whether this type of comment allows for thumb
 ### Response
 Returns a simple string with the HTML version of the comment.
 
-### Javascript Example (from dAhub Contest widget):
+### Javascript Example
+This is an example from dAhub Contest widget that utilizes the [[DiFi object]]:
 
-    DiFi.pushPost("Comments","preview_v2",[zwiicon,"1","1","426223868"],function(success, data){
-        var imgrex=/<a (?:[^>]*?)><img (?:[^>]*?)><\/a>/gi;
-        var iconlist=data.response.content.match(imgrex);
-        $("<div id='dahub_icon_temp'>").attr("data",JSON.stringify(iconlist)).appendTo($("body"));
-        $("#dAhub_CM_Tab.selected").click();
-    });
-    DiFi.send();
+```javascript
+DiFi.pushPost("Comments","preview_v2",[zwiicon,"1","1","426223868"],function(success, data){
+    var imgrex=/<a (?:[^>]*?)><img (?:[^>]*?)><\/a>/gi;
+    var iconlist=data.response.content.match(imgrex);
+    $("<div id='dahub_icon_temp'>").attr("data",JSON.stringify(iconlist)).appendTo($("body"));
+    $("#dAhub_CM_Tab.selected").click();
+});
+DiFi.send();
+```
 
 ## getBodies
 `REMOVED` – This call seems to have been removed and not used anymore.
@@ -227,7 +236,7 @@ Edits and already posted comment
 * `typeid`: number
 
 ### Response
-todo
+undocumented
 
 ## filmPost
 undocumented, almost definitely for posts on films, especially when commenting while the film is playing
@@ -273,9 +282,9 @@ Returns the html required to build the top comments on any object?
 Returns a [[Dialog]] object, with `html` containing complete html for the selected range.
 
 ## getAnnotations
+Seems to return form with how to display the comments (Nested/Threaded/Flat, Oldest First/Newest First).
 
 ### Usage
-Seems to return form with how to display the comments (Nested/Threaded/Flat, Oldest First/Newest First).
 
 ### Params
 * `comment_typeid`: int
@@ -283,3 +292,5 @@ Seems to return form with how to display the comments (Nested/Threaded/Flat, Old
 * `time_index_beg`: int
 * `time_index_end`: int
 * `offset`: int
+
+### Response
