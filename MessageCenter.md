@@ -158,6 +158,7 @@ Here is a list of possible queries:
     * "id:devwatch:[**17**:id]" refers to a new user journal with id of [id].
     * "id:devwatch:[**18**:id]" refers to a new user journal with id of [id]. (TODO: What's the difference between **17** and **18**?)
     * "id:devwatch:[**22**:id]" refers to an Status Update with id of [id].
+    * "id:devwatch:[**23**:id]" refers to a site poll with id of [id].
   * "id:notices:[**6**:id]" refers to a site topic (TODO: WTF is **6**?)
   * "id:bulletins:[**1**:msgid]" refers to an individual Bulletins message [id]. (TODO: WTF is 1?)
   * "id:fb_replies:[id]" refers to an individual reply with comment [id].
