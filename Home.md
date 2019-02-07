@@ -135,5 +135,13 @@ The easiest way to divide the docs up is by objects:
 * [DiFi on the DeviantArt Wiki](https://deviantart.wikia.com/wiki/DiFi)
 * [DiFi on the Botdom documentation Wiki](https://botdom.com/documentation/DiFi)
 
+## Contribution
+We welcome and appreciate any contribution to the wiki!  
+Please, [create an issue](https://github.com/danopia/deviantart-difi/issues) to either:
+* get write access to the wiki
+* report missing, deprecated, erroneous or any new information
+
+Thank you for using our Wiki!
+
 ## Disclaimer
 _DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
