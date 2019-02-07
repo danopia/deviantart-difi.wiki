@@ -1,4 +1,4 @@
-Here is a list of acronyms used in the DeviantArt ecosystem.
+Here is a list of terms and acronyms used in the DeviantArt ecosystem.
 
 ## Terms
 - **Deviation** – refers to DeviantArt submissions, such as arts and journals
