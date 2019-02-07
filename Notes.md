@@ -1,4 +1,4 @@
-This class is used to interact with Notes (e.g. reading Notes and sending a new Note.)
+This class is used to interact with Notes (e.g. reading and sending Notes, starring a Note and marking Notes as "read" or "unread".)
 
 ## create_folder
 Creates a new folder for organizing notes.
@@ -20,14 +20,17 @@ Purpose unknown
 * `note_title`: string
 * `note_content`: string
 
+### Response
+undocumented
+
 ## delete
-Delete one or more notes.
+Deletes one or more notes.
 
 ### Params
 * `noteids`: array of numbers, e.g. `["2103797848", "2106267368"]`.
 
 ### Response
-Returns null on success.
+Returns an object with `counts.1` containing the new amount of messages in the inbox, if applicable.
 
 ## delete_folder
 Deletes a custom folder, moving all messages inside to folder `1` (inbox).
@@ -52,8 +55,8 @@ Searches Notes for a certain word or attribute.
 * `from`: array, containing usernames (e.g. `["spyed"]`)
 * `to`: array, containing matching recipients (e.g. `["jark"]`)
 * `folders`: array, containing matching folderids (e.g. `["106218"]`)
-* `statuses`: ??.
-* `offset`: number, ??. e.g. 25
+* `statuses`: _???_
+* `offset`: number, e.g. 25.
 
 ### Response
 Response is similar to `display_folder`.
@@ -62,48 +65,51 @@ Response is similar to `display_folder`.
 Loads a Notes folder.
 
 ### Usage
-* When navigating Notes.
+* When navigating Notes (e.g. opening a custom folder, or switching to the inbox).
 * When loading the initial Notes screen.
 * When deleting a note, which causes the Notes to reload.
 
 ### Params
-* `folderid`: number/string, e.g. `0` for spam, `1` for inbox, `2` for sent, as well as strings such as 'starred', 'drafts', 'unread', and a `folderid` for custom folders.
+* `folderid`: number/string, e.g. `0` for spam, `1` for inbox, `2` for sent, as well as strings such as 'starred', 'drafts', 'unread', or an integer `folderid` for custom folders.
 * `offset`: number, e.g. 0
 * `deselectnote`: boolean, e.g. true
 
-**TODO:** It is currently not known what purpose does `deselectnote` serve.
+**TODO:** Currently, it is unknown what purpose `deselectnote` does serve.
 
 ### Response
 Returns basic info. Resembles a [[Dialog]] but the content is in `body` instead of `html`.
 
-    {"html":null,
-     "folderid":"1",
-     "downloads":[],
-     "title":null,
-     "css":"",
-     "deps":[],
-     "dwaitcalls":[],
-     "deselectnote":true,
-     "pageData":[],
-     "offset":0,
-     "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    "}
+```json
+{"html":null,
+ "folderid":"1",
+ "downloads":[],
+ "title":null,
+ "css":"",
+ "deps":[],
+ "dwaitcalls":[],
+ "deselectnote":true,
+ "pageData":[],
+ "offset":0,
+ "body":"    \n    <div class=\"h\" id=\"current-folder\"> . . . <\/div> <!-- #current-folder -->\n    "}
+```
 
 ### Javascript Example
-
-    var folder = 1, offset = 0;
-    DiFi.pushPost('Notes', 'display_folder', [folder,offset,true], function (success, data) {
-        if (data.response.status == 'SUCCESS') {
-            console.log(data.response.content.body);
-        }
-    });
-    DiFi.send();
+```javascript
+var folder = 1, offset = 0;
+DiFi.pushPost('Notes', 'display_folder', [folder,offset,true], function (success, data) {
+    if (data.response.status == 'SUCCESS') {
+        console.log(data.response.content.body);
+    }
+});
+DiFi.send();
+```
 
 ## display_note
 Returns the HTML view of a note.
 
 ### Params
-* `folderid`: number/string. (e.g. 0 for spam, 1 is for inbox, 2 is for sent.)
-* `noteid`: number.
+* `folderid`: number/string. (e.g. **0** for spam, **1** for inbox, **2** for sent.)
+* `noteid`: number, e.g. 2112292244
 
 ### Response
 * On success, returns a two-field object:
@@ -124,7 +130,7 @@ Returns the HTML view of a note.
     - `error`: "Could not load the note"
 
 ## mark_as_read
-Mark notes as "read".
+Mark a series of notes as "read".
 
 ### Params
 * `noteids`: array of numbers.
@@ -174,15 +180,22 @@ Previews a note's formatting, optionally including your signature.
 * `signature`: boolean, includes your signature in the note
 
 ### Response
-Returns an HTML string. Example: `"Hey! :iconrickrollplz: :devart:",true` returns:
+Returns an HTML string.
 
-    "Hey! <a href=\"http:\/\/rickrollplz.deviantart.com\/\"><img class=\"avatar\"
-     src=\"http:\/\/a.deviantart.net\/avatars\/r\/i\/rickrollplz.gif?4\" alt=\":iconrickrollplz:\"
-     title=\"rickrollplz\"\/><\/a> <img src=\"http:\/\/e.deviantart.net\/emoticons\/d\/devart.gif\"
-     width=\"32\" height=\"17\" alt=\":devart:\" title=\"deviantART\"\/><br \/><br \/>--<br \/>\nHackers
-     are not criminals. Hackers are the only people out there to keep crackers and virus coders on the
-     run. Hackers are misconstrued by the media, but in reality, they do not cause damage or steal.
-     Hackers keep the Internet safe from those who don't."
+#### Example
+The request `"Hey! :iconrickrollplz: :devart:",true` returns the following:
+
+```html
+    Hey! <a href="http://rickrollplz.deviantart.com/"><img class="avatar"
+    src="http://a.deviantart.net/avatars/r/i/rickrollplz.gif?4"
+    alt=":iconrickrollplz:" title="rickrollplz"/></a>
+    <img src="http://e.deviantart.net/emoticons/d/devart.gif"
+    width="32" height="17" alt=":devart:" title="deviantART"/><br /><br />--<br />
+    Hackers are not criminals. Hackers are the only people out there to keep crackers and virus
+    coders on the run. Hackers are misconstrued by the media, but in reality, they do not cause
+    damage or steal. Hackers keep the Internet safe from those who don't.
+```
+<sup>(Like my sig?)</sup>
 
 ## rename_folder
 Renames a folder.
@@ -234,8 +247,14 @@ Purpose unknown
 * `title`: string
 * `content`: string
 
+### Response
+undocumented
+
 ## issueWarning
 Purpose unknown
+
+### Usage
+unknown
 
 ### Params
 * `username`: string
@@ -244,21 +263,30 @@ Purpose unknown
 * `admin_id`: number
 * `message`: string
 
+### Response
+undocumented
+
 ## move_note
-Moves a note
+Moves a single note?
 
 ### Params
 * `path`: string (folder?)
 * `messageid`: number
 
 ## delete_note
-Deletes a note
+Deletes a single note?
 
 ### Params
 * `messageid`: number
 
+### Response
+undocumented
+
 ## display_draft
-Displays a note draft.
+Loads a draft note to display.
+
+### Usage
+* Called when browsing the draft notes.
 
 ### Params
 * `messageid`: number
@@ -273,19 +301,25 @@ Displays a note draft.
     - `error`: "Could not load the draft"
 
 ## display
-Displays a note
+Displays a note?
 
 ### Params
 * `messageid`: number
 
+### Response
+undocumented
+
 ## show
 undocumented
 
+### Usage
+Purpose unknown
+
 ## change_read_status
-Changes the **unread** value for notes.
+Changes the **unread** value for a single note.
 
 ### Params
-* `noteid`: string, e.g. `2087135593`
+* `noteid`: number, e.g. `2087135593`
 * `is_unread`: boolean, i.e. false for not not read, true for read
 
 ### Response
@@ -293,7 +327,7 @@ Changes the **unread** value for notes.
 * `noteids`: array containing the note ids.
 
 ## change_starred
-Changes the **starred** value of a note.
+Changes the **starred** value of a series of notes.
 
 ### Params
 * `noteid`: array containing ints, e.g. `["2087135593"]`
@@ -307,7 +341,7 @@ Changes the **starred** value of a note.
 Reports the note as spam. The spam flag cannot be removed even after the note is moved out of the spam folder, unless an administrator takes action.
 
 ### Params
-* `noteid`: array containing string, e.g. `[2087135593]`
+* `noteid`: array containing numbers, e.g. `[2087135593]`
 
 ### Response
 undocumented
@@ -336,7 +370,7 @@ Results in a "You've Received a Valentine!" Note for the recipient
 * Used when sending Valentines Deviations to other Deviants. 
 
 ### Params
-* `note_id`
+* `note_id`: number?
 * `username`: string
 * `message`: string
 
