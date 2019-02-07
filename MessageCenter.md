@@ -115,7 +115,7 @@ Returns `null` on success.
 Removes messages from the notification system.
 
 ### Usage
-* When clicking the red X on a message.
+* When clicking the red 🗙 on a message.
 * When using Delete All.
 * When selecting "Remove from Notifications" on a message center stack deviation view.
 
@@ -133,10 +133,10 @@ The first parameter (e.g. `id` or `uq`) addresses how a message is selected, eit
 The second parameter (i.e. [msgclass]) denotes the message class, and is constant in every query.  
 (refer to the bottom of this subsection for a list of possible classes)
 
-The third paramter (i.e. the number marked as **???** that appears appears after `[msgclass]`) indicates the type of `msgid`.  
-<!--
-**NOTE:** Further discussion about this mysterious number is made [here](http://fav.me/d6bs1y6).  
--->
+The third parameter (i.e. the number marked as **???** that appears appears after `[msgclass]`) indicates the type of `msgid`.  
+
+_NOTE:_ As a placeholder for unused parameters, a **0** is used as padding.
+
 Here is a list of possible queries:
 
 * "id:[msgclass]:[**???**:msgid]"
@@ -163,31 +163,25 @@ Here is a list of possible queries:
   * "id:fb_replies:[id]" refers to an individual reply with comment [id].
   * "id:fb_activity:[msgid]" refers to an individual feedback activity.
     * "id:fb_activity:**1**:0:[whoid]:0" refers to a new watcher with user id of [whoid].
-      (TODO: WTF are those `0` numbers?)
     * "id:fb_activity:**2**:[devid]:[whoid]:0", refers to someone with user id of [whoid] favouriting your deviation with id [devid].
-      (TODO: WTF is the last number? Is it a placeholder for unused parameters?)
     * "id:fb_activity:**3**:[devid]:[whoid]:[collectionid]", refers to a deviation being added to a collection with id of [collectionid] by a user of id [whoid].
     * "id:fb_activity:**13**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who joined the group with id of [groupid].
     * "id:fb_activity:**14**:[groupid]:[whoid]:[rankid]", refers to a deviant with id of [whoid] whose rank (i.e. role) in the group with id of [groupid] was changed to [rankid].
     * "id:fb_activity:**15**:[groupid]:[whoid]:0", refers to a deviant with id of [whoid] who left the group with id of [groupid].
     * "id:fb_activity:**16**:[devid]:[groupid]:0", refers to a deviation with id of [devid] being removed from/by the group with id of [groupid].
     * "id:fb_activity:**17**:[badgeid]:[transferid]:5" refers to receiving a badge with id [badgeid] (e.g. llama badge)  
-      (17 means resource, [badgeid] could be a llama badge id) (TODO: WTF is the last number, i.e. `5`?)
+      (17 means resource, [badgeid] could be a llama badge id)  
+      **TODO:** WTF is the last number, `5`?
     * "id:fb_activity:30:[transferid]:[whoid]:0" refers to a points transfer with id of [transferid] from user id of [whoid]
-      (TODO: WTF is the last number?)
     * "id:fb_activity:31:**0**:[whoid]:[orderid]" refers to a someone with user id of [whoid] giving you Core Membership, with the order id if [orderid]  
-      (TODO: WTF is 0?)
     * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin or forum discussion with id of [transferid] being posted to the group with id of [groupid]
     * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group note with id of [noteid] being posted to the group with id of [groupid]
-      (TODO: WTF is the last number?)
   * "id:fb_comments:[id]" refers to an individual comment with id of [id].
   * "id:fb_mentions:[typeid]:[itemid]:[mentioned_id]" refers to an individual mention.  
     _NOTE:_ For a list of all object `[typeid]`s, refer to [[Resource Types]].
     * "id:fb_mentions:**1**:[journalid]:[deviationid]" refers to a mention of your deviation with id of [deviationid], on someone's journal with id of [journalid].  
     * "id:fb_mentions:**2**:[journalid]:**0**" refers to a mention of your username on someone's journal with id of [journalid].  
-      (TODO: WTF is 2? WTF is the last number?)
     * "id:fb_mentions:**4**:[commentid]:**0**" refers to a mention of your username on a reply comment with id of [commentid].  
-      (TODO: WTF is the last number?)
     * "id:fb_mentions:**6**:[statusid]:**0**" refers to a mention of your username on an status message with id of [statusid].  
       (TODO: WTF is the last number?)
 * "uq:[msgclass]:[subset]"
@@ -209,7 +203,7 @@ Here is a list of possible queries:
     * "uq:fb_activity:type=15,resourceid=37826444" refers to every deviants left from group message with group id `37826444`
     * "uq:fb_activity:type=17,resourceid=3712779" refers to every given badges of badge id `3712779` (e.g. llamas)
 
-The `[msgclass]` could be:
+The `[msgclass]` are:
 - **notices**
 - **devwatch**
 - **fb_mentions**
@@ -217,6 +211,7 @@ The `[msgclass]` could be:
 - **fb_replies**
 - **fb_activity**
 - **devwatch_gallection_summaries**
+- _etc._
 
 The `[subset]` parameters could contain:
 - `sender`: specifies the `userid` of the sender (either user or group)
@@ -240,16 +235,18 @@ Possible message types (i.e. `tg`s) are:
 Returns a simple string, i.e. `"trashed"` on success.
 
 ### Javascript Example
+_NOTE:_ The `unsafeWindow` is used to access the [[DiFi object]] from the userscript.
 
-    var userid  = /{"(\d+),oq:/.exec(document.body.innerHTML)[1];
-    var lastakt = hintlist[$(this).attr("hintlistid")].msgid;
-    unsafeWindow.DiFi.pushPost( "MessageCenter", "trash_messages", [userid, "id:fb_activity:"+lastakt], function(a,s) {
-        console.log(a,s);
-    });
-				
+```javascipt
+var userid  = /{"(\d+),oq:/.exec(document.body.innerHTML)[1];
+var lastakt = hintlist[$(this).attr("hintlistid")].msgid;
+unsafeWindow.DiFi.pushPost( "MessageCenter", "trash_messages", [userid, "id:fb_activity:"+lastakt], function(a,s) {
+    console.log(a,s);
+});
+```
 
 ## move_messages
-Moves messages to a custom folder
+Moves messages to a custom folder.
 
 ### Params
 * `new_folderid`: int, the destination folder id (e.g. 87642457)
@@ -273,7 +270,7 @@ Removes messages from the notifications.
 
 ### Params
 * `path`: string (folder?) ???
-* `message_id`: messages id
+* `message_id`: number
 
 ## get_folders
 Get a list of all custom `folderid`s in the Notifications for a logged-in user.  
@@ -385,7 +382,7 @@ Unknown
 undocumented
 
 ## placebo_call
-See [[Notes#placebo_call]].
+See [[Notes#placebo_call]] for explanation.
 
 ### Params
 None
