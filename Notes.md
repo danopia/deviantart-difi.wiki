@@ -3,6 +3,9 @@ This class is used to interact with Notes (e.g. reading and sending Notes, starr
 ## create_folder
 Creates a new folder for organizing notes.
 
+### Usage
+* When clicked on "New Folder" on the Notes page.
+
 ### Params
 * `foldername`: string, defaults to "Devious Folder"
 * `parentid`: number, 0 for a root folder
@@ -24,7 +27,10 @@ Purpose unknown
 undocumented
 
 ## delete
-Deletes one or more notes.
+Deletes a series of notes.
+
+### Usage
+* When one or more Note is selected and then the "Delete" button is clicked
 
 ### Params
 * `noteids`: array of numbers, e.g. `["2103797848", "2106267368"]`.
@@ -49,6 +55,9 @@ undocumented
 
 ## search
 Searches Notes for a certain word or attribute.
+
+### Usage
+* When a query is entered into the search bar on the Notes page.
 
 ### Params
 * `query`: string, search text (e.g. "foo")
@@ -106,6 +115,10 @@ DiFi.send();
 
 ## display_note
 Returns the HTML view of a note.
+
+### Usage
+* When a Note is clicked on
+* On the initial page load
 
 ### Params
 * `folderid`: number/string. (e.g. **0** for spam, **1** for inbox, **2** for sent.)
@@ -198,7 +211,7 @@ The request `"Hey! :iconrickrollplz: :devart:",true` returns the following:
 <sup>(Like my sig?)</sup>
 
 ## rename_folder
-Renames a folder.
+Renames an existing folder.
 
 ### Params
 * `folderid`: number, the folder to rename
@@ -222,7 +235,7 @@ Saves a note in your drafts for later editing and sending.
     - `noteid`: int, either the new draft id, or the updated draft id
 
 ## star
-Mark notes as "starred".
+Marks a series of notes as "starred".
 
 ### Params
 * `noteids`: array of numbers.
@@ -231,7 +244,7 @@ Mark notes as "starred".
 Returns the array of note IDs in `noteids` and the new starred count in `count`.
 
 ## unstar
-Mark notes as "unstarred".
+Marks a series of notes as "unstarred".
 
 ### Params
 * `noteids`: array of numbers.
