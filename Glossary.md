@@ -5,6 +5,7 @@ Here is a list of acronyms used in the DeviantArt ecosystem.
 - **Deviant** – refers to the users on the DeviantArt network
 - **Favourites** – The equivalent of adding a submission to the "likes" folder
 - **Watch** – The equivalent of "follow" or "subscribing" to a user
+- **Badges** – are little icons that appear on the top right corner of a profile page. Badges are either awarded by the staff, bought for a price (e.g. real money or points) or acquired for free for doing certain tasks. Badges are _non-transferable_.
 - **Gallection** – **Gall**ery Coll**ection**s, i.e. the folders that you can put art in (e.g. Gallery, Favourites, etc)
 - **Llama'ing** – The action of giving the Llama badges to a user
 - **Grusers** – **Gr**oup or **users**, refer to the profile pages
