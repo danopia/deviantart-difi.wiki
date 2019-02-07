@@ -231,6 +231,9 @@ undocumented
 ## block
 Adds the username to the blocked users list.
 
+### Usage
+* When the "Block User" option on a comment is selected.
+
 ### Params
 * `username`: The selected username to be blocked.
 
