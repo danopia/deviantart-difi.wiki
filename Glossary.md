@@ -1,4 +1,3 @@
-# Glossary
 Here is a list of acronyms used in the DeviantArt ecosystem.
 
 ## Terms
