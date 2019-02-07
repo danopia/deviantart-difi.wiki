@@ -1,15 +1,22 @@
 This class is used to edit various aspects of a profile page and sometimes is used to show information on it.
 
-## General Information:
-* Most calls inside the GrusersModules require `POST` method
-* the `userid` can be fetched by the page's html code
-    * using code-injection: `var id=deviantART.deviant.id`
-    * using userscript's unsafeWindow: `var id=unsafeWindow.deviantART.deviant.id`
-    * parsing dA's html code matching: `if (!window.deviantART) deviantART = {};deviantART.deviant ={"loggedIn":true,"browseShadows":true,"username":"Dediggefedde","symbol":"=","usericon":35,"id":3396247,"`
-    * parsing the userprofile's html code and looking for the `.devwatch` element, which has `data-userid="37591934"` attached to it
-* the `pageid` has to be fetched on the page that is targeted (in this case mostly profile pages).  This works similar like the `userid`, however as it is a key, not a value, the first two ways need to look more like:
+#### General Information
+* Most calls inside the GrusersModules require `POST` method.
+* The `userid` can be fetched by parsing the page's html content
+    - using code-injection: `var id = deviantART.deviant.id`
+    - using userscript's unsafeWindow: `var id = unsafeWindow.deviantART.deviant.id`
+    - parsing html by matching:
+      ```javascript
+      if (!window.deviantART) deviantART = {}; deviantART.deviant = {"loggedIn":true,"browseShadows":true,"username":"Dediggefedde","symbol":"=","usericon":35,"id":3396247,"
+      ```
+    - parsing the userprofile's html and looking for the `.devwatch` element,
+      which has `data-userid="37591934"` attached to it
+* The `pageid` has to be fetched on the page that is targeted (in this case mostly profile pages).  
+  This works similar to the `userid`, however as it is a key (and _not_ a value), the first two lines look more like:
+    ```javascript
     var pageid = 0;
     for (pageid in deviantART.pageData.user_page_permissions) break;
+    ````
 * Further information can be acquired by studying the [`v6gruser.js`](https://web.archive.org/web/20181205134108/https://st.deviantart.net/css/v6gruser.js) file.
 
 ## addModuleCommit
@@ -19,9 +26,9 @@ Commits the modules, saving the changes for future visitors.
 * Called when closing the modules modal dialog.
 
 ### Params
-* `userid`: string (e.g. "160230")
-* `pageid`: string (e.g. "324391")
-* `moduleid`: string (e.g. "344422741")
+* `userid`: number (e.g. "160230")
+* `pageid`: number (e.g. "324391")
+* `moduleid`: number (e.g. "344422741")
 
 ### Response
 Returns `null` on success.
@@ -37,10 +44,10 @@ This gives the HTML markup to display a profile page module. Sometimes, it solel
 * Used to navigate to other pages of a module (e.g. list of announcements, badge activity, etc)
 
 ### Params
-* `pageid` or `userid`: string (e.g. "16020530")
-* `moduleid`: string (e.g. "324398324")
+* `pageid` or `userid`: number (e.g. "16020530")
+* `moduleid`: number (e.g. "324398324")
 * `target` (?): string (e.g. "index", "stats_pageviews", "view_log", "config_bar", "config" or "generic")
-* `arguments`: array (e.g. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
+* `arguments`: object (e.g. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
 
 The `moduleid` is some sort of ID that appears to identify what module is being manipulated. It's usually visible in the class of a `div` tag containing it as **`modframe-<number>`**, the number being the ID used. Other times, like when calling this with the `stats_pageviews` argument, it's the ID of the user whose information is being pulled up.
 
@@ -53,7 +60,7 @@ The `target` is the property being manipulated. The currently known values for t
 | `stats_pageviews` | the markup showing the stats and pageviews of a person in the "Statistics" drop-down menu |
 
 ### Response
-Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "has_errors". Basic framework:
+Returns a [[Dialog]] object with the additional fields "frame_behavior" and "has_errors".
 
     {"html":" . . . ",
      "frame_behavior":
@@ -68,7 +75,7 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
      "deps":[],
      "title":null}
 
-**NOTE**: `"delete":true` is only present if it is true.
+_NOTE_: `"delete":true` is only present if it is true.
 
 ## fetchModuleList 
 
@@ -76,8 +83,8 @@ Returns a classic [[Dialog]], with the additional fields "frame_behavior" and "h
 This is called to retrieve a list of profile widgets when editing a user's profile page or a group's page.
 
 ### Params
-* `owner_id`: integer
-* `module_id`: integer
+* `owner_id`: number
+* `module_id`: number
 
 ## Response
 Returns an array of possible modules as object.
@@ -120,10 +127,10 @@ This call is often used with features such as:
 * `page_name`: string (e.g. "hidden", "frontroom", "backroom")
 * `module_name`: string (e.g. "submit_to_groups", "joinrequest", "recruitment")
 * `view_name`: string (e.g. "generic")
-* `options`: hash (`{"deviationid":209522027}`) or empty array
+* `options`: object (`{"deviationid":209522027}`) or empty array
 
 ### Response
-Returns a [[Dialog]] with a *LOT* of HTML.
+Returns a [[Dialog]] with lots of HTML content.
 
 ## positionModule
 Saves a module config.
@@ -132,9 +139,9 @@ Saves a module config.
 * Called when exiting a module's settings screen.
 
 ### Params
-* `ownerid`: string (e.g. "160205")
-* `pageid`: string (e.g. "16020530")
-* `moduleid` (?): string (e.g. "344422741")
+* `ownerid`: number (e.g. "160205")
+* `pageid`: number (e.g. "16020530")
+* `moduleid` (?): number (e.g. "344422741")
 * `zone`: string (e.g. "top_left", list in Response section)
 * `position`: number, post-move
 * `version` (?): number, pre-move
@@ -160,11 +167,11 @@ This saves options you change when editing a profile page module.
 
 ### Usage
 * Called when exiting a module's settings screen.
-* Called when saving edits to a profile module (e.g. Donate)
+* Called when saving edits to a profile module (e.g. Donate module)
 
 ### Params
-* `userid`: string (e.g. "160530")
-* `gallery_id`: string (e.g. "322741") is the ID to identify what widget is being edited.
+* `userid`: number (e.g. "160530")
+* `gallery_id`: number (e.g. "322741") – is the ID to identify what widget is being edited.
 * `target_view`: string (e.g. "config_bar", "bpp_config", "note_preview", "button", "submit", "config" or "generic")
 * `config`: object 
     **e.g.:**
@@ -184,8 +191,8 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 undocumented
 
 ### Params
-* `module_id`: string
-* `page_id`: string
+* `module_id`: number 
+* `page_id`: number 
 * `module_name`: string
 * `zone`: string (e.g. "mid_left")
 * `position` integer (e.g. 1)
@@ -195,22 +202,24 @@ undocumented
 ## addPreviewModule
 
 ### Usage
-* used to display the little left bar in your message center with your groups icons.
+* Used to display the little left bar in your message center with your groups icons.
 
 ### Params
-* `module_id`: string
-* `page_id`: string
+* `module_id`: number 
+* `page_id`: number 
 * `module_name`: string
 
 ### Response
-* responds contains the HTML code that is display for the groups in your message Center.
+* On success, returns a [[Dialog]] object that contains the HTML which is displayed for the groups in your Message Center.
 
-### Example
-    // var DiFi=unsafeWindow.DiFi; // needed for userscripts
-    DiFi.pushPost("GrusersModules","addPreviewModule",["3396247","6010785","group_list"],function(success, data){
-        console.log(data.response.content.html); // contains the response HTML
-    });
-    DiFi.send();
+### Javascript Example
+```javascript
+// var DiFi=unsafeWindow.DiFi; // needed for userscripts
+DiFi.pushPost("GrusersModules","addPreviewModule",["3396247","6010785","group_list"],function(success, data){
+    console.log(data.response.content.html); // contains the response HTML
+});
+DiFi.send();
+```
 
 ## removeModule
 
@@ -231,7 +240,7 @@ Always returns null. Check for success with the response's `status` field.
 undocumented
 
 ### Params
-* `userid`: string
+* `userid`: number 
 
 ## fetchLayoutList
 
@@ -239,7 +248,7 @@ undocumented
 undocumented
 
 ### Params
-* `group_id`: string
+* `group_id`: number 
 * `layout_type`: string (e.g. 'group.' + the page_name)
 
 ## setPageLayout
@@ -248,7 +257,7 @@ undocumented
 undocumented
 
 ### Params
-* `group_id`: string
+* `group_id`: number 
 * `page_name`: string
 * `layout_to_changes_value`: string
 
@@ -258,8 +267,8 @@ undocumented
 undocumented
 
 ### Params
-* `group_id`: string
-* `page_id`: string
+* `group_id`: number 
+* `page_id`: number 
 
 ## addPage
 
@@ -267,9 +276,9 @@ undocumented
 undocumented
 
 ### Params
-* `group_id`: string
+* `group_id`: number 
 * `page_name`: string
-* `position`: string
+* `position`: number 
 
 ## destroyModule
 
@@ -282,8 +291,8 @@ undocumented
 * Called when adding a new profile widget
 
 ### Params
-* `ownerid`: string (e.g. "27200967")
-* `pageid`: string (e.g. "16020530")
+* `ownerid`: number (e.g. "27200967")
+* `pageid`: number (e.g. "16020530")
 * `widget_name`: string (e.g. "watchers")
 * `zone`: string (e.g. "mid_left", list in Response section)
 * `position`: number (e.g. "13")
@@ -292,21 +301,28 @@ undocumented
 undocumented
 
 ### Usage
+undocumented
+
+### Params
+undocumented
 
 ### Response
+undocumented
 
 ## preview
 undocumented
 
 ### Usage
+undocumented
 
 ### Response
+undocumented
 
-<br>
+&nbsp;
 
-<hr>
+---
 
-## List of profile page widget modules
+### List of profile page widget modules
 | `typeid`       | `name`                | `title`                  | `description`                                     |
 | -------------: | :-------------------- | :----------------------- | :-------------------------------------------------|
 |   1            | `info`                | Group Info               | Share information about the Group                 |
