@@ -284,7 +284,7 @@ It seems that only the most relevant Deviants that begin with the letter are sho
     - `realname`: string
     - `symbol`: string
     - `usericon`: int
-* `has_more`: boolean (e.g. `false)
+* `has_more`: boolean (e.g. false)
 
 Similar to the `getFriendsMenu` response
 
@@ -292,10 +292,10 @@ Similar to the `getFriendsMenu` response
 Deletes watch suggestion? 
 
 ### Usage
-* Most likely when clicking the "x" in the "Discover More Deviants To Watch!" widget in the Watch feed
+* Most likely when clicking the 🗙 in the "Discover More Deviants To Watch!" widget in the Watch feed
 
 ### Params
-* `userid`: number, i.e. user id
+* `userid`: number
 
 ## getWatchSuggestionsStream
 
@@ -317,7 +317,7 @@ Get new suggestion(s) in the "Discover More Deviants To Watch!" widget in the Wa
         - `offset`: number, e.g. 1
         - `alive`: boolean, e.g. true
 
-**Example:**  
+#### Example
 ```json
 {
     "offset": "6",
@@ -379,7 +379,7 @@ undocumented
 None
 
 ### Response
-Returns null on success??
+Returns null on success?
 
 ## addToGroup
 
