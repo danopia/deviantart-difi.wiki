@@ -8,6 +8,8 @@ Here is a list of acronyms used in the DeviantArt ecosystem.
 - **Watch** – The equivalent of "follow" or "subscribing" to a user
 - **Gallection** – **Gall**ery Coll**ection**s, i.e. the folders that you can put art in (e.g. Gallery, Favourites, etc)
 - **Llama'ing** – The action of giving the Llama badges to a user
+- **Grusers** – **Gr**oup or **users**, refer to the profile pages
+- **Modules** – refer to the profile widgets
 - **Points** – The internal virtual currency of DeviantArt that worths 1 cent a piece and costs 1.25 cents to purchase
 - **Notes** – The private message system of DeviantArt that kind of acts like emails
 - **Journals** – are the blog entries that users can submit
