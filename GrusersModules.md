@@ -168,6 +168,7 @@ This saves options you change when editing a profile page module.
 ### Usage
 * Called when exiting a module's settings screen.
 * Called when saving edits to a profile module (e.g. Donate module)
+* Called when posting results to a module (e.g. submitting art to a group)
 
 ### Params
 * `userid`: number (e.g. "160530")
@@ -176,13 +177,14 @@ This saves options you change when editing a profile page module.
 * `config`: object 
     **e.g.:**
     - `{"version":"0","featured_id":"190632014","display_mode":"0","customtext":""}`
+    - `{"deviationid":"746790210","groupname":"Photo-graphers","is_gallery":"1","first_option":"on","groupname-search":"","folderid":"25025659"}`
     - `{"tab":"why_bar","version":"49","validate_token":"2cd9f44a12c40413589c","validate_key":"1477554338","tagline":"super interesting tagline","really_realname":"this is my real name","gender":"m","gender_display":"1","dob_public_display":"1","countryid":"81"}`
-    - `{"version":"6","returnview":"index","topicid":"0","subject":"This is the text in title!","topic_text":"rere","icon":"0","header":"","css":"","footer":""}`
+    - `{"version":"6","returnview":"index","topicid":"0","subject":"This is the text in title!","topic_text":"foo bar","icon":"0","header":"","css":"","footer":""}`
     - `{"badgeid":"13043542","note_title":"This is a title","note_body":"This is a body"}`
     - `{"roleid":"2351847","message_text":""}`
     - `{"set":"55859330"}`
 
-### Returns
+### Response
 Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instead of `"has_errors":false`.
 
 ## addAndCommitModule
@@ -198,6 +200,8 @@ undocumented
 * `position` integer (e.g. 1)
 * `viewname`: string (e.g. "generic")
 * _unknown_ (?): bool (e.g. true)
+
+### Response
 
 ## addPreviewModule
 
@@ -242,6 +246,8 @@ undocumented
 ### Params
 * `userid`: number 
 
+### Response
+
 ## fetchLayoutList
 
 ### Usage
@@ -250,6 +256,8 @@ undocumented
 ### Params
 * `group_id`: number 
 * `layout_type`: string (e.g. 'group.' + the page_name)
+
+### Response
 
 ## setPageLayout
 
@@ -261,6 +269,8 @@ undocumented
 * `page_name`: string
 * `layout_to_changes_value`: string
 
+### Response
+
 ## renamePage
 
 ### Usage
@@ -269,6 +279,8 @@ undocumented
 ### Params
 * `group_id`: number 
 * `page_id`: number 
+
+### Response
 
 ## addPage
 
@@ -279,6 +291,8 @@ undocumented
 * `group_id`: number 
 * `page_name`: string
 * `position`: number 
+
+### Response
 
 ## destroyModule
 
@@ -296,6 +310,8 @@ undocumented
 * `widget_name`: string (e.g. "watchers")
 * `zone`: string (e.g. "mid_left", list in Response section)
 * `position`: number (e.g. "13")
+
+### Response
 
 ## moduleCallback
 undocumented
