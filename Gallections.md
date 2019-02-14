@@ -20,6 +20,7 @@ _NOTE:_ If a folder with the same name already exists, a number (e.g. **2**) is 
 
 ### Usage
 * When adding a deviation to a new collection with the +favourite drop-down button
+* When clicking the ➕ button in the collections drop header
 
 ### Params
 * `userid`: number
@@ -71,9 +72,9 @@ Appears to return the gallery id of each item in a users gallery.
 Returns an array of `id`s for each item in a users gallery
 
 ## remove_resource
-Removes a "resource" from a Gallection.
+Removes a "resource" (i.e. Deviation) from a Gallection folder.
 
-e.g. Removes a deviation from a gallery.
+This method can be used to remove a Deviation from either a gallery or favourites folder.
 
 ### Usage
 * When removing a certain deviation from a favourite collection
