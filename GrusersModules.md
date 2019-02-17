@@ -38,6 +38,8 @@ Fetches the HTML to display a module.
 
 This gives the HTML markup to display a profile page module. Sometimes, it solely shows the information displayed in a widget. Other times, it shows the markup displaying the form to edit the module.
 
+This method is also used for pagination on other user pages (e.g. for browsing the llama badge activity).
+
 ### Usage
 * Used when a module is loaded after the page, e.g. when a module is only shown when expanded from a menubar item.
 * Used to generate an HTML preview in some cases (e.g. Cakes Badge page, Group Admin Staff page, Forum page, etc)
@@ -49,9 +51,9 @@ This gives the HTML markup to display a profile page module. Sometimes, it solel
 * `target` (?): string (e.g. "index", "stats_pageviews", "view_log", "config_bar", "config" or "generic")
 * `arguments`: object (e.g. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
 
-The `moduleid` is some sort of ID that appears to identify what module is being manipulated. It's usually visible in the class of a `div` tag containing it as **`modframe-<number>`**, the number being the ID used. Other times, like when calling this with the `stats_pageviews` argument, it's the ID of the user whose information is being pulled up.
+The `moduleid` is some sort of ID that appears to identify what module is being manipulated. It's usually contained in the class of a `div` tag as **`modframe-<number>`**, the number being the ID used. Other times, like when calling this with the `stats_pageviews` argument, it's the ID of the user whose information is being pulled up.
 
-The `target` is the property being manipulated. The currently known values for this are as follows:
+The `target` is the property which is being manipulated.  The currently known values for this are as follows:
 
 | name              | description                            |
 | :---------------- | -------------------------------------- |
