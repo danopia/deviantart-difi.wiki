@@ -49,7 +49,6 @@ When posting a new critique to a deviation
       - **Score 5:** Impact
     - `.summary` contains the number of "fair" and total votes (initially both are zero)
     - `.artist_feedback` contains the artists' vote for "fair"-ness (initially empty)
-    - `.artist_feedback` contains the artists' vote for "fair"-ness (initially empty)
 * On fail, possible errors are:
     - `error`: "Your Critique is too short! {number} is less than the minimum (100 words)"
 
@@ -57,6 +56,9 @@ When posting a new critique to a deviation
 ### Usage
 When deleting a posted critique from a deviation
 ### Params
-undocumented
+* `critiqueid`: number
+* `userid`: number
 ### Response
-undocumented
+* On success, _undocumented_
+* On fail, possible errors are:
+    - `error`: "An error occurred."
