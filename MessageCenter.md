@@ -134,7 +134,7 @@ The first parameter (e.g. `id` or `uq`) addresses how a message is selected, eit
 The second parameter (i.e. [msgclass]) denotes the message class, and is constant in every query.  
 (refer to the bottom of this subsection for a list of possible classes)
 
-The third parameter (i.e. the number marked as **???** that appears appears after `[msgclass]`) indicates the type of `msgid`.  
+The third parameter (i.e. the number marked as **???** that appears after `[msgclass]`) indicates the type of `msgid`.  
 
 _NOTE:_ As a placeholder for unused parameters, a **0** is used as padding.
 
@@ -157,11 +157,12 @@ Here is a list of possible queries:
     * "id:devwatch:[**14**:id]" refers to a new group journal with id of [id].
     * "id:devwatch:[**16**:msgid]" refers to a username change.
     * "id:devwatch:[**17**:id]" refers to a new user journal with id of [id].
-    * "id:devwatch:[**18**:id]" refers to a new user journal with id of [id]. (TODO: What's the difference between **17** and **18**?)
+    * "id:devwatch:[**18**:id]" refers to a new user journal with id of [id].  (TODO: What's the difference between **17** and **18**?)
     * "id:devwatch:[**22**:id]" refers to an Status Update with id of [id].
     * "id:devwatch:[**23**:id]" refers to a site poll with id of [id].
   * "id:notices:[**6**:id]" refers to a site topic (TODO: WTF is **6**?)
-  * "id:bulletins:[**1**:msgid]" refers to an individual Bulletins message [id]. (TODO: WTF is 1?)
+  * "id:bulletins:[**1**:msgid]" refers to an individual Bulletins message [id].  (TODO: WTF is 1?)
+  * "id:fb_critiques:[**2**:id]" refers to a posted Critique by you with id of [id] being accepted by the deviation owner.  (TODO: WTF is 2? What number is used for rejected critiques?)
   * "id:fb_replies:[id]" refers to an individual reply with comment [id].
   * "id:fb_activity:[msgid]" refers to an individual feedback activity.
     * "id:fb_activity:**1**:0:[whoid]:0" refers to a new watcher with user id of [whoid].
