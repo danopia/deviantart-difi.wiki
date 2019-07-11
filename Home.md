@@ -1,16 +1,17 @@
 ## <img src="https://s.deviantart.net/emoticons/d/deviantart.png" width="12" height="19" /> DiFi Documentation Home
-The goal with this wiki is to document DeviantART's DiFi protocol as much as we can.
 
 DiFi stands for **deviantART interactive fragmented interface** and is by used by deviantART to populate parts of the site into the browser, as well as sending commands to the deviantART server.  Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. &nbsp;[Read more…](Protocol)
 
-Virtually all of the classes and included calls were discovered by the following combination of methods:
-* looking through the javascript files on deviantART, either using grep to find DiFi calls or looking by hand
-* entering the following filters into Wireshark and surfing dA:
+This Wiki's goal is to document the DeviantART's DiFi protocol as much as possible, by reverse engineering network calls and parsing available source codes.
+
+Almost all of the classes and their method calls are discovered by the following combination of methods:
+* looking through the javascript files on deviantART, either using grep to find DiFi calls or manually by hand
+* using the following filters into Wireshark and surfing dA:
     - `http.request.uri contains "/difi"`
     - `data-text-lines contains "DiFi" and data-text-lines contains "status"`
 * using the Chrome Developer Menu (<kbd>F12</kbd> → _Network_ tab), and either entering `/difi` or filtering **XHR** requests
 
-The original source code files that are un-minified and contain comments are available, more information on the [[Reverse-engineering]] page.
+The original source code files that are un-minified and contain comments are also available (more information on the [[Reverse-engineering]] page).
 
 ## Protocol Basics
 DiFi calls are sent to `/global/difi/`. HTTP request verbs are either `GET` or `POST`, based on the type of action requested (auth-dependent actions always use POST).  A list of DiFi call requests are sent in the `c[]` param; more than one call may be performed per HTTP request. Each call names an object to perform the call on, a method to call on the object, and a list of params.
