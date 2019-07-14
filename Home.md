@@ -1,6 +1,6 @@
 ## <img src="https://s.deviantart.net/emoticons/d/deviantart.png" width="12" height="19" /> DiFi Documentation Home
 
-DiFi stands for **deviantART interactive fragmented interface** and is by used by deviantART to populate parts of the site into the browser, as well as sending commands to the deviantART server.  Using the DiFi API calls you can do quite a bit of manipulation with DeviantART with minimal HTML scraping. &nbsp;[Read more…](Protocol)
+DiFi, or the **deviantART interactive fragmented interface**, is a multi-purpose API that is utilized by deviantART webpages in order to retrieve information as well as sending commands to and from their servers.  Using the DiFi API calls, it is possible to do quite a bit of manipulation with DeviantART, with minimal HTML scraping. &nbsp;[Read more…](Protocol)
 
 This Wiki's goal is to document the DeviantART's DiFi protocol as much as possible, by reverse engineering network calls and parsing available source codes.
 
@@ -14,24 +14,48 @@ Almost all of the classes and their method calls are discovered by the following
 The original source code files that are un-minified and contain comments are also available (more information on the [[Reverse-engineering]] page).
 
 ## Protocol Basics
-DiFi calls are sent to `/global/difi/`. HTTP request verbs are either `GET` or `POST`, based on the type of action requested (auth-dependent actions always use POST).  A list of DiFi call requests are sent in the `c[]` param; more than one call may be performed per HTTP request. Each call names an object to perform the call on, a method to call on the object, and a list of params.
+DiFi requests should be sent to the `/global/difi/` path.  The HTTP request verbs could be either `GET` or `POST`, depending on the type of operation (auth-dependent actions always use POST).  A list of DiFi call requests are sent in the `c[]` param; more than one call may be performed per HTTP request.  Each call must name an object, a method from the object, and a list of parameters to pass to the method.
+
+The call can be used in order to either request information from the website (e.g. to populate parts of the website), or to perform certain actions on different parts of the website.
 
 For more info on the basic protocol, see [[Protocol]].
 
-## Userscript Requests
-The easiest third-party opportunity is to use userscripts which are basically javascript-injections e.g. using 
+## Authentication
+Most of the public information (and certain actions) can be requested without providing any authentication cookies.  
+
+However, accessing user-based information, as well as performing most of the actions on the website requires **authentication cookies** to be present with the requests.
+
+The auth cookies are shared with the HTML pages, and can only be acquired by doing a bit of HTML scraping and performing an HTTP `POST` request.
+
+## Using DiFi in projects
+While the DiFi API was designed to be used internally by the website itself, quite a number of third-party projects exist that make use of the same calls in order to retrieve information or perform actions within the website.
+
+The third-party projects are divided into CLI scripts, Bots, and Userscripts.
+
+## Userscript requests
+One of the easiest methods to develop scripts for the website is to use Userscript browser extensions -- which basically inject javascript codes right into the webpage.
 
 * Firefox' [Greasemonkey](https://addons.mozilla.org/de/firefox/addon/greasemonkey/), 
 * Opera's [Violentmonkey](https://addons.opera.com/de/extensions/details/violent-monkey/?display=en), 
 * Chrome's [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or 
 * Safari's [Ninjakit](https://web.archive.org/web/20160408234254if_/http://ss-o.net/safari/extension/NinjaKit.safariextz).
 
-[[JS Access]] shows you how to use DiFi requests using javascript and especially within userscripts.
+One advantage of using userscripts (in contrast to Bots, as an example) is that they do not require a manual login process (as all DiFi requests share the same authentication cookie with the webpages themselves.)
 
-[[DiFi object]] is used natively by DeviantArt to perform DiFi requests.
+[[JS Access]] demonstrates how to use DiFi requests using Javascript (and especially within Userscripts).
+
+The **[[DiFi object]]** is used natively by DeviantArt to perform DiFi requests.
+
+## Bots and libraries
+Tne DiFi project is used by a number of bots that automate routines on the website.  Notable DeviantArt bots are:
+
+* **dAhub:** (discontinued, closed-source) a point trade account
+* **dAtrade:** (abandoned) a point trade account
+* **dAbot:** (open-source) a multi-purpose python-based script
+* **dADroid:** (open-source) a cross-platform general purpose library, able to authenticate to the website. Written in two separate Node.js and PHP packages.
 
 ## Browsing the Classes
-The easiest way to divide the docs up is by objects:
+The easiest way to document calls is to divide the docs up by the objects:
 
 * [[ActivityFeed]]: Watch Feed and Statuses.
 * [[AdminToolbar]]: The Admin only DiFi calls. They have a toolbar for controlling DA.
@@ -137,12 +161,10 @@ The easiest way to divide the docs up is by objects:
 * [DiFi on the Botdom documentation Wiki](https://botdom.com/documentation/DiFi)
 
 ## Contribution
-We welcome and appreciate any contribution to the wiki!  
+We welcome and appreciate any contribution to the wiki.  
 Please, [create an issue](https://github.com/danopia/deviantart-difi/issues) to either:
 * get write access to the wiki
 * report missing, deprecated, erroneous or any new information
-
-Thank you for using our Wiki!
 
 ## Disclaimer
 _DiFi is an internal API of deviantART, and can change at any time. deviantART has made no commitment to support applications using it._
