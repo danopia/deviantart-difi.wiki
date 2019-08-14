@@ -1,22 +1,22 @@
 ## <img src="https://s.deviantart.net/emoticons/d/deviantart.png" width="12" height="19" /> DiFi Documentation Home
 
-DiFi, or the **deviantART interactive fragmented interface**, is a multi-purpose API that is utilized by deviantART webpages in order to retrieve information as well as sending commands to and from their servers.  Using the DiFi API calls, it is possible to do quite a bit of manipulation with DeviantART, with minimal HTML scraping. &nbsp;[Read more…](Protocol)
+DiFi, or the **deviantART interactive fragmented interface**, is a multi-purpose API that is utilized by deviantART webpages in order to retrieve information as well as sending commands to their servers.  Using the DiFi API calls, it is possible to do quite a bit of manipulation with DeviantART, with minimal HTML scraping. &nbsp;[Read more…](Protocol)
 
 This Wiki's goal is to document the DeviantART's DiFi protocol as much as possible, by reverse engineering network calls and parsing available source codes.
 
-Almost all of the classes and their method calls are discovered by the following combination of methods:
+Most of the described classes and their method calls were discovered by the following combination of methods:
 * looking through the javascript files on deviantART, either using grep to find DiFi calls or manually by hand
 * using the following filters into Wireshark and surfing dA:
     - `http.request.uri contains "/difi"`
     - `data-text-lines contains "DiFi" and data-text-lines contains "status"`
 * using the Chrome Developer Menu (<kbd>F12</kbd> → _Network_ tab), and either entering `/difi` or filtering **XHR** requests
 
-The original source code files that are un-minified and contain comments are also available (more information on the [[Reverse-engineering]] page).
+The original source code files (that are un-minified and contain comments) are also available. More information on the [[Reverse-engineering]] page.
 
 ## Protocol Basics
-DiFi requests should be sent to the `/global/difi/` path.  The HTTP request verbs could be either `GET` or `POST`, depending on the type of operation (auth-dependent actions always use POST).  A list of DiFi call requests are sent in the `c[]` param; more than one call may be performed per HTTP request.  Each call must name an object, a method from the object, and a list of parameters to pass to the method.
+DiFi requests are sent to the `/global/difi/` path.  The HTTP request verbs are either `GET` or `POST`, depending on the type of operation (auth-dependent operations always use POST).  A list of DiFi call requests are sent in the `c[]` parameter; more than one call may be performed per HTTP request.  Each call must name an object, a method from the object, and a list of parameters to pass to the method.
 
-The call can be used in order to either request information from the website (e.g. to populate parts of the website), or to perform certain actions on different parts of the website.
+The call can be used in order to either request information from the website (e.g. to populate parts of the website), or to perform certain actions on different parts of the website (e.g. giving "favourites").
 
 For more info on the basic protocol, see [[Protocol]].
 
@@ -33,18 +33,19 @@ While the DiFi API was designed to be used internally by the website itself, qui
 The third-party projects are divided into CLI scripts, Bots, and Userscripts.
 
 ## Userscript requests
-One of the easiest methods to develop scripts for the website is to use Userscript browser extensions -- which basically inject javascript codes right into the webpage.
+One of the easiest methods to develop scripts for the website is to use Userscript browser extensions, as they basically inject Javascript codes right into the webpage.  
+Here is a list of browser extensions that were used to run DeviantArt Userscripts:
 
 * Firefox' [Greasemonkey](https://addons.mozilla.org/de/firefox/addon/greasemonkey/), 
 * Opera's [Violentmonkey](https://addons.opera.com/de/extensions/details/violent-monkey/?display=en), 
 * Chrome's [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) or 
 * Safari's [Ninjakit](https://web.archive.org/web/20160408234254if_/http://ss-o.net/safari/extension/NinjaKit.safariextz).
 
-One advantage of using userscripts (in contrast to Bots, as an example) is that they do not require a manual login process (as all DiFi requests share the same authentication cookie with the webpages themselves.)
+One advantage of using Userscripts in general (in contrast to Bots, as an example) is that they do not require a manual login process, as all DiFi requests share the same authentication cookie with the webpages themselves.
 
-[[JS Access]] demonstrates how to use DiFi requests using Javascript (and especially within Userscripts).
+[[JS Access]] demonstrates how to use DiFi requests using Javascript language (and especially within Userscripts).
 
-The **[[DiFi object]]** is used natively by DeviantArt to perform DiFi requests.
+The **[[DiFi object]]** is a native client that is used by DeviantArt to perform DiFi requests.
 
 ## Bots and libraries
 Tne DiFi project is used by a number of bots that automate routines on the website.  Notable DeviantArt bots are:
@@ -52,7 +53,7 @@ Tne DiFi project is used by a number of bots that automate routines on the websi
 * **dAhub:** (discontinued, closed-source) a point trade account
 * **dAtrade:** (abandoned) a point trade account
 * **dAbot:** (open-source) a multi-purpose python-based script
-* **dADroid:** (open-source) a cross-platform general purpose library, able to authenticate to the website. Written in two separate Node.js and PHP packages.
+* **dADroid:** (open-source) a cross-platform general-purpose library, able to authenticate to the website. Written in two separate Node.js and PHP packages.
 
 ## Browsing the Classes
 The easiest way to document calls is to divide the docs up by the objects:
@@ -162,7 +163,7 @@ The easiest way to document calls is to divide the docs up by the objects:
 
 ## Contribution
 We welcome and appreciate any contribution to the wiki.  
-Please, [create an issue](https://github.com/danopia/deviantart-difi/issues) to either:
+Please [create an issue](https://github.com/danopia/deviantart-difi/issues) to either:
 * get write access to the wiki
 * report missing, deprecated, erroneous or any new information
 
