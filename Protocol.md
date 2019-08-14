@@ -319,7 +319,7 @@ As you see, _each call_ will contain exactly **two** properties:
 ## DiFi object
 The `DiFi` object is responsible to handle DiFi calls in the DeviantArt website, and can be used by either native calls or user-script calls to perform actions on the site.
 
-More information is [here](../DiFi-object).
+More information is [here](../DiFi object).
 
 ## Userscripts
 More about sending Requests is available in [[JS Access]].
