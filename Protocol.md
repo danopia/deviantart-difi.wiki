@@ -1,5 +1,5 @@
 # General
-This article tries to cover DiFi usage, both in the DeviantArt website, and in other external uses (such as Userscripts).
+This article tries to cover DiFi usage, both in the DeviantArt website and in other external uses (such as Userscripts).
 
 ## Usage
 The DiFi is an extensive RPC/AJAX centric service that enables pages to communicate with the DeviantArt servers. 
@@ -13,23 +13,23 @@ This includes the following:
 This API was introduced in deviantART v5 and is used up until DeviantArt v9.
 
 ## Rate Limitations
-DeviantArt does not operate a fixed request limit for a client, instead they have adaptive rate limiting, that allow short bursts of activity but preventing clients from making requests at a rate that will affect other users or the websites stability.
+DeviantArt does not operate a fixed request limit for a client, instead, they have adaptive rate limiting, that allows short bursts of activity but preventing clients from making requests at a rate that will affect other users or the website's stability.
 
 If you receive 403 errors that contain an HTML response rather than JSON, please ensure your client is sending a User Agent header and using HTTP compression for the request, as deviantART rejects any requests not meeting this requirement.
 
-You may also receive rate errors if deviantART backend systems are overloaded and cannot accept anymore requests.  When this happens clients should slow down their requests for a period of time.
+You may also receive rate errors if deviantART backend systems are overloaded and cannot accept any more requests.  When this happens clients should slow down their requests for a period of time.
 
 # Requests
 * The url consists of the request parameters and a transmission parameter.
     - Each call (**`c[]`**) names a class object to perform the call on, a method to call on the object, and a list of params.
-    - The transmission parameter (**`t`**) controls the format of response.
-* HTTP request are either **`GET`** or **`POST`** verbs, based on the type of action requested.
+    - The transmission parameter (**`t`**) controls the format of the response.
+* HTTP request is either **`GET`** or **`POST`** verbs, based on the type of action requested.
 * A single DiFi request can carry _multiple_ method calls, denoted as `calls` in both requests and responses.
 
 ## Authentication
 DiFi calls can either **require authentication** or **don't**, based on the action that is being performed.
 
-Rule of thumb is, if you can access the call _without being logged-in_ you probably will not need authorization cookies.
+The rule of thumb is that if you can access the call _without being logged-in_ you probably will not need authorization cookies.
 
 Most `GET` requests that _only retrieve data_ and don't perform any actions will generally not require authentication.
 On the other hand, any type of requests that require authorization (e.g. `POST` requests) will require authentication.
@@ -143,12 +143,12 @@ To use the `jsonp` method, you need to further supply the following query parame
 DiFi._callbackSI( {"DiFi":{ . . . }, "<request_url_queries>" );
 ```
 
-This format solely exists for historical purposes; and it is _not_ recommended to use it in order to retrieve data in modern applications.
+This format solely exists for historical purposes, and it is _not_ recommended to use it in order to retrieve data in modern applications.
 
 ### Userinfo Parameter `ui`
 The third parameter, dubbed **`ui`**, is often required for `POST` calls.
 
-Sometimes, in a call this argument should be set in order for your call to work correctly. This is probably used to help prevent XSRF (Cross Site Request Forgery) as this has been a problem on deviantART in the past.
+Sometimes, in a call, this argument should be set in order for your call to work correctly. This is probably used to help prevent XSRF (Cross-Site Request Forgery) as this has been a problem on deviantART in the past.
 
 The value of the `ui` parameter equals the value of `userinfo` cookie.
 
@@ -171,7 +171,7 @@ With each new DiFi request, the `mp` value is incremented.
 
 #### `ap` i.e. AnalogPayload
 This value seems to be an additional static json-encoded parameter that is occasionally used.  
-The [native DiFi object](../DiFi-object) uses the `setAnalogPayload()` method to set a new payload.  
+The [native DiFi object](./DiFi-object) uses the `setAnalogPayload()` method to set a new payload.  
 
 This seems to be a legacy property, and it's unknown whether DeviantArt still uses this parameter.
 **Example:** `{"content_source":"MC_deviation_stack"}` which signals the MessageCenter class that the `trashes_message` method was called from a "deviation stack".  _Purpose is unknown._  
@@ -186,19 +186,19 @@ DiFi requests can be made with either `GET` or `POST` verbs.
 
 ### `GET` requests
 GET requests are usually used to gather public or personal information. 
-Some actions will require authentication, which usually depend on sending login cookies (e.g. `auth` and `userinfo`) alongside your request.
+Some actions will require authentication, which usually depends on sending login cookies (e.g. `auth` and `userinfo`) alongside your request.
 Userscripts are usually using the Browser's cookie container automatically, while website javascript or executables need to store the cookies when logged in, so GET-requests work correctly.
 
 ### `POST` requests
 POST requests are used to either perform actions or acquire private information.
-These requests require not only the `POST` http method and the browser's cookies as identification, but are often also checked for their source of call (i.e. the "Referer" header).  This means that most POST requests will fail if you don't start them from a deviantart page.
+These requests require not only the `POST` HTTP method and the browser's cookies as identification, but are often also checked for their source of call (i.e. the "Referer" header).  This means that most POST requests will fail if you don't start them from a DeviantArt page.
 
 POST requests are often the DiFi object's method of choice to either receive or transmit data, even when a GET request could be used instead. This may be due to the length limitations of GET requests.
 
 # Response
 The DiFi response can be encoded in a variety of formats, such as **json**, **xml** and **php**.
 
-DeviantArt by default uses the JSON format in the [[DiFi object]], and many userscripts also follow the same principle.
+DeviantArt by default uses the JSON format in the [[DiFi object]], and many Userscripts also follow the same principle.
 
 Unless you need **XML** format in your project, or are more comfortable dealing with XML, it's probably a better idea to use **JSON** in your projects as well.
 
@@ -230,7 +230,7 @@ A barebone DiFi response of type `json` will look like this:
 }
 ```
 
-The response in encapsulated in the `DiFi` property, which is of type `object`.  This can be used to parse the response via custom DiFi handlers, and/or identify if your DiFi call was recognised and executed by DeviantArt servers.
+The response is encapsulated in the `DiFi` property, which is of type `object`.  This can be used to parse the response via custom DiFi handlers, and/or identify if your DiFi call was recognized and executed by DeviantArt servers.
 
 The `DiFi` object will contain exactly **two** properties, a `status` and a `response` property.
 * The `status` property will be either `SUCCESS` or `FAIL`.
@@ -300,7 +300,7 @@ As you see, _each call_ will contain exactly **two** properties:
 - **DiFi method not registered**
     - When calling non-existent methods on valid classes (e.g. removed calls)
 - **DiFi failed to load class**
-    - When calling method that was failed to load due to some reason (e.g. invalid classname)
+    - When calling a method that has failed to load due to some reason (e.g. invalid classname)
 - **DiFi argument count mismatch**
     - When calling a method with less or more arguments than required
 - **DiFi argument validation error**
@@ -312,14 +312,14 @@ As you see, _each call_ will contain exactly **two** properties:
 
 #### Possible `FAIL` error messages
 - **DiFi method did not return DiFi response structure**
-    - When a DiFi method did not returned expected response
+    - When a DiFi method did not return expected response
 
 # Scripting
 
 ## DiFi object
 The `DiFi` object is responsible to handle DiFi calls in the DeviantArt website, and can be used by either native calls or user-script calls to perform actions on the site.
 
-More information is [here](../DiFi object).
+More information is [here](./DiFi-object).
 
 ## Userscripts
 More about sending Requests is available in [[JS Access]].
