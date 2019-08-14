@@ -7,7 +7,7 @@ When the JavaScript executes `DiFi.push()` or `DiFi.pushPost()`, it is basically
 
 Callback is the function called when the DiFi request finishes; it takes two arguments: `success` and `data` (the response from server).
 
-More examples is available in the [[JS Access]] page.
+More examples are available in the [[JS Access]] page.
 
 **More information about the DiFi object can be acquired by studying the [`/jms/lib/difi.js`](https://web.archive.org/web/20190103141327/https://s.deviantart.net/styles/jms/lib/difi.js) file.**
 
