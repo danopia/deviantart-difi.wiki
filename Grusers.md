@@ -1,4 +1,4 @@
-Grusers refer to "Group _or_ Users" account activities.
+Grusers refer to "Group _or_ Users" account activities. This class is mainly used to interact with group pages.
 
 ## fetchGroupListForLub
 Returns possible group folders that you can drop a deviation into.
@@ -35,9 +35,9 @@ Returns an array of folders, e.g.:
 **TODO**
 
 ### Params
-* `groupid` (?): number (i.e. 15753461)
-* `???`: number (1, 2)
-* `???`: number (1)
+* `groupid` (?): number (e.g. 15753461)
+* `???`: number (e.g. 1, 2)
+* `???`: number (e.g. 1)
 
 ### Response
 Returns null on success.
@@ -117,11 +117,14 @@ Returns a list of groups that the user can submit deviations to?
 * `id` : numbers
 
 ## leaveGroup
+Called when the user is leaving a group membership.
+
 ### Params
-* `id` : numbers
+* `group_id`: number, the group's userid
 
 ## submitFaveFromLub
-undocumented
+_undocumented_
+
 ### Params
 * `group_id`: number
 * `aggregation_id`: number
@@ -131,19 +134,22 @@ undocumented
 Refer to [[Gallections]] for more Resource Types.
 
 ## setPrimaryGroup
+
 ### Usage
-Setting a Group as the Main Group.
+* Setting a Group as the Main Group.
+
 ### Params
 * id
 
 ## checkExistingGroupKill
-undocumented
+_undocumented_
 
 ## requestGroupKill
-undocumented
+_undocumented_
 
 ## removeMembers
-undocumented
+_undocumented_
+
 ### Params
 * `gruserid`
 * `userid`
