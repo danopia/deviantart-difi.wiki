@@ -119,20 +119,21 @@ Returns an array of possible modules as object.
 ## findAndDisplayModule
 
 ### Usage
-This call is often used with features such as:
+This method is often used with features such as:
 * Submit art to group
 * Sending group invitation to users
 * Asking a group to join
+* Leaving a group
 
 ### Params
 * `userid`: number (e.g. 16020530, 27200967)
 * `page_name`: string (e.g. "hidden", "frontroom", "backroom")
 * `module_name`: string (e.g. "submit_to_groups", "joinrequest", "recruitment")
-* `view_name`: string (e.g. "generic")
-* `options`: object (`{"deviationid":209522027}`) or empty array
+* `view_name`: string (e.g. "generic", "leave")
+* `options`: object (`{"deviationid":209522027}`) or empty array/object
 
 ### Response
-Returns a [[Dialog]] with lots of HTML content.
+Returns a [[Dialog]] that can be displayed to the user.
 
 ## positionModule
 Saves a module config.
