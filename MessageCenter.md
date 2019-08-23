@@ -142,6 +142,7 @@ Here is a list of possible queries:
 
 * "id:[msgclass]:[**???**:msgid]"
   * "id:correspondence:[msgid]" refers to an individual correspondence. (e.g. group join request or submission request)
+    * "id:correspondence:[**1**:id]" refers to an undecided group join invitation.
     * "id:correspondence:[**2**:id]" refers to a declined request to join a group.
     * "id:correspondence:[**3**:id]" refers to a pending correspondence of [id].
     * "id:correspondence:[**4**:id]" refers to a rejected group join request.
