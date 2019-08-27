@@ -36,14 +36,15 @@ Returns `null` on success.
 ## displayModule
 Fetches the HTML to display a module.
 
-This gives the HTML markup to display a profile page module. Sometimes, it solely shows the information displayed in a widget. Other times, it shows the markup displaying the form to edit the module.
+This call returns the required HTML markup to display a **profile page module**. Sometimes, it solely shows the information displayed in a widget. Other times, it shows the markup displaying the form in order to edit the module content.
 
 This method is also used for pagination on other user pages (e.g. for browsing the llama badge activity).
 
 ### Usage
-* Used when a module is loaded after the page, e.g. when a module is only shown when expanded from a menubar item.
+* Used when a module is loaded after the page, e.g. when a module is shown when expanded from a menubar item.
 * Used to generate an HTML preview in some cases (e.g. Cakes Badge page, Group Admin Staff page, Forum page, etc)
 * Used to navigate to other pages of a module (e.g. list of announcements, badge activity, etc)
+* Used to return the current module content when clicking on "Edit this Widget" and/or "Edit Page" button on top of your profile page
 
 ### Params
 * `pageid` or `userid`: number (e.g. "16020530")
@@ -51,7 +52,7 @@ This method is also used for pagination on other user pages (e.g. for browsing t
 * `target` (?): string (e.g. "index", "stats_pageviews", "view_log", "config_bar", "config" or "generic")
 * `arguments`: object (e.g. `{offset: "10"}`, `"topics_offset":"15"}`, `{"badgeid":"4588722"}`, `{"action":"preview","topic_text":"rere"}` or `[]`)
 
-The `moduleid` is some sort of ID that appears to identify what module is being manipulated. It's usually contained in the class of a `div` tag as **`modframe-<number>`**, the number being the ID used. Other times, like when calling this with the `stats_pageviews` argument, it's the ID of the user whose information is being pulled up.
+The `moduleid` is a number that identifies which module is being manipulated. It usually appears in the class property of the `div` tag as **`modframe-<number>`**, with the number being the ID used. Other times, like when calling this with method the `stats_pageviews` argument, it will be the ID of the user whose information is being pulled up.
 
 The `target` is the property which is being manipulated.  The currently known values for this are as follows:
 
