@@ -17,6 +17,7 @@ This class is used to edit various aspects of a profile page (e.g. widgets) and 
     var pageid = 0;
     for (pageid in deviantART.pageData.user_page_permissions) break;
     ````
+* The term "Grusers Modules" and "Profile Widgets" are used interchangeably as they refer to the same thing.
 * Further information can be acquired by studying the [`v6gruser.js`](https://web.archive.org/web/20181205134108/https://st.deviantart.net/css/v6gruser.js) file.
 
 ## addModuleCommit
@@ -167,11 +168,11 @@ Returns an object describing the complete page layout, in order to refresh the U
 
 
 ## save
-This saves options you change when editing a profile page module.
+This method saves options you change when editing a profile page module (i.e. widget).
 
 ### Usage
 * Called when exiting a module's settings screen.
-* Called when saving edits to a profile module (e.g. Donate module)
+* Called when saving edits to a profile module (e.g. Donate module, Custom Box, etc)
 * Called when posting results to a module (e.g. submitting art to a group)
 
 ### Params
@@ -194,7 +195,7 @@ Returns a [[Dialog]] like `displayModule`, except with `"view":"generic"` instea
 ## addAndCommitModule
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `module_id`: number 
@@ -245,7 +246,7 @@ Always returns null. Check for success with the response's `status` field.
 ## fetchPageList
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `userid`: number 
@@ -255,7 +256,7 @@ undocumented
 ## fetchLayoutList
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `group_id`: number 
@@ -266,7 +267,7 @@ undocumented
 ## setPageLayout
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `group_id`: number 
@@ -278,7 +279,7 @@ undocumented
 ## renamePage
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `group_id`: number 
@@ -289,7 +290,7 @@ undocumented
 ## addPage
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `group_id`: number 
@@ -318,25 +319,20 @@ undocumented
 ### Response
 
 ## moduleCallback
-undocumented
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
-undocumented
 
 ### Response
-undocumented
 
 ## preview
-undocumented
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Response
-undocumented
 
 &nbsp;
 
