@@ -24,7 +24,7 @@ Purpose unknown
 * `note_content`: string
 
 ### Response
-undocumented
+_undocumented_
 
 ## delete
 Deletes a series of notes.
@@ -48,7 +48,7 @@ Deletes a custom folder, moving all messages inside to folder `1` (inbox).
 Returns an object repeating your `folderid`, and `counts.1` containing the new amount of messages in the inbox, if applicable.
 
 ## deleteWarningTemplate
-undocumented
+_undocumented_
 
 ### Params
 * `templateid`: number.
@@ -261,7 +261,7 @@ Purpose unknown
 * `content`: string
 
 ### Response
-undocumented
+_undocumented_
 
 ## issueWarning
 Purpose unknown
@@ -277,7 +277,7 @@ unknown
 * `message`: string
 
 ### Response
-undocumented
+_undocumented_
 
 ## move_note
 Moves a single note?
@@ -293,7 +293,7 @@ Deletes a single note?
 * `messageid`: number
 
 ### Response
-undocumented
+_undocumented_
 
 ## display_draft
 Loads a draft note to display.
@@ -320,10 +320,10 @@ Displays a note?
 * `messageid`: number
 
 ### Response
-undocumented
+_undocumented_
 
 ## show
-undocumented
+_undocumented_
 
 ### Usage
 Purpose unknown
@@ -353,11 +353,14 @@ Changes the **starred** value of a series of notes.
 ## report_as_spam
 Reports the note as spam. The spam flag cannot be removed even after the note is moved out of the spam folder, unless an administrator takes action.
 
+### Usage
+* Called when the user clicks on "Mark as... → Spam".
+
 ### Params
 * `noteid`: array containing numbers, e.g. `[2087135593]`
 
 ### Response
-undocumented
+Returns an associative array with the new folder counts.
 
 ## pimp
 This method is used to send a deviation or share items (such as forum posts) to someone in a note.
@@ -374,7 +377,7 @@ This method is used to send a deviation or share items (such as forum posts) to 
 _NOTE:_ The note subject will be picked up from the item's title (e.g. the Deviation title), and the "pimped" item will be prepended to `message` in the note body.
 
 ### Response
-_unknown_
+_undocumented_
 
 ## valentine
 Results in a "You've Received a Valentine!" Note for the recipient
