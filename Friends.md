@@ -4,7 +4,7 @@ This class is used to handle various devWATCH-related functions.
 Returns a friendship's attributes.
 
 ### Usage
-* Called when opening the dialog to modify a DeviantWATCH friendship.
+* Called when opening the watch attributes dialog to modify a DeviantWATCH friendship.
 
 ### Params
 * `deviant_id`: integer
@@ -82,7 +82,7 @@ Returns the following on success:
     });
 
 ## setAttributes
-Updates a DeviantWATCH friendship's flags.
+Updates a DeviantWATCH and/or friendship's attribute flags.
 
 ### Usage
 * Called when submitting the DeviantWATCH friendship status window.
@@ -229,10 +229,10 @@ unknown
 Returns null on success.
 
 ## removeWatchAndFriend
-Unwatches a certain username?
+Unwatches a certain username
 
 ### Usage
-unknown
+* When clicked on "Unwatch" in the watch attributes modal
 
 ### Params
 * `username`: string
@@ -244,7 +244,7 @@ Returns null on success.
 Returns a list of friends/watched users?
 
 ### Usage
-* Returns list of 100 watched Deviants and Groups
+* Returns the list of 100 watched Deviants and Groups
 
 ### Params
 * `grouped`: boolean (i.e. true or false, true seems to expand `groupname`)
@@ -262,7 +262,7 @@ Returns a list of friends/watched users?
     - `isagroup`: boolean (e.g. **false** if user, **true** if group)
 
 ## getFriendsForLetter
-This method is used to to autocomplete usernames.
+This method is used to autocomplete usernames.
 
 It seems that only the most relevant Deviants that begin with the letter are shown on dA, but this method returns all watched Deviants and Groups beginning with the letter.
 
@@ -370,10 +370,10 @@ Unsure where this method is used
 * _???_: string (e.g. "watch")
 
 ### Response
-undocumented
+_undocumented_
 
 ## unsubscribePromoted
-undocumented
+_undocumented_
 
 ### Params
 None
@@ -384,7 +384,7 @@ Returns null on success?
 ## addToGroup
 
 ### Usage
-undocumented
+_undocumented_
 
 ### Params
 * `friendid`: number (e.g. "37591934")
@@ -394,6 +394,7 @@ undocumented
 Always returns null. Check for success with the response's `status` field.
 
 ## addToNewGroup
+_undocumented_
 
 ### Params
 * `friendid`: number (e.g. "37591934")
@@ -421,13 +422,13 @@ None
 Count of friends
 
 ## getAlphaGroupOffset
-undocumented
+_undocumented_
 
 ### Params
 * `character`: string
 
 ## setFriendAttributes
-undocumented
+_undocumented_
 
 ### Params
 * `unsaved`: array, containing objects
