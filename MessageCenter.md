@@ -180,6 +180,7 @@ Here is a list of possible queries:
     * "id:fb_activity:31:**0**:[whoid]:[orderid]" refers to a someone with user id of [whoid] giving you Core Membership, with the order id if [orderid]  
     * "id:fb_activity:35:[topicid]:[groupid]:0" refers to a group admin or forum discussion with id of [transferid] being posted to the group with id of [groupid]
     * "id:fb_activity:36:[noteid]:[groupid]:0" refers to a group note with id of [noteid] being posted to the group with id of [groupid]
+    * "id:fb_activity:37:[commentid]:[whoid]:[ownerid]" refers to a someone with [whoid] leaving a like on the comment with id of [commentid] and on the [ownerid]'s page.
   * "id:fb_comments:[id]" refers to an individual comment with id of [id].
   * "id:fb_mentions:[typeid]:[itemid]:[mentioned_id]" refers to an individual mention.  
     _NOTE:_ For a list of all object `[typeid]`s, refer to [[Resource Types]].
